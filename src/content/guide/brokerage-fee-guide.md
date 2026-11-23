@@ -27,7 +27,7 @@ faqs:
 
 ## 仲介手数料とは
 
-仲介手数料は、不動産会社に売却を依頼して、買主が見つかって契約が成立したときに支払う<strong>成功報酬</strong>です。
+<span itemscope itemtype="https://schema.org/DefinedTerm"><span itemprop="name">仲介手数料</span></span>は、不動産会社に売却を依頼して、買主が見つかって契約が成立したときに支払う<strong>成功報酬</strong>です。
 
 ポイントは3つあります。
 

@@ -45,7 +45,7 @@ cluster: "accident"
 
 ## 事故物件とは？「心理的瑕疵」の意味
 
-事故物件とは、<strong>過去に人の死に関する事案が発生した不動産</strong>のことです。法律用語では「心理的瑕疵（しんりてきかし）がある物件」と呼ばれます。
+<span itemscope itemtype="https://schema.org/DefinedTerm"><span itemprop="name">事故物件</span></span>とは、<strong>過去に人の死に関する事案が発生した不動産</strong>のことです。法律用語では「心理的瑕疵（しんりてきかし）がある物件」と呼ばれます。
 
 心理的瑕疵とは、建物の構造や設備には問題がなくても、<strong>その物件にまつわる出来事が原因で心理的な抵抗感を感じる欠陥</strong>のことです。
 
