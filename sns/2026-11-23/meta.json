@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-23",
+  "slug": "ig-2026-11-23-reel_knowledge",
+  "title": "店舗付き住宅の3,000万円控除、使えるのは住まいの部分だけって知っていますか？",
+  "type": "reel_knowledge",
+  "theme": "店舗・工場・倉庫",
+  "files": [
+    "reel_2026-11-23.mp4"
+  ],
+  "checks": {
+    "caption_forbidden_words": [],
+    "cta_ok": true,
+    "caption_detail_ok": true,
+    "fallback_used": false,
+    "copy_nonempty_ok": true,
+    "info_band_ok": true,
+    "title_quality_ok": true,
+    "season_ok": true,
+    "offer_stated_ok": true,
+    "cta_bridge_ok": true,
+    "caption_not_filler_ok": true,
+    "file_count_ok": true,
+    "segment_count_ok": true,
+    "dimensions_ok": true,
+    "audio_ok": true,
+    "video_ok": true,
+    "duration_ok": true,
+    "voice_credit_ok": true,
+    "bgm_ok": true,
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "duration": 50.227
+    },
+    "scene_hashes": [
+      "aeb40a7ea4a6850d99fdde4eea7ac557",
+      "664d9be8c31bcbe964e04cc14b4dcd57",
+      "535e51fb0b9221d799031510c0e22f41",
+      "a60872e14ee254d23ba4b55d8262b4ed",
+      "3775c915064bb8f6f69bf1b6568aaae0",
+      "ddaeb71d417c990101bd2c47635dea6c",
+      "1069c5d5543f7b7dd4f3d3e7994fea5c",
+      "a59f65bec893fa0d840961c1241b4f16",
+      "937c1d53448740998692b5b1f964447a"
+    ],
+    "video_scene_count": 0,
+    "total_scene_count": 9,
+    "all_scenes_animated": false,
+    "plan_structure_source": "deterministic_local",
+    "plan_rollover_fallback": false
+  },
+  "fallback_used": false,
+  "fallback_notes": [
+    "scene_01: codex_generated",
+    "scene_02: codex_generated",
+    "scene_03: codex_generated",
+    "scene_04: codex_generated",
+    "scene_05: codex_generated",
+    "scene_06: codex_generated",
+    "scene_07: codex_generated",
+    "scene_08: codex_generated",
+    "scene_09: codex_generated",
+    "h3: 3日に1回の対象外→全シーン静止画"
+  ],
+  "source_plan": "/Users/aibot/arshe/1_Projects/realestate-seller/content/CONTENT-PLAN-2026-11.md",
+  "generated_config": "/Users/aibot/arshe/1_Projects/realestate-seller/scripts/instagram/configs/generated/2026-11-23.json"
+}
