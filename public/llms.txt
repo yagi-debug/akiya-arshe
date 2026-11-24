@@ -410,3 +410,4 @@
 - [高齢の親の不動産、委任状で売却できるか](/guide/oya-kenzai-ininjo-baikyaku/)
 - [遺言はあるが登記名義が祖父のまま｜相続できる？](/guide/yuigon-touki-meigi-sofu-no-mama/)
 - [共有持分を売った後の固定資産税はいつ切れる？](/guide/kyouyuu-mochibun-baikyaku-koteishisanzei-kugiri/)
+- [安く売った土地、税金の計算で100万円引ける](/guide/teimiriyou-tochi-100man-kojo/)
