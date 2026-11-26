@@ -52,7 +52,7 @@ cluster: "shared-ownership"
 
 ### 法定後見制度とは
 
-法定後見制度とは、すでに判断能力が低下している方のために、<strong>家庭裁判所が後見人を選任して財産管理や法律行為を代理する制度</strong>です。認知症が進んでからでも申立てができます。
+<span itemscope itemtype="https://schema.org/DefinedTerm"><span itemprop="name">法定後見制度</span></span>とは、すでに判断能力が低下している方のために、<strong>家庭裁判所が後見人を選任して財産管理や法律行為を代理する制度</strong>です。認知症が進んでからでも申立てができます。
 
 認知症の程度に応じて3種類あります：
 
