@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-26",
+  "slug": "ig-2026-11-26-reel_knowledge",
+  "title": "工場の土壌汚染、調べていないと相談できない？",
+  "type": "reel_knowledge",
+  "theme": "店舗・工場・倉庫",
+  "files": [
+    "reel_2026-11-26.mp4"
+  ],
+  "checks": {
+    "caption_forbidden_words": [],
+    "cta_ok": true,
+    "caption_detail_ok": true,
+    "fallback_used": false,
+    "copy_nonempty_ok": true,
+    "info_band_ok": true,
+    "title_quality_ok": true,
+    "season_ok": true,
+    "offer_stated_ok": true,
+    "cta_bridge_ok": true,
+    "caption_not_filler_ok": true,
+    "file_count_ok": true,
+    "segment_count_ok": true,
+    "dimensions_ok": true,
+    "audio_ok": true,
+    "video_ok": true,
+    "duration_ok": true,
+    "voice_credit_ok": true,
+    "bgm_ok": true,
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "duration": 52.794
+    },
+    "scene_hashes": [
+      "226ff351949b8068e9476afda9259c0a",
+      "377ef3bacbd5780d53104a591bccfd1d",
+      "664fe1c31dce51bea0396530fe17f8e7",
+      "c847ac9b39850323491d483eed6c2a56",
+      "cef726745e26b54b1ae5655ecbce531d",
+      "b6d00a27c33133e14bc064007e2c4caa",
+      "76e461fd27ac24ec931e4ea76fde0213",
+      "49a00f40f28fdba7a8b43c506fde5224",
+      "0bf27e914ba7abe1ced29d0588dc2c6f"
+    ],
+    "video_scene_count": 0,
+    "total_scene_count": 9,
+    "all_scenes_animated": false,
+    "plan_structure_source": "deterministic_local",
+    "plan_rollover_fallback": false
+  },
+  "fallback_used": false,
+  "fallback_notes": [
+    "scene_01: codex_generated",
+    "scene_02: codex_generated",
+    "scene_03: codex_generated",
+    "scene_04: codex_generated",
+    "scene_05: codex_generated",
+    "scene_06: codex_generated",
+    "scene_07: codex_generated",
+    "scene_08: codex_generated",
+    "scene_09: codex_generated",
+    "h3: 3日に1回の対象外→全シーン静止画"
+  ],
+  "source_plan": "/Users/aibot/arshe/1_Projects/realestate-seller/content/CONTENT-PLAN-2026-11.md",
+  "generated_config": "/Users/aibot/arshe/1_Projects/realestate-seller/scripts/instagram/configs/generated/2026-11-26.json"
+}
