@@ -22,17 +22,19 @@ faqs:
 
 <strong>売るか貸すかを決めてから相談する必要はありません。</strong>決まっていないことを、決まっていないまま伝えていただければ、相談は始められます。
 
-賃貸活用を検討している段階でお伝えいただきたいのは、次の3つです。
+賃貸活用を検討している段階でお伝えいただきたいのは、次の3つです。この3つは、後出の8つの欄に分けて書き出していただきます。
 
 1. <strong>物件が今どういう状態か</strong>（所在地・種類・入居状況）
 2. <strong>賃貸活用を検討している理由と、気になっていること</strong>
 3. <strong>売却と比べて、何を確かめたいか</strong>
 
-この記事では、相談を申し込む前に状況を整理するための記入欄を、賃貸活用を検討している方向けの書き方にそろえてまとめました。売却そのものの進め方は<a href="/guide/souzoku-apart-kanzen-guide/">相続アパートを手放したい方へ｜売却の流れ・税金・失敗しない判断基準</a>で説明しています。
+この記事では、相談を申し込む前に状況を整理するための記入欄を、賃貸活用を検討している方向けの書き方にそろえてまとめました。売却の流れそのものは<a href="/guide/souzoku-apart-kanzen-guide/">売却の流れの記事</a>で説明しています。
 
 ---
 
 ## 「決めていない」は、相談を止める理由になりません
+
+![決めていないまま相談してよい理由 - 空き家のミカタ](/images/chintai-katsuyou-kento-soudan-jyunbi-h2-1.jpg)
 
 次のような状態でも、相談を始めていただけます。
 
@@ -51,7 +53,7 @@ faqs:
 
 ## 相談の前に書き出す8つの欄｜賃貸活用を検討しているときの書き方
 
-最初に伝える内容は、次の8つの欄にそろえられます。賃貸活用を検討している場合、書き方が変わるのは太字の4つです。
+先ほどの3つは、次の8つの欄に分けて書き出していただきます。賃貸活用を検討している場合、書き方が変わるのは太字の4つです。
 
 | 確認すること | 賃貸活用を検討しているときの書き方 |
 |---|---|
@@ -62,11 +64,11 @@ faqs:
 | <strong>売却を考える時期</strong> | 「未定」と書き、<strong>賃貸活用と比べて決めたい</strong>と添えます |
 | <strong>手元にある情報</strong> | 所在地・名義がわかる資料／入居状況／<strong>家賃の明細</strong>／その他／資料なし |
 | 現地確認について伝えたいこと | 鍵の所在（わかる・不明）／現地で対応できる人（いる・いない・未確認） |
-| <strong>相談して確認したいこと</strong> | <strong>売却した場合の条件</strong>／机上でどこまで確認できるか／必要な追加情報／現地確認の進め方 |
+| <strong>相談して確認したいこと</strong> | <strong>売却した場合の条件</strong>／机上での確認範囲／追加情報／現地確認の進め方 |
 
 記入しにくい欄は「不明」「未定」のままで構いません。8つすべてが埋まっていなくても、相談は始められます。
 
-この表そのものの使い方は<a href="/guide/soudan-hajimeru-kakunin-hyo/">相談を始める前の確認表｜所在地・入居状況・売却理由の記入欄</a>にまとめています。ここからは、賃貸活用を検討しているときに書き方が変わる4つの欄を順に見ます。
+この表そのものの使い方は<a href="/guide/soudan-hajimeru-kakunin-hyo/">確認表の記事</a>にまとめています。ここからは、賃貸活用を検討しているときに書き方が変わる4つの欄を順に見ます。
 
 ### 「困っていること」には、貸し続けるときの不安を書く
 
@@ -116,11 +118,13 @@ faqs:
 - 条件を詰めるために、追加で必要な情報は何か
 - 現地確認をどう進めるか（鍵がない場合も含めて）
 
-現地を見ずに手元の情報から価格の見当を出す方法（机上査定）でどこまでわかるかは<a href="/guide/kijou-satei-souzoku-fudosan-soudan/">机上査定とは？空き家・訳あり物件を現地確認前に相談する方法</a>にまとめています。
+現地を見ずに価格の見当を出す方法を机上査定といいます。机上査定でどこまでわかるかは<a href="/guide/kijou-satei-souzoku-fudosan-soudan/">机上査定の記事</a>にまとめています。
 
 ---
 
 ## 売却と比べるとき、相談で確かめておきたい3点
+
+![売却と比べるとき、相談で確かめておきたい3点 - 空き家のミカタ](/images/chintai-katsuyou-kento-soudan-jyunbi-h2-2.jpg)
 
 8つの欄を書き出したら、相談では次の3点を確かめていただくとよいと考えています。
 
@@ -130,13 +134,13 @@ faqs:
 
 ### 2. 入居者がいる場合、何を確認する必要があるか
 
-入居者がいるまま売る方法を検討する場合は、賃貸借契約の内容や入金の状況を確認することになります。<strong>空室にしてから相談しようと待つ必要はありません。</strong>入居者がいる状態での売却の選び方は<a href="/guide/souzoku-chintai-nyuukyosha-ari-baikyaku/">相続した賃貸物件に入居者がいる場合の売却方法</a>にまとめています。
+入居者がいるまま売る方法を検討する場合は、賃貸借契約の内容や入金の状況を確認することになります。<strong>空室にしてから相談しようと待つ必要はありません。</strong>入居者ありは<a href="/guide/souzoku-chintai-nyuukyosha-ari-baikyaku/">別記事</a>にまとめています。
 
 ### 3. 貸す場合の見通しは、誰に聞くか
 
 家賃の水準や入居の見通しは、当社がお答えできる範囲ではありません。<strong>賃貸の管理会社にも確認していただく必要があります。</strong>当社の相談で出てくる買取の条件と、管理会社から聞いた貸す場合の見通しを並べてから判断していただく形が確実です。
 
-売る・貸す・管理を任せるの3つを数字で比べたい場合は、<a href="/guide/souzoku-apart-baikyaku-vs-chintai-vs-kanri/">相続アパート「売る・貸す・管理委託する」三択を徹底比較</a>に手取りを試算できる表を置いています。
+三択を比べたい場合は<a href="/guide/souzoku-apart-baikyaku-vs-chintai-vs-kanri/">三択比較</a>に試算表があります。
 
 ---
 
@@ -153,6 +157,8 @@ faqs:
 ---
 
 ## よくあるご質問
+
+![よくあるご質問 - 空き家のミカタ](/images/chintai-katsuyou-kento-soudan-jyunbi-h2-3.jpg)
 
 <strong>Q. 売るか貸すか決めていない段階で相談してもよいのでしょうか？</strong>
 決めていない段階でご相談いただけます。相談・査定は無料で、その場で売却を決めていただく必要はありません。「賃貸活用も考えているので、売る場合の条件と比べたい」とお書きいただければ、どちらの前提で話しているかがはっきりします。
@@ -184,9 +190,19 @@ faqs:
 
 「貸すつもりだったが、修繕費が読めずに決められない」「売る場合の条件も知ってから考えたい」という段階からのご相談をお受けしています。上の8つの欄のうち、わかる項目だけをお送りください。資料がそろうまで待つ必要はありません。
 
-<a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" style="display:inline-block;background:#06C755;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;text-decoration:none;margin:8px 8px 8px 0;">LINE「空き家のミカタ」に相談する（無料）</a>
+<style>
+.cta-line-ckj{display:inline-block;background:#06C755;color:#fff;
+padding:14px 32px;border-radius:8px;font-weight:bold;
+text-decoration:none;margin:8px 8px 8px 0;}
+.cta-contact-ckj{display:inline-block;background:#1a56db;color:#fff;
+padding:14px 32px;border-radius:8px;font-weight:bold;
+text-decoration:none;margin:8px 0;}
+</style>
 
-<a href="/contact/" style="display:inline-block;background:#1a56db;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;text-decoration:none;margin:8px 0;">無料査定フォームで相談する</a>
+<a href="https://line.arshe1719.workers.dev/auth/line?ref=hp"
+class="cta-line-ckj">LINE「空き家のミカタ」に相談する（無料）</a>
+
+<a href="/contact/" class="cta-contact-ckj">無料査定フォームで相談する</a>
 
 空き家のミカタは、大阪市生野区に事務所を置く宅地建物取引業者（大阪府知事(1)第65646号）です。物件の所在地が大阪・兵庫・京都・奈良・滋賀・和歌山の不動産について、当社が買主として直接買取のご相談をお受けしています。所有者の方のお住まいは問いません。相談・査定は無料です。直接買取の可否・条件は、所在地と物件の状況を確認して判断します。
 
@@ -195,7 +211,7 @@ faqs:
 ## 関連記事
 
 - <a href="/guide/soudan-hajimeru-kakunin-hyo/">相談を始める前の確認表｜所在地・入居状況・売却理由の記入欄</a>
-- <a href="/guide/souzoku-apart-baikyaku-vs-chintai-vs-kanri/">相続アパート「売る・貸す・管理委託する」三択を徹底比較</a>
+- <a href="/guide/souzoku-apart-baikyaku-vs-chintai-vs-kanri/">「売る・貸す・管理委託する」三択を徹底比較</a>
 - <a href="/guide/souzoku-chintai-nyuukyosha-ari-baikyaku/">相続した賃貸物件に入居者がいる場合の売却方法</a>
 - <a href="/guide/kijou-satei-souzoku-fudosan-soudan/">机上査定とは？空き家・訳あり物件を現地確認前に相談する方法</a>
 - <a href="/guide/souzoku-apart-kanzen-guide/">相続アパートを手放したい方へ｜売却の流れ・税金・失敗しない判断基準</a>
