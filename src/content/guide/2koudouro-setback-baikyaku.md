@@ -140,6 +140,181 @@ updatedDate: "2026-09-07"
 
 同じ幅員3メートルの道でも、<strong>向かいが家か川かで減る面積が倍違う</strong>ことがお分かりいただけると思います。物件資料に「セットバック要」とだけ書かれていても、実際の負担はケースごとに大きく異なります。
 
+### ご自身の数字で計算する
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2項道路セットバック計算ツール",
+  "description": "前面道路の幅員・敷地の間口・敷地面積を入力すると、2項道路のセットバックで減る敷地面積と、建てられる建物の上限を自動計算する無料ツール。",
+  "url": "https://akiya.arshe-corp.com/guide/2koudouro-setback-baikyaku",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "空き家のミカタ",
+    "url": "https://akiya.arshe-corp.com"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "2項道路セットバック計算ツール",
+  "applicationCategory": "FinanceApplication",
+  "url": "https://akiya.arshe-corp.com/guide/2koudouro-setback-baikyaku",
+  "description": "前面道路の幅員・間口・敷地面積・建蔽率・容積率を入力し、中心線後退／一方後退のセットバックで減る敷地面積と、建てられる建物の上限（建築面積・延べ面積）を即時試算する無料ツール。",
+  "featureList": [
+    "中心線後退・一方後退の切り替え計算",
+    "後退量と減る敷地面積の自動算出",
+    "前面道路幅員による容積率上限（4m×0.4／0.6）の反映",
+    "有効敷地面積から建築面積・延べ面積上限を試算"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "八木宏樹",
+    "jobTitle": "代表社員",
+    "identifier": "大阪府知事(1)第65646号"
+  }
+}
+</script>
+
+<div id="setback-calc" style="background:#f8f9fa;border:1px solid #dee2e6;border-radius:8px;padding:1.5rem;margin:1.5rem 0;">
+<h4 style="margin-top:0;font-size:1.05rem;font-weight:bold;color:#333;">セットバック計算ツール</h4>
+<p style="font-size:0.85rem;color:#666;margin-top:-4px;">道路の幅員・敷地の数字を入れると、後退で減る面積と建てられる建物の目安が出ます。すべてブラウザ内で計算し、入力データは送信されません。</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+<div>
+<label style="display:block;font-size:0.875rem;color:#555;margin-bottom:4px;" for="sb-width">前面道路の幅員</label>
+<div style="display:flex;align-items:center;gap:6px;">
+<input type="number" id="sb-width" value="3.0" min="0.5" max="4" step="0.1" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
+<span style="font-size:0.875rem;color:#555;white-space:nowrap;">m</span>
+</div>
+<p style="font-size:0.75rem;color:#888;margin:4px 0 0;">メジャーで測った実測値（4m未満）</p>
+</div>
+<div>
+<label style="display:block;font-size:0.875rem;color:#555;margin-bottom:4px;" for="sb-frontage">敷地の間口</label>
+<div style="display:flex;align-items:center;gap:6px;">
+<input type="number" id="sb-frontage" value="10" min="1" step="0.5" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
+<span style="font-size:0.875rem;color:#555;white-space:nowrap;">m</span>
+</div>
+<p style="font-size:0.75rem;color:#888;margin:4px 0 0;">道路に面している辺の長さ</p>
+</div>
+<div>
+<label style="display:block;font-size:0.875rem;color:#555;margin-bottom:4px;" for="sb-area">敷地面積</label>
+<div style="display:flex;align-items:center;gap:6px;">
+<input type="number" id="sb-area" value="100" min="10" step="5" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
+<span style="font-size:0.875rem;color:#555;white-space:nowrap;">㎡</span>
+</div>
+<p style="font-size:0.75rem;color:#888;margin:4px 0 0;">登記簿・固定資産税の課税明細で確認</p>
+</div>
+<div>
+<label style="display:block;font-size:0.875rem;color:#555;margin-bottom:4px;" for="sb-kenpei">建蔽率</label>
+<div style="display:flex;align-items:center;gap:6px;">
+<input type="number" id="sb-kenpei" value="60" min="30" max="80" step="10" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
+<span style="font-size:0.875rem;color:#555;white-space:nowrap;">%</span>
+</div>
+<p style="font-size:0.75rem;color:#888;margin:4px 0 0;">都市計画で定められた指定値</p>
+</div>
+<div>
+<label style="display:block;font-size:0.875rem;color:#555;margin-bottom:4px;" for="sb-youseki">指定容積率</label>
+<div style="display:flex;align-items:center;gap:6px;">
+<input type="number" id="sb-youseki" value="200" min="50" max="400" step="10" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
+<span style="font-size:0.875rem;color:#555;white-space:nowrap;">%</span>
+</div>
+<p style="font-size:0.75rem;color:#888;margin:4px 0 0;">都市計画で定められた指定値</p>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1rem;">
+<label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.9rem;color:#333;">
+<input type="checkbox" id="sb-opposite" style="width:16px;height:16px;" />
+道路の反対側ががけ地・川・線路など（一方後退）
+</label>
+<label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.9rem;color:#333;">
+<input type="checkbox" id="sb-residential" checked style="width:16px;height:16px;" />
+住居系の用途地域（前面道路幅員×0.4で容積率上限を計算）
+</label>
+</div>
+<button onclick="calcSetback()" style="background:#1a56db;color:white;border:none;padding:12px 32px;border-radius:6px;font-size:1rem;font-weight:bold;cursor:pointer;width:100%;margin-bottom:1rem;">
+減る面積を計算する
+</button>
+<div id="sb-result" style="display:none;">
+<h4 style="margin-top:0;font-size:1rem;font-weight:bold;color:#333;border-bottom:2px solid #1a56db;padding-bottom:8px;">試算結果</h4>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;" id="sb-cards"></div>
+<p style="font-size:0.75rem;color:#888;margin:0;">
+※この試算は仕組みを理解するための概算です。特定行政庁の指定により後退量が2mでなく3mとなる区域、容積率の前面道路幅員による制限の詳細な取り扱いは自治体で異なります。実際の後退線の位置・建築可否は市区町村の建築指導担当窓口でご確認ください。
+</p>
+</div>
+</div>
+
+<script>
+function calcSetback() {
+  const width = parseFloat(document.getElementById('sb-width').value) || 0;
+  const frontage = parseFloat(document.getElementById('sb-frontage').value) || 0;
+  const area = parseFloat(document.getElementById('sb-area').value) || 0;
+  const kenpei = parseFloat(document.getElementById('sb-kenpei').value) || 0;
+  const youseki = parseFloat(document.getElementById('sb-youseki').value) || 0;
+  const isOpposite = document.getElementById('sb-opposite').checked;
+  const isResidential = document.getElementById('sb-residential').checked;
+
+  // 中心線後退：中心線から2m。一方後退：反対側境界線から4m（自分側だけで負担）
+  const setbackDistance = isOpposite ? Math.max(0, 4 - width) : Math.max(0, 2 - width / 2);
+  const reducedArea = setbackDistance * frontage;
+  const effectiveArea = Math.max(0, area - reducedArea);
+
+  const buildingArea = effectiveArea * (kenpei / 100);
+
+  // 後退後の道路幅は4mとみなす。容積率は4×0.4（住居系）または4×0.6（その他）と指定容積率の小さいほう
+  const roadWidthLimit = 4 * (isResidential ? 0.4 : 0.6) * 100;
+  const effectiveYouseki = Math.min(youseki, roadWidthLimit);
+  const totalFloorArea = effectiveArea * (effectiveYouseki / 100);
+
+  const fmtArea = (n) => (Math.round(n * 100) / 100).toLocaleString('ja-JP') + '㎡';
+  const fmtM = (n) => (Math.round(n * 100) / 100).toLocaleString('ja-JP') + 'm';
+
+  document.getElementById('sb-cards').innerHTML = `
+    <div style="background:white;border:1px solid #dee2e6;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.8rem;color:#666;margin-bottom:4px;">自分側の後退量</div>
+      <div style="font-size:1.2rem;font-weight:bold;color:#1a56db;">${fmtM(setbackDistance)}</div>
+      <div style="font-size:0.75rem;color:#888;margin-top:4px;">${isOpposite ? '一方後退（反対側から4m）' : '中心線後退（中心から2m）'}</div>
+    </div>
+    <div style="background:white;border:1px solid #dee2e6;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.8rem;color:#666;margin-bottom:4px;">減る敷地面積</div>
+      <div style="font-size:1.2rem;font-weight:bold;color:#e63946;">${fmtArea(reducedArea)}</div>
+      <div style="font-size:0.75rem;color:#888;margin-top:4px;">間口${frontage}m×後退${fmtM(setbackDistance)}</div>
+    </div>
+    <div style="background:white;border:1px solid #dee2e6;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.8rem;color:#666;margin-bottom:4px;">後退後の有効敷地面積</div>
+      <div style="font-size:1.2rem;font-weight:bold;color:#1a56db;">${fmtArea(effectiveArea)}</div>
+      <div style="font-size:0.75rem;color:#888;margin-top:4px;">敷地面積${area}㎡−${fmtArea(reducedArea)}</div>
+    </div>
+    <div style="background:white;border:1px solid #dee2e6;border-radius:8px;padding:1rem;">
+      <div style="font-size:0.8rem;color:#666;margin-bottom:4px;">建築面積の上限（建蔽率${kenpei}%）</div>
+      <div style="font-size:1.2rem;font-weight:bold;color:#1a56db;">${fmtArea(buildingArea)}</div>
+    </div>
+    <div style="background:#1a56db;border-radius:8px;padding:1rem;color:white;grid-column:1 / -1;">
+      <div style="font-size:0.8rem;margin-bottom:4px;opacity:0.85;">延べ面積の上限（容積率${effectiveYouseki}%${effectiveYouseki < youseki ? '・前面道路幅員で制限' : ''}）</div>
+      <div style="font-size:1.5rem;font-weight:bold;">${fmtArea(totalFloorArea)}</div>
+    </div>
+  `;
+
+  document.getElementById('sb-result').style.display = 'block';
+  document.getElementById('sb-result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+</script>
+
 ---
 
 ## 建てられる建物が小さくなる2つの理由 {#小さくなる理由}
