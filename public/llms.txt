@@ -413,3 +413,4 @@
 - [安く売った土地、税金の計算で100万円引ける](/guide/teimiriyou-tochi-100man-kojo/)
 - [耕作していない田んぼは許可なしに売れるか](/guide/nouchi-kousaku-houki-genkyoushugi-kyoka/)
 - [賃貸活用を検討中の相談準備｜確認する点](/guide/chintai-katsuyou-kento-soudan-jyunbi/)
+- [相続税の不動産評価は誰が決める](/guide/souzokuzei-fudosan-hyouka-tetsuzuki/)
