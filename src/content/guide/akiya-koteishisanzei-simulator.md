@@ -130,7 +130,7 @@ cluster: "akiya-tax"
         <input type="number" id="sim-area" value="120" min="10" step="5" style="width:100%;padding:8px;border:1px solid #ccc;border-radius:4px;font-size:1rem;" />
         <span style="font-size:0.875rem;color:#555;white-space:nowrap;">㎡</span>
       </div>
-      <p style="font-size:0.75rem;color:#888;margin:4px 0 0;">200㎡以下か超かで税率が変わります</p>
+      <p style="font-size:0.75rem;color:#888;margin:4px 0 0;">200㎡を基準に課税標準の軽減の扱いが変わる場合があります</p>
     </div>
 
     <div>
@@ -354,7 +354,7 @@ function calcAkiyaSim() {
 
 ## 計算根拠②：都市計画税（地方税法第702条）
 
-都市計画税は<strong>市街化区域内の土地・建物</strong>にのみ課税される税金です。税率の上限は<strong>0.3%</strong>（地方税法第702条の2）で、ほとんどの市区町村が0.3%を採用しています。
+都市計画税は、原則として<strong>市街化区域内の土地・建物</strong>に課税される税金です。税率は自治体によって異なるため、実際の税率は納税通知書またはお住まいの市区町村でご確認ください。
 
 建物については固定資産税評価額 × 0.3%が課税されます。土地については住宅用地の特例（小規模は1/3・一般は2/3に軽減）が適用されます。
 
