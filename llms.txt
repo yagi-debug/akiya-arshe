@@ -416,3 +416,4 @@
 - [相続税の不動産評価は誰が決める](/guide/souzokuzei-fudosan-hyouka-tetsuzuki/)
 - [大阪市の接道特例、認定と許可の違い](/guide/osaka-setsudo-tokurei-nintei-kyoka-soudan/)
 - [共有実家に住む兄弟へ使用料請求できる?](/guide/kyouyuu-jikka-shiyou-taika-shoukan/)
+- [遺産分割協議書に家賃清算を書くか](/guide/isan-bunkatsu-kyogisho-yachin-seisan/)
