@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "slug": "ig-2026-12-05-reel_knowledge",
+  "title": "親から相続した店舗付き住宅、空き家の3,000万円特例を使えるか確かめる5つ",
+  "type": "reel_knowledge",
+  "theme": "店舗・工場・倉庫",
+  "files": [
+    "reel_2026-12-05.mp4"
+  ],
+  "checks": {
+    "caption_forbidden_words": [],
+    "cta_ok": true,
+    "caption_detail_ok": true,
+    "fallback_used": false,
+    "copy_nonempty_ok": true,
+    "info_band_ok": true,
+    "title_quality_ok": true,
+    "season_ok": true,
+    "offer_stated_ok": true,
+    "cta_bridge_ok": true,
+    "caption_not_filler_ok": true,
+    "file_count_ok": true,
+    "segment_count_ok": true,
+    "dimensions_ok": true,
+    "audio_ok": true,
+    "video_ok": true,
+    "duration_ok": true,
+    "voice_credit_ok": true,
+    "bgm_ok": true,
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "duration": 58.493
+    },
+    "scene_hashes": [
+      "126ea997e0207e21a20aa3dc5b668d2e",
+      "1546db3cc47e7627f8d0a1b535ea6570",
+      "6380d639a7aef7576e9e48084a8eea4e",
+      "f5ce8488b52a15d5ab5cbe73411421bb",
+      "07e8c7a24106542af2f8edf71b5a0798",
+      "d774773612fc903bf8bd902ac16a93fc",
+      "bcbb24b16f9a3f2801f3f2d51dd46c38",
+      "0997873730fea1b105c3d33b883a4abc",
+      "d736d187de3058416ddd4c52e6371333"
+    ],
+    "video_scene_count": 0,
+    "total_scene_count": 9,
+    "all_scenes_animated": false,
+    "plan_structure_source": "deterministic_local",
+    "plan_rollover_fallback": false
+  },
+  "fallback_used": false,
+  "fallback_notes": [
+    "scene_01: codex_generated",
+    "scene_02: codex_generated",
+    "scene_03: codex_generated",
+    "scene_04: codex_generated",
+    "scene_05: codex_generated",
+    "scene_06: codex_generated",
+    "scene_07: codex_generated",
+    "scene_08: codex_generated",
+    "scene_09: codex_generated",
+    "h3: 3日に1回の対象外→全シーン静止画"
+  ],
+  "source_plan": "/Users/aibot/arshe/1_Projects/realestate-seller/content/CONTENT-PLAN-2026-11.md",
+  "generated_config": "/Users/aibot/arshe/1_Projects/realestate-seller/scripts/instagram/configs/generated/2026-12-05.json"
+}
