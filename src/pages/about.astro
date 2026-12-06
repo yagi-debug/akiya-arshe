@@ -40,7 +40,7 @@ const companyInfo = [
   { label: "電話", value: "06-7509-5696（お問い合わせはLINE・メールでお願いします）" },
   { label: "対応エリア", value: "大阪・近畿対応" },
   { label: "メール", value: "info.arshe@arshe-corp.com" },
-  { label: "LINE相談", value: "「空き家のミカタ」で検索、または https://line.arshe1719.workers.dev/auth/line?ref=hp" },
+  { label: "LINE相談", value: "空き家のミカタを友だちに追加", href: "https://line.arshe1719.workers.dev/auth/line?ref=hp" },
 ];
 ---
 
@@ -52,54 +52,21 @@ const companyInfo = [
 >
   <section class="px-4 py-12 md:py-16">
     <div class="mx-auto max-w-3xl">
-      <h1 class="serif mb-10 text-center text-2xl font-bold text-primary md:text-3xl">
-        会社概要
-      </h1>
-
-      <!-- プロフィールカード -->
-      <div class="mb-12 overflow-hidden rounded-xl border border-border bg-white shadow-sm">
-        <div class="flex flex-col items-center gap-6 p-6 md:flex-row md:items-start md:p-8">
-          <!-- プロフィール情報 -->
-          <div class="text-center md:text-left">
-            <p class="mb-1 text-sm text-accent">代表</p>
-            <p class="mb-4 font-bold text-primary">八木 宏樹</p>
-            <dl class="mb-4 space-y-1 text-sm text-text-light">
-              <div class="flex flex-col gap-1 sm:flex-row sm:gap-2">
-                <dt class="font-bold text-text">会社:</dt>
-                <dd>合同会社アルシェ</dd>
-              </div>
-              <div class="flex flex-col gap-1 sm:flex-row sm:gap-2">
-                <dt class="font-bold text-text">免許番号:</dt>
-                <dd>大阪府知事 (1) 第65646号</dd>
-              </div>
-              <div class="flex flex-col gap-1 sm:flex-row sm:gap-2">
-                <dt class="font-bold text-text">所在地:</dt>
-                <dd>大阪府大阪市生野区小路3-17-19</dd>
-              </div>
-            </dl>
-
-            <!-- 一言メッセージ -->
-            <div class="rounded-lg bg-bg p-4">
-              <p class="text-sm leading-relaxed italic text-text">
-                「売れないと言われた物件でも、あきらめないでください。訳あり不動産の買取で、お悩みを解決します。」
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 会社概要テーブル -->
-      <h2 class="mb-6 text-xl font-bold text-primary">会社概要</h2>
-      <div class="overflow-hidden rounded-lg border border-border bg-white shadow-sm">
+      <h1 class="font-bold mb-7 text-3xl text-primary md:text-4xl">会社概要</h1>
+      <p class="mb-3 leading-loose">空き家のミカタは、大阪市生野区の合同会社アルシェが運営しています。大阪を中心に、近畿の空き家や相続したアパートの売却相談をお受けしています。</p>
+      <a class="mb-10 inline-block text-sm font-bold text-accent underline underline-offset-4" href="/about/hiroki/">代表 八木 宏樹のプロフィール</a>
+      <div class="border-t border-primary">
         <table class="w-full">
           <tbody>
-            {companyInfo.map((row, index) => (
-              <tr class={index % 2 === 0 ? "bg-white" : "bg-bg"}>
-                <th class="w-1/3 border-b border-border px-5 py-4 text-left text-sm font-bold text-primary">
+            {companyInfo.map((row) => (
+              <tr>
+                <th scope="row" class="w-1/3 border-b border-border pr-3 py-4 text-left text-sm font-bold text-primary">
                   {row.label}
                 </th>
-                <td class="border-b border-border px-5 py-4 text-sm">
-                  {row.value}
+                <td class="border-b border-border py-4 text-sm">
+                  {row.href
+                    ? <a class="text-primary underline underline-offset-4" target="_blank" rel="noopener noreferrer" href={row.href}>{row.value}</a>
+                    : row.value}
                 </td>
               </tr>
             ))}

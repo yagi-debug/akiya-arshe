@@ -1,4 +1,5 @@
 ---
+import Brand from "./Brand.astro";
 const guideLinks = [
   { label: "相続不動産の売却", href: "/guide/parent-death-house/" },
   { label: "再建築不可物件", href: "/guide/non-rebuildable-property-sale/" },
@@ -27,30 +28,23 @@ const siteLinks = [
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="bg-primary-dark text-white">
+<footer class="bg-white text-primary">
   <div class="mx-auto max-w-6xl px-4 py-14">
     <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
       <!-- ブランド + 会社情報 -->
       <div>
-        <div class="mb-3 flex items-center gap-2.5">
-          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-accent-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-8 9 8M5 10v10a1 1 0 001 1h4v-6h4v6h4a1 1 0 001-1V10" />
-            </svg>
-          </span>
-          <span class="text-lg font-black tracking-wide">空き家のミカタ</span>
-        </div>
+        <a href="/" class="mb-4 inline-flex"><Brand /></a>
         {variant === "business" ? (
-          <p class="mb-4 text-sm leading-relaxed text-white/70">
+          <p class="mb-4 text-base leading-relaxed text-primary">
             空き家・相続アパート・再建築不可などの訳あり不動産と、工場・倉庫・店舗付き住宅の売却相談を、大阪・近畿で受けています。
           </p>
         ) : (
-        <p class="mb-4 text-sm leading-relaxed text-white/70">
+        <p class="mb-4 text-base leading-relaxed text-primary">
           相続アパート・空き家・再建築不可・共有持分・事故物件など、訳あり不動産の直接買取専門。
-          「どこにも断られた物件」も大阪・近畿対応で買い取ります。
+          大阪を中心に近畿の物件を扱っています。
         </p>
         )}
-        <div class="space-y-1 text-xs leading-relaxed text-white/60">
+        <div class="space-y-1 text-sm leading-relaxed text-primary">
           <p>合同会社アルシェ（宅建業免許: 大阪府知事 (1) 第65646号）</p>
           <p>〒544-0002 大阪府大阪市生野区小路3-17-19</p>
           <p class="pt-2">所属団体:</p>
@@ -62,11 +56,11 @@ const currentYear = new Date().getFullYear();
 
       <!-- 対応物件 -->
       <div>
-        <h3 class="mb-4 text-sm font-bold tracking-widest text-accent-light">対応物件から探す</h3>
-        <ul class="space-y-2.5 text-sm">
+        <h3 class="mb-4 text-base font-bold tracking-widest text-primary">対応物件から探す</h3>
+        <ul class="space-y-2.5 text-base">
           {guideLinks.map((link) => (
             <li>
-              <a href={link.href} class="text-white/75 transition-colors hover:text-accent-light">
+              <a href={link.href} class="inline-block py-1 text-primary underline-offset-4 hover:underline">
                 {link.label}
               </a>
             </li>
@@ -76,11 +70,11 @@ const currentYear = new Date().getFullYear();
 
       <!-- サイトマップ -->
       <div>
-        <h3 class="mb-4 text-sm font-bold tracking-widest text-accent-light">サイトマップ</h3>
-        <ul class="space-y-2.5 text-sm">
+        <h3 class="mb-4 text-base font-bold tracking-widest text-primary">サイトマップ</h3>
+        <ul class="space-y-2.5 text-base">
           {siteLinks.map((link) => (
             <li>
-              <a href={link.href} class="text-white/75 transition-colors hover:text-accent-light">
+              <a href={link.href} class="inline-block py-1 text-primary underline-offset-4 hover:underline">
                 {link.label}
               </a>
             </li>
@@ -90,7 +84,7 @@ const currentYear = new Date().getFullYear();
     </div>
 
     <!-- コピーライト -->
-    <div class="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/50">
+    <div class="mt-10 border-t border-border pt-6 text-center text-sm text-primary">
       <p>&copy; {currentYear} 空き家のミカタ（宅建業免許: 大阪府知事 (1) 第65646号） All Rights Reserved.</p>
     </div>
   </div>

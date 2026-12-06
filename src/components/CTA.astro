@@ -1,8 +1,4 @@
 ---
-// サイト共通CTA（全ページ下部）
-// 設計意図: このサイトの読者は「LINEを追加したら何が起きるのか」への不安が最大の障壁。
-// ボタンを増やすのではなく、追加後の流れ（3ステップ）と「勧誘しない」約束、
-// 対応する人間（宅建士）を見せることで心理的ハードルを下げる。
 import LineIcon from "./LineIcon.astro";
 interface Props {
   lineRef?: string;
@@ -12,120 +8,67 @@ const { lineRef = "hp", variant } = Astro.props;
 const isBusiness = variant === "business";
 const LINE_URL = `https://line.arshe1719.workers.dev/auth/line?ref=${lineRef}`;
 ---
-<section class="relative overflow-hidden bg-gradient-to-br from-primary via-primary to-primary-dark px-4 py-16 text-white md:py-20">
-  <div class="blob left-[-100px] top-[-60px] h-72 w-72 bg-accent/20"></div>
-  <div class="blob bottom-[-120px] right-[-80px] h-80 w-80 bg-primary-light/40"></div>
-  <div class="relative mx-auto max-w-3xl">
-    <div class="text-center">
-      <p class="mb-3 inline-flex items-center gap-3 text-xs font-bold tracking-[0.3em] text-accent-light">ご相談はこちら</p>
-      <h2 class="serif mb-3 text-2xl leading-relaxed md:text-3xl">
-        {isBusiness ? "工場・倉庫・店舗付き住宅のご相談、" : "相続・空き家・訳あり不動産のお悩み、"}<br class="md:hidden" />状況だけでもお聞かせください
-      </h2>
-      <p class="mb-8 text-sm leading-relaxed text-white/80 md:text-base">
-        <strong class="text-white">相談だけで大丈夫です。</strong>売るかどうか決まっていなくても構いません。<br class="hidden md:block" />
-        しつこい勧誘や営業電話は一切いたしません。
-      </p>
+<section class="consultation">
+  <div class="consultation-inner">
+    <div>
+      <p class="eyebrow">ご相談はこちら</p>
+      <h2>{isBusiness ? "工場・倉庫・店舗付き住宅のご相談" : "相続・空き家・訳あり不動産のご相談"}</h2>
+      <p class="intro">売るかどうか決まっていなくても、状況だけお聞かせください。相談・査定は無料です。しつこい勧誘や営業電話はいたしません。</p>
+      <ol class="steps">
+        <li><strong>1. 友だち追加</strong><span>下のボタンから追加できます。登録情報の入力は不要です。</span></li>
+        <li><strong>2. 状況を送る</strong><span>{isBusiness ? "所在地（町名まで）、建物の種類（店舗付き住宅・工場・倉庫など）、今の使い方（空き・自分で使用・貸している）を送ってください。" : "大阪・近畿の物件の場所と状況を、わかる範囲で送ってください。写真があればより正確です。"}</span></li>
+        <li><strong>3. 代表が返信</strong><span>買取できるか・いくらくらいかを、代表の八木が原則24時間以内にお答えします。</span></li>
+      </ol>
+      {!isBusiness && <details class="benefits">
+        <summary>友だち追加でもらえる5つの無料資料</summary>
+        <ul>
+          <li>空き家の維持費・放置コスト計算シート（書き込み式）</li>
+          <li>相続した家の売却 期限つき段取りチェックシート</li>
+          <li>相続登記・売却の必要書類チェックリスト（取得先つき）</li>
+          <li>悪質な買取業者を見抜く10のチェックリスト</li>
+          <li>大阪市24区 空き家補助金・窓口 早見表 2026</li>
+        </ul>
+        <p>友だち追加後、トークに「特典」と送ると、その場で5枚まとめて届きます。</p>
+      </details>}
     </div>
-
-    <!-- LINE相談の流れ（3ステップ） -->
-    <div class="mb-8 grid gap-3 sm:grid-cols-3">
-      {[
-        { num: "1", title: "友だち追加", desc: "下のボタンを押すだけ。登録情報の入力は不要です" },
-        { num: "2", title: "状況を送る", desc: isBusiness ? "所在地（町名まで）、建物の種類（店舗付き住宅・工場・倉庫など）、今の使い方（空き・自分で使用・貸している）を送ってください" : "大阪・近畿の物件の場所と状況を、わかる範囲で送ってください。写真があればより正確です" },
-        { num: "3", title: "代表が返信", desc: "買取できるか・いくらくらいかを、代表の八木が原則24時間以内にお答えします" },
-      ].map((step) => (
-        <div class="rounded-2xl border border-white/10 bg-white/10 p-5 text-center backdrop-blur-sm">
-          <div class="mx-auto mb-2 flex h-9 w-9 items-center justify-center rounded-full bg-accent text-sm font-black text-white">{step.num}</div>
-          <p class="mb-1 text-sm font-black text-white">{step.title}</p>
-          <p class="text-xs leading-relaxed text-white/70">{step.desc}</p>
-        </div>
-      ))}
-    </div>
-
-    <!-- 友だち追加特典（5大プレゼント） -->
-    {!isBusiness && (
-    <div class="mb-8 rounded-2xl border border-accent-light/40 bg-white/10 p-5 backdrop-blur-sm">
-      <p class="mb-3 text-center text-sm font-black text-accent-light">＼ いま友だち追加すると、5つの実用資料をプレゼント ／</p>
-      <ul class="grid gap-x-4 gap-y-1.5 text-xs text-white/90 sm:grid-cols-2">
-        {[
-          "① 空き家の維持費・放置コスト計算シート（書き込み式）",
-          "② 相続した家の売却 期限つき段取りチェックシート",
-          "③ 相続登記・売却の必要書類チェックリスト（取得先つき）",
-          "④ 悪質な買取業者を見抜く10のチェックリスト",
-          "⑤ 大阪市24区 空き家補助金・窓口 早見表 2026",
-        ].map((label) => (
-          <li class="flex items-start gap-1.5">
-            <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-3.5 w-3.5 flex-shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" />
-            </svg>
-            {label}
-          </li>
-        ))}
-      </ul>
-      <p class="mt-2.5 text-center text-[11px] text-white/60">友だち追加後、トークに「特典」と送るとその場で5枚まとめて届きます（無料）</p>
-    </div>
-    )}
-
-    <div class="text-center">
-      <!-- LINEボタン（メイン） -->
-      <a
-        href={LINE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="mb-3 inline-flex w-full max-w-md items-center justify-center gap-2 rounded-full bg-[#06C755] px-10 py-4 text-lg font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#05b64d] hover:shadow-xl"
-      
-  data-rondo-cta
->
-        <LineIcon class="h-6 w-6" />
-        LINEで無料相談する
-      </a>
-      <p class="mb-6 text-xs text-white/60">友だち追加後、トークで話しかけてください（24時間受付）</p>
-
-      <!-- 対応する人（信頼の顔） -->
-      <div class="mx-auto mb-6 flex max-w-md items-center gap-3 rounded-2xl border border-white/10 bg-white/10 p-4 text-left backdrop-blur-sm">
-        <div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-accent text-xl font-bold text-white">八</div>
-        <div>
-          <p class="text-sm font-bold text-white">代表の八木 宏樹が直接対応します</p>
-          <p class="text-xs text-white/70">合同会社アルシェ（宅建業免許: 大阪府知事(1)第65646号）</p>
-        </div>
+    <div class="contact">
+      <p class="contact-title">代表の八木 宏樹が直接対応します</p>
+      <p class="license">合同会社アルシェ<br />宅建業免許: 大阪府知事(1)第65646号</p>
+      <a href={LINE_URL} target="_blank" rel="noopener noreferrer" class="line-action main-line" data-rondo-cta><LineIcon class="h-5 w-5" />LINEで無料相談する</a>
+      <p class="note">友だち追加後、トークで話しかけてください（24時間受付）</p>
+      <div class="other-links">
+        {!isBusiness && <a href="/satei/" data-rondo-cta>無料査定の相談準備 →</a>}
+        <a href="/contact/" data-rondo-cta>フォームで相談する →</a>
       </div>
-
-      <!-- サブ導線 -->
-      <div class="flex flex-col items-center justify-center gap-3 sm:flex-row">
-        {!isBusiness && (
-        <a
-          href="/satei/"
-          class="inline-block rounded-lg border-2 border-accent-light/70 px-6 py-2.5 text-sm font-bold text-white transition-all hover:border-accent-light hover:bg-white/10"
-
-  data-rondo-cta
->
-          無料査定の相談準備 →
-        </a>
-        )}
-        <a
-          href="/contact/"
-          class="inline-block rounded-lg border-2 border-white/40 px-6 py-2.5 text-sm font-bold text-white transition-all hover:border-white/70 hover:bg-white/10"
-        
-  data-rondo-cta
->
-          フォームで相談する
-        </a>
-      </div>
-      <p class="mt-3 text-xs text-white/60">
-        メール: <a href="mailto:info.arshe@arshe-corp.com" class="underline hover:text-accent-light">info.arshe@arshe-corp.com</a>
-      </p>
-
-      <!-- 安心メッセージ -->
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-white/70 md:text-sm">
-        {["相談・査定 無料", "秘密厳守", "大阪・近畿対応", "しつこい勧誘なし"].map((label) => (
-          <span class="flex items-center gap-1">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-            {label}
-          </span>
-        ))}
-      </div>
+      <p class="email">メール: <a href="mailto:info.arshe@arshe-corp.com">info.arshe@arshe-corp.com</a></p>
+      <p class="note">秘密厳守・大阪／近畿対応</p>
     </div>
   </div>
 </section>
+<style>
+  .consultation { background: var(--color-bg); color: var(--color-primary); padding: 72px 24px; }
+  .consultation-inner { max-width: 1120px; margin: auto; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 72px; }
+  .eyebrow { color: var(--color-accent); font-size: .9rem; font-weight: 700; letter-spacing: .12em; margin-bottom: 14px; }
+  h2 { font-size: clamp(1.45rem, 2.4vw, 2rem); line-height: 1.5; margin-bottom: 18px; }
+  .intro { font-size: 1rem; line-height: 1.9; }
+  .steps { margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-border); }
+  .steps li { display: grid; grid-template-columns: 8em 1fr; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--color-border); font-size: 1rem; line-height: 1.8; }
+  .benefits { margin-top: 22px; font-size: 1rem; line-height: 1.8; }
+  .benefits summary { cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .benefits ul { list-style: disc; padding-left: 1.4em; margin: 12px 0; }
+  .contact { border-top: 2px solid var(--color-primary); padding-top: 24px; }
+  .contact-title { font-weight: 700; font-size: 1rem; }
+  .license, .note, .email { font-size: .95rem; line-height: 1.7; }
+  .license { margin: 8px 0 24px; }
+  .main-line { min-height: 48px; padding: 14px 22px; border-radius: 0; }
+  .note { margin-top: 10px; }
+  .other-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 26px; }
+  .other-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .other-links a, .email a { text-decoration: underline; text-underline-offset: 3px; }
+  .email { margin-top: 20px; overflow-wrap: anywhere; }
+  @media (max-width: 767px) {
+    .consultation { padding: 52px 20px; }
+    .consultation-inner { grid-template-columns: 1fr; gap: 40px; }
+    .steps li { grid-template-columns: 1fr; gap: 3px; }
+  }
+</style>

@@ -1,5 +1,6 @@
 ---
 import { SERVICE_PREFECTURES } from "../data/service-area.mjs";
+import LineIcon from "../components/LineIcon.astro";
 import PageHero from "../components/PageHero.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -15,57 +16,14 @@ const breadcrumbs = [
   breadcrumbs={breadcrumbs}
 >
   <PageHero
-    label="ご相談"
     title="無料相談・お問い合わせ"
-    sub="大阪を中心に、兵庫・京都・奈良・滋賀・和歌山の物件のご相談に対応しています。買取の可否・条件は所在地と物件の状況を確認してご案内します。所有者が遠方にお住まいでも、LINE・メールでご相談いただけます。"
-    image="/images/site/night.webp"
+    sub="大阪・兵庫・京都・奈良・滋賀・和歌山にある物件のご相談を受け付けています。遠方にお住まいの方も、フォーム・LINE・メールからご連絡ください。"
+    image="/images/site/hero.webp"
   />
-  <section class="px-4 py-12 md:py-16">
-    <div class="mx-auto max-w-3xl">
-
-
-      <!-- LINEセクション（一番目立つ） -->
-      <div class="mb-10 rounded-xl border-2 border-[#06C755] bg-white p-6 text-center shadow-sm md:p-8">
-        <h2 class="mb-2 text-lg font-bold text-primary md:text-xl">
-          LINEでのご相談（一番かんたん）
-        </h2>
-        <p class="mb-4 text-sm text-text-light">
-          友だち追加後、物件の市区町村と困っていることをお送りください
-        </p>
-
-        <a
-          href="https://line.arshe1719.workers.dev/auth/line?ref=hp"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mb-4 inline-flex items-center justify-center gap-2 rounded-lg bg-[#06C755] px-10 py-4 text-lg font-bold text-white shadow-lg transition-all hover:bg-[#05b64d] hover:shadow-xl"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
-          </svg>
-          LINEで無料相談する
-        </a>
-
-        <!-- QRコード -->
-        <img src="/images/line-qr.png" alt="空き家のミカタ LINE QRコード" class="mx-auto mb-3 rounded" style="width: 160px; height: 160px;" />
-
-        <p class="text-sm text-text-light">例：「大阪市の相続アパートです。一部空室で、管理が難しく売却を検討しています」。売却時期は未定でも構いません。24時間受付。</p>
-      </div>
-
-      <!-- メールアドレス -->
-      <div class="mb-10 text-center">
-        <p class="text-sm text-text-light">
-          メールでのお問い合わせ: <a href="mailto:info.arshe@arshe-corp.com" class="font-bold text-primary underline hover:text-accent">info.arshe@arshe-corp.com</a>
-        </p>
-      </div>
-
-      <!-- フォームセクション -->
-      <div class="rounded-xl border border-border bg-white p-6 shadow-sm md:p-8">
-        <h2 class="mb-2 text-lg font-bold text-primary md:text-xl">
-          フォームでのご相談（24時間受付）
-        </h2>
-        <p class="mb-6 text-sm text-text-light">
-          以下のフォームにご記入ください。通常1営業日以内にご連絡いたします。
-        </p>
+  <div class="mx-auto grid max-w-5xl items-start gap-10 px-4 py-10 md:grid-cols-[1fr_34%] md:gap-14 md:py-14">
+    <section>
+      <h2 class="font-bold mb-2 text-xl text-primary md:text-2xl">フォームでのご相談</h2>
+      <p class="mb-7 text-sm text-text-light">24時間受け付けています。通常1営業日以内にメールでお返事します。</p>
 
         <form id="contact-form" class="space-y-6">
           <!-- お名前 -->
@@ -152,7 +110,7 @@ const breadcrumbs = [
             <button
               type="submit"
               id="contact-submit-btn"
-              class="inline-block w-full rounded-lg bg-accent px-8 py-4 text-lg font-bold text-white shadow-lg transition-all hover:bg-accent-light hover:shadow-xl sm:w-auto"
+              class="inline-block w-full rounded-lg bg-accent px-8 py-4 text-lg font-bold text-white transition-colors hover:bg-primary sm:w-auto"
             >
               無料相談を申し込む
             </button>
@@ -214,14 +172,23 @@ const breadcrumbs = [
             }
           });
         </script>
-      </div>
-
-      <!-- 安心メッセージ -->
-      <div class="mt-8 rounded-lg bg-primary/5 p-5 text-center">
-        <p class="text-sm leading-relaxed text-text">
-          ご相談は<span class="font-bold text-primary">完全無料</span>です。しつこい営業は一切いたしません。<br class="hidden md:inline" /><span class="font-bold text-primary">秘密厳守</span>で対応します。
-        </p>
-      </div>
-    </div>
-  </section>
+      <p class="mt-6 text-sm text-text-light">ご相談は無料です。お預かりした情報は厳重に管理し、しつこい営業はいたしません。</p>
+    </section>
+    <aside class="border-t border-primary pt-6 md:border-t-0 md:border-l md:border-border md:pt-0 md:pl-8">
+      <h2 class="font-bold mb-3 text-xl text-primary">LINEでのご相談</h2>
+      <p class="mb-5 text-sm leading-loose">友だち追加後、物件の市区町村と困っていることをお送りください。売却時期は未定でも構いません。</p>
+      <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" target="_blank" rel="noopener noreferrer" class="line-action w-full py-3.5 text-sm">
+        <LineIcon class="h-5 w-5" />LINEで無料相談する
+      </a>
+      <img src="/images/line-qr.png" alt="空き家のミカタ LINE QRコード" class="mx-auto mt-5 hidden bg-white p-2 md:block" width="156" height="156" />
+      <p class="mt-5 text-sm leading-relaxed text-text-light">記入例「大阪市内でアパートを相続しました。空室が増え、管理が難しくなってきました」</p>
+      <h2 class="font-bold mt-8 mb-3 border-t border-border pt-6 text-xl text-primary">メールでのご相談</h2>
+      <a href="mailto:info.arshe@arshe-corp.com" class="text-sm text-primary underline underline-offset-4">info.arshe@arshe-corp.com</a>
+    </aside>
+  </div>
 </BaseLayout>
+
+<style>
+  input:not([type="radio"]), select, textarea { background: white; border-color: #6b8294; font-size: 1rem; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+</style>
