@@ -1,28 +1,29 @@
 ---
-// 下層ページ共通の写真ヒーロー帯（Ken Burns付き）
-// 全ページに写真と動きを行き渡らせるための装置。h1を内包する。
 interface Props {
   title: string;
   sub?: string;
   label?: string;
   image?: string;
 }
-const { title, sub, label, image = "/images/site/hero2.webp" } = Astro.props;
+const { title, sub, label, image } = Astro.props;
 ---
-<section class="relative overflow-hidden bg-primary-dark py-12 text-white md:py-16">
-  <div class="absolute inset-0 overflow-hidden">
-    <img
-      src={image}
-      alt=""
-      class="kenburns h-full w-full object-cover opacity-50"
-      width="1600" height="893"
-      fetchpriority="high"
-    />
-    <div class="absolute inset-0 bg-primary-dark/50"></div>
+<section class="page-heading">
+  <div>
+    {label && label !== title && <p class="label">{label}</p>}
+    <h1><span>{title}</span></h1>
+    {sub && <p class="intro">{sub}</p>}
   </div>
-  <div class="relative mx-auto max-w-4xl px-4 text-center">
-    {label && <p class="hero-enter mb-2 text-xs font-bold tracking-[0.3em] text-accent-light">{label}</p>}
-    <h1 class="serif hero-enter hero-enter-2 text-2xl leading-relaxed md:text-4xl [text-shadow:0_2px_18px_rgba(0,0,0,0.45)]">{title}</h1>
-    {sub && <p class="hero-enter hero-enter-3 mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white/85 md:text-base">{sub}</p>}
-  </div>
+  {image && <img src={image} alt="" width="400" height="255" />}
 </section>
+<style>
+  .page-heading { margin: auto; max-width: 64rem; padding: clamp(2rem, 4vw, 3.5rem) 1rem; border-bottom: 1px solid var(--color-border); display: flex; gap: 6%; align-items: center; }
+  .label { font-weight: 700; color: var(--color-accent); font-size: .95rem; letter-spacing: .12em; margin-bottom: .7rem; }
+  h1 { color: var(--color-primary); font-size: clamp(1.6rem, 3.2vw, 2.35rem); line-height: 1.55; }
+  .intro { margin-top: 1rem; line-height: 1.95; font-size: 1.0625rem; }
+  img { width: 31%; height: auto; flex: none; aspect-ratio: 1.6; object-fit: cover; }
+  @media(max-width: 700px) {
+    .page-heading { display: block; padding: 1.65rem 6% 1.85rem; }
+    .intro { font-size: 1rem; }
+    img { display: block; width: 100%; aspect-ratio: 2.6; margin-top: 1.25rem; }
+  }
+</style>

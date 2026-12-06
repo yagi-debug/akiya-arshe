@@ -1,0 +1,16 @@
+<span class="brand">
+  <img src="/favicon.svg" width="52" height="52" alt="" />
+  空き家のミカタ
+</span>
+<style>
+  .brand { display: inline-flex; align-items: center; gap: 10px; font: 800 26px/1.25 var(--font-sans); color: var(--color-primary); letter-spacing: .03em; white-space: nowrap; }
+  img { width: 52px; height: auto; background: white; }
+  @media (max-width: 1099px) {
+    .brand { font-size: 21px; gap: 7px; }
+    img { width: 43px; }
+  }
+  @media (max-width: 760px) {
+    .brand { font-size: clamp(16px, 4.62vw, 21px); gap: 6px; }
+    img { width: clamp(34px, 10vw, 43px); }
+  }
+</style>
