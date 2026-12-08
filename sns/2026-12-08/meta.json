@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "slug": "ig-2026-12-08-reel_knowledge",
+  "title": "店を続けたまま、売る相談はできる？ 相談できる3つの場合",
+  "type": "reel_knowledge",
+  "theme": "店舗・工場・倉庫",
+  "files": [
+    "reel_2026-12-08.mp4"
+  ],
+  "checks": {
+    "caption_forbidden_words": [],
+    "cta_ok": true,
+    "caption_detail_ok": true,
+    "fallback_used": false,
+    "copy_nonempty_ok": true,
+    "info_band_ok": true,
+    "title_quality_ok": true,
+    "season_ok": true,
+    "offer_stated_ok": true,
+    "cta_bridge_ok": true,
+    "caption_not_filler_ok": true,
+    "file_count_ok": true,
+    "segment_count_ok": true,
+    "dimensions_ok": true,
+    "audio_ok": true,
+    "video_ok": true,
+    "duration_ok": true,
+    "voice_credit_ok": true,
+    "bgm_ok": true,
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "duration": 58.194
+    },
+    "scene_hashes": [
+      "2591b4726299b7cc9e0622443f7da389",
+      "8ee62936ff87d4e58d1044fe7e5dba5a",
+      "ba0cd9a70fab406c59c952163660f3b8",
+      "8044d8a35d6f74529b94b13564fe4c07",
+      "30d313c3ae6082a749ff2466d5a6d83b",
+      "700277f3356c2046845332efca1a6b7f",
+      "c509482ba6eff07cfaf472b8b3a8cebe",
+      "fd78637fb4258e7d525623a5817fe5b5",
+      "d39baa10c6627c4a005e2c2ae0acb2cc"
+    ],
+    "video_scene_count": 0,
+    "total_scene_count": 9,
+    "all_scenes_animated": false,
+    "plan_structure_source": "deterministic_local",
+    "plan_rollover_fallback": false
+  },
+  "fallback_used": false,
+  "fallback_notes": [
+    "scene_01: codex_generated",
+    "scene_02: codex_generated",
+    "scene_03: codex_generated",
+    "scene_04: codex_generated",
+    "scene_05: codex_generated",
+    "scene_06: codex_generated",
+    "scene_07: codex_generated",
+    "scene_08: codex_generated",
+    "scene_09: codex_generated",
+    "h3: 3日に1回の対象外→全シーン静止画"
+  ],
+  "source_plan": "/Users/aibot/arshe/1_Projects/realestate-seller/content/CONTENT-PLAN-2026-12.md",
+  "generated_config": "/Users/aibot/arshe/1_Projects/realestate-seller/scripts/instagram/configs/generated/2026-12-08.json"
+}
