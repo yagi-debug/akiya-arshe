@@ -421,3 +421,4 @@
 - [二世帯住宅の区分登記と330㎡の特例](/guide/nisetai-jutaku-kubun-touki-shoukibo-takuchi/)
 - [名義人不明の私道｜誰が調べ誰が処分できる](/guide/shido-hyoudaibu-shoyuusha-fumei-tansaku/)
 - [遺産分割協議書と10年期限の関係](/guide/isan-bunkatsu-kyogisho-10nen-kigen/)
+- [実家を親族に売ると3000万円控除は使える?](/guide/shinzoku-kan-baibai-3000man-kojo/)
