@@ -155,7 +155,7 @@ faqs:
 - [相続不動産の譲渡所得税｜5年の起算日と取得費不明の対処](/guide/souzoku-jouto-shotokuzei-5nen-kisanbi/)
 - [取得費加算の特例｜相続税の一部が経費になる期限と計算式](/guide/shutokuhi-kasan-tokurei-souzoku/)
 - [親子共有名義の不動産を売却｜取得費・譲渡所得の按分計算](/guide/oyako-kyouyuu-shutokuhi-anbun/)
-- [不動産を売った時の税金はいくら？譲渡所得税の計算方法](/guide/selling-tax-guide/)
+- [相続不動産の譲渡所得税｜5年の起算日と取得費不明の対処](/guide/souzoku-jouto-shotokuzei-5nen-kisanbi/)
 
 ## 出典（2026年11月11日確認）
 

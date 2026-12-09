@@ -129,7 +129,7 @@ faqs:
 - [再建築不可物件の売却方法](/guide/non-rebuildable-property-sale/)
 - [旗竿地は再建築可でも売れない？](/guide/hatazao-chi-saikenchiku-ka-urenai/)
 - [市街化調整区域の実家は建て替えできる？](/guide/chosei-kuiki-tatekae-kenchiku-kyoka/)
-- [再建築不可物件 完全ハブ](/guide/saikenchifu-hub/)
+- [再建築不可物件は売れる？4つの売却方法と相場](/guide/non-rebuildable-property-sale/)
 - [大阪市24区の訳あり物件買取](/guide/osaka-city-yakuari-kaitori/)
 
 ## 出典（2026年12月1日確認）
