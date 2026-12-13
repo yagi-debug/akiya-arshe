@@ -426,3 +426,4 @@
 - [遺言での遺贈登記前に売ってよいか](/guide/yuigon-izou-touki-mae-baikyaku/)
 - [登記の住所が昔のまま｜令和10年3月31日までの義務](/guide/touki-jusho-henkou-2nen-gimu/)
 - [持分を分けて複数人に売れるか](/guide/mochibun-bunkatsu-uriwake-kanou/)
+- [相続分譲渡と共有持分売却、どちらが早い](/guide/souzokubun-jouto-vs-mochibun-baikyaku/)
