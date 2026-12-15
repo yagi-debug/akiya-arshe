@@ -212,7 +212,7 @@ faqs:
 - <a href="/guide/mitouki-fudosan-kaitori/">未登記の空き家・相続アパートは売れる？登記前に売る方法</a>
 - <a href="/guide/inheritance-registry-neglect-sale-3options/">相続登記を放置したまま売りたいときの3つの選択肢</a>
 - <a href="/guide/parent-death-house/">親が亡くなった実家をどうするか</a>
-- <a href="/guide/kijou-satei-souzoku-fudosan-shobun-method-shindan/">相続した不動産の処分方法｜診断で選ぶ</a>
+- <a href="/guide/kijou-satei-souzoku-fudosan-soudan/">机上査定とは？現地確認前に相談する方法</a>
 
 ---
 
