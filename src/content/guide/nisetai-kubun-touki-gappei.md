@@ -149,7 +149,7 @@ faqs:
 
 ただし、登記を1つにまとめた方が売りやすいのか、価格がどう変わるのかについては、当社が確認した条文も規則も何も定めていません。一般論としてお伝えできる差はありませんので、個別にご相談いただく形になります。
 
-相続税の評価で敷地の特例を使えるかどうかは、登記をまとめられるかどうかとは別の論点です。詳しくは<a href="/guide/nisetai-jutaku-kubun-touki-shoukibo-takuchi">二世帯住宅の区分登記と330㎡の特例</a>へ。条文と国税庁の資料をもとに整理しています。
+相続税の評価で敷地の特例を使えるかどうかは、登記をまとめられるかどうかとは別の論点です。詳しくは<a href="/guide/nisetai-jutaku-kubun-touki-shoukibo-takuchi/">二世帯住宅の区分登記と330㎡の特例</a>へ。条文と国税庁の資料をもとに整理しています。
 
 ---
 
@@ -207,12 +207,12 @@ faqs:
 
 ## 関連ガイド記事
 
-- <a href="/guide/nisetai-jutaku-kubun-touki-shoukibo-takuchi">二世帯住宅の区分登記と330㎡の特例</a>
-- <a href="/guide/nisekatei-jutaku-souzoku-baikyaku">二世帯住宅を相続したらどうする？売却・処分方法と税金の注意点</a>
-- <a href="/guide/mitouki-fudosan-kaitori">未登記の空き家・相続アパートは売れる？登記前に売る方法</a>
-- <a href="/guide/inheritance-registry-neglect-sale-3options">相続登記を放置したまま売りたいときの3つの選択肢</a>
-- <a href="/guide/parent-death-house">親が亡くなった実家をどうするか</a>
-- <a href="/guide/kijou-satei-souzoku-fudosan-soudan">机上査定とは？現地確認前に相談する方法</a>
+- <a href="/guide/nisetai-jutaku-kubun-touki-shoukibo-takuchi/">二世帯住宅の区分登記と330㎡の特例</a>
+- <a href="/guide/nisekatei-jutaku-souzoku-baikyaku/">二世帯住宅を相続したらどうする？売却・処分方法と税金の注意点</a>
+- <a href="/guide/mitouki-fudosan-kaitori/">未登記の空き家・相続アパートは売れる？登記前に売る方法</a>
+- <a href="/guide/inheritance-registry-neglect-sale-3options/">相続登記を放置したまま売りたいときの3つの選択肢</a>
+- <a href="/guide/parent-death-house/">親が亡くなった実家をどうするか</a>
+- <a href="/guide/kijou-satei-souzoku-fudosan-shobun-method-shindan/">相続した不動産の処分方法｜診断で選ぶ</a>
 
 ---
 
