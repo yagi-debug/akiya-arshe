@@ -428,3 +428,4 @@
 - [持分を分けて複数人に売れるか](/guide/mochibun-bunkatsu-uriwake-kanou/)
 - [相続分譲渡と共有持分売却、どちらが早い](/guide/souzokubun-jouto-vs-mochibun-baikyaku/)
 - [袋地の実家、通行料は払うのか](/guide/fukuroji-tsuukouken-shoukin-bunkatsu/)
+- [相続人の持分を買い取る、10年超で基準はどう変わる](/guide/isan-bunkatsu-mochibun-kaitori-daisho/)
