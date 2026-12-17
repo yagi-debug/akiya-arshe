@@ -94,7 +94,7 @@ faqs:
 
 もうひとつ、押さえておいていただきたい決まりがあります。国税庁の資料は、宅地への通路として専用利用している<strong>路地状敷地</strong>を私道として評価しないとしています。
 
-路地状敷地とは、旗竿地の竿の部分のような、宅地へ入るための細長い通路部分のことです。隣接する宅地とともに1画地の宅地として評価します。（出典: [国税庁 No.4622 私道の評価](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4622.htm)）。
+<span itemscope itemtype="https://schema.org/DefinedTerm"><span itemprop="name">路地状敷地</span></span>とは、旗竿地の竿の部分のような、宅地へ入るための細長い通路部分のことです。隣接する宅地とともに1画地の宅地として評価します。（出典: [国税庁 No.4622 私道の評価](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4622.htm)）。
 
 1画地というのは、評価のうえで1つのまとまりとして数える単位のことです。つまり<strong>見た目が通路でも、実家に入るためだけの通路なら、実家の敷地と一体で評価される</strong>ということです。通路部分だけを切り離して評価する、という形にはなりません。
 
