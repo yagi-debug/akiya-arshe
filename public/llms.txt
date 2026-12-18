@@ -431,3 +431,4 @@
 - [相続人の持分を買い取る、10年超で基準はどう変わる](/guide/isan-bunkatsu-mochibun-kaitori-daisho/)
 - [区分登記の二世帯住宅は1つにできる？](/guide/nisetai-kubun-touki-gappei/)
 - [自分名義の私道、税金はかかるのか](/guide/shido-koteishisanzei-souzokuzei-hyouka/)
+- [遺言執行者がいる家、相続人は売れるか](/guide/yuigon-shikkousha-souzokunin-shobun/)
