@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-19",
+  "slug": "ig-2026-12-19-reel_knowledge",
+  "title": "冬の雨で、閉めた倉庫に雨漏り。黙って売っても大丈夫？",
+  "type": "reel_knowledge",
+  "theme": "店舗・工場・倉庫",
+  "files": [
+    "reel_2026-12-19.mp4"
+  ],
+  "checks": {
+    "caption_forbidden_words": [],
+    "cta_ok": true,
+    "caption_detail_ok": true,
+    "fallback_used": false,
+    "copy_nonempty_ok": true,
+    "info_band_ok": true,
+    "title_quality_ok": true,
+    "season_ok": true,
+    "offer_stated_ok": true,
+    "cta_bridge_ok": true,
+    "caption_not_filler_ok": true,
+    "file_count_ok": true,
+    "segment_count_ok": true,
+    "dimensions_ok": true,
+    "audio_ok": true,
+    "video_ok": true,
+    "duration_ok": true,
+    "voice_credit_ok": true,
+    "bgm_ok": true,
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "duration": 59.705
+    },
+    "scene_hashes": [
+      "00f181ee68c89bcce0705b0c7b813daa",
+      "68c2a48541f673665381b5a34e04588b",
+      "e7322c807d7661d1242bf337792adf2b",
+      "9c0fd4e4d32bc59575e42c39a45b07ee",
+      "0ba514c936a0b2163743de69a6e6fae4",
+      "74ba1fa7355fde016ea764cd77af0b49",
+      "207d8c9a98ddfcc0a04804a05b96a90d",
+      "62753d12c76dff180955689563d4615c",
+      "0aa3a6346928e87d1bb3d338924a18fb"
+    ],
+    "video_scene_count": 0,
+    "total_scene_count": 9,
+    "all_scenes_animated": false,
+    "plan_structure_source": "deterministic_local",
+    "plan_rollover_fallback": false
+  },
+  "fallback_used": false,
+  "fallback_notes": [
+    "scene_01: codex_generated",
+    "scene_02: codex_generated",
+    "scene_03: codex_generated",
+    "scene_04: codex_generated",
+    "scene_05: codex_generated",
+    "scene_06: codex_generated",
+    "scene_07: codex_generated",
+    "scene_08: codex_generated",
+    "scene_09: codex_generated",
+    "h3: 3日に1回の対象外→全シーン静止画"
+  ],
+  "source_plan": "/Users/aibot/arshe/1_Projects/realestate-seller/content/CONTENT-PLAN-2026-12.md",
+  "generated_config": "/Users/aibot/arshe/1_Projects/realestate-seller/scripts/instagram/configs/generated/2026-12-19.json"
+}
