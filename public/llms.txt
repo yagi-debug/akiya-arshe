@@ -433,3 +433,4 @@
 - [自分名義の私道、税金はかかるのか](/guide/shido-koteishisanzei-souzokuzei-hyouka/)
 - [遺言執行者がいる家、相続人は売れるか](/guide/yuigon-shikkousha-souzokunin-shobun/)
 - [「分けない」約束は何年まで有効か](/guide/kyouyuu-fubunkatsu-tokuyaku-5nen/)
+- [持分買取前に使用料精算は必要?](/guide/kyouyuu-mochibun-kaitori-shiyouryo/)
