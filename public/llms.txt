@@ -434,3 +434,4 @@
 - [遺言執行者がいる家、相続人は売れるか](/guide/yuigon-shikkousha-souzokunin-shobun/)
 - [「分けない」約束は何年まで有効か](/guide/kyouyuu-fubunkatsu-tokuyaku-5nen/)
 - [持分買取前に使用料精算は必要?](/guide/kyouyuu-mochibun-kaitori-shiyouryo/)
+- [固定資産税の家屋調査、断れるのか](/guide/koteishisanzei-kaoku-chousa-kyohi/)
