@@ -436,3 +436,4 @@
 - [持分買取前に使用料精算は必要?](/guide/kyouyuu-mochibun-kaitori-shiyouryo/)
 - [固定資産税の家屋調査、断れるのか](/guide/koteishisanzei-kaoku-chousa-kyohi/)
 - [違反建築の家、是正命令は誰に来る？](/guide/ihan-kenchiku-zesei-meirei-ateshita/)
+- [土地だけの共有持分も売れるか](/guide/tochi-dake-mochibun-baikyaku-kanou/)
