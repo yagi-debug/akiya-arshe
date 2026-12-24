@@ -21,7 +21,13 @@ faqs:
 cluster: "wakeari"
 ---
 
+<section data-sec="intro">
+
 <img src="/images/kotowarareta-bukken-lp-hero.jpg" alt="不動産売却を断られ途方に暮れる人のイメージ　書類を前に頭を抱えるオーナー" width="1200" height="800" style="width:100%;height:auto;border-radius:8px;margin-bottom:1.5rem;" />
+
+</section>
+
+<section data-sec="local-faq">
 
 ## 大阪市での訳あり物件買取 — よくある質問
 
@@ -50,6 +56,10 @@ cluster: "wakeari"
 このページでは、業者が断る構造を正直に解説したうえで、当社がどうやって「断られた物件」を買い取っているのかをお伝えします。
 
 ---
+
+</section>
+
+<section data-sec="reasons">
 
 ## 不動産業者が買取を断る「5つの裏事情」
 
@@ -100,6 +110,10 @@ cluster: "wakeari"
 
 ---
 
+</section>
+
+<section data-sec="support">
+
 ## なぜ空き家のミカタなら買い取れるのか
 
 ### 直接買取だから仲介手数料の制約がない
@@ -133,6 +147,10 @@ cluster: "wakeari"
 これらのノウハウは、10年以上にわたって訳あり物件に向き合ってきた経験から生まれています。<strong>「どこに断られたか」よりも「その物件の本当の価値と可能性がどこにあるか」</strong>を考えることが、私たちのスタート地点です。
 
 ---
+
+</section>
+
+<section data-sec="cases">
 
 ## 断られた物件のよくある相談例3選（参考例）
 
@@ -172,6 +190,10 @@ cluster: "wakeari"
 - 仲介手数料：<strong>0円</strong>
 
 ---
+
+</section>
+
+<section data-sec="flow">
 
 ## 断られた後の最短ルート
 
@@ -218,6 +240,10 @@ cluster: "wakeari"
 
 ---
 
+</section>
+
+<section data-sec="consultation">
+
 ## どんな物件でも相談してください
 
 「また断られるかもしれない」という気持ちはよくわかります。しかし、<strong>当社に相談して断られたという方は、これまでほとんどいません</strong>。
@@ -251,6 +277,10 @@ cluster: "wakeari"
 
 → <a href="/satei/">無料査定の相談準備メモ（入力任意）</a>　所在地や入居状況を整理できます。価格は物件を確認して個別にご案内します。
 
+</section>
+
+<section data-sec="related">
+
 ## 関連する買取ガイド
 
 - [不動産会社に断られた後にできる5つの解決策](/guide/fudosan-kotowarareta-ato-dekiru-koto/)
@@ -259,3 +289,5 @@ cluster: "wakeari"
 - [事故物件の売却方法と告知義務](/guide/accident-property-sale/)
 - [相続アパートの買取方法](/guide/souzoku-apart-kanzen-guide/)
 - [共有持分の買取・解決方法](/guide/kyouyuu-mochibun-kaitori/)
+
+</section>
