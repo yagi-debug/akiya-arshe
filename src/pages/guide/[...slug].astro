@@ -15,6 +15,15 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+// 明示した公開LPだけを計測し、通常のガイド記事には追加しない。
+const revisitPages: Record<string, string> = {
+  "lp-saikenchifu-kaitori": "fudosan-lp-saikenchifu",
+  "lp-wakeari-bukken-kaitori": "fudosan-lp-wakeari",
+  "souzoku-apart-uritai-lp": "fudosan-lp-souzoku-apart",
+  "lp-kotowarareta-bukken-senmon-kaitori": "fudosan-lp-kotowarareta"
+};
+const revisitPage = revisitPages[entry.id];
+
 const { Content, headings } = await render(entry);
 const tocItems = headings.filter((h) => h.depth === 2).slice(0, 12);
 
@@ -259,7 +268,7 @@ const displayDate = entry.data.updatedDate || entry.data.publishDate;
 >
   <article class="mx-auto max-w-3xl px-4 py-8 md:py-12">
     <!-- 記事ヘッダー -->
-    <header class="mb-8 border-b border-border pb-6">
+    <header data-sec={revisitPage ? "hero" : undefined} class="mb-8 border-b border-border pb-6">
       <h1 class="font-bold mb-4 text-2xl leading-relaxed text-primary md:text-3xl">
         {entry.data.title}
       </h1>
@@ -316,7 +325,7 @@ const displayDate = entry.data.updatedDate || entry.data.publishDate;
     ">
       <Content />
       {faqsToShow.length > 0 && (
-        <section id={faqId} aria-labelledby={`${faqId}-heading`}>
+        <section data-sec={revisitPage ? "extra-faq" : undefined} id={faqId} aria-labelledby={`${faqId}-heading`}>
           <h2 id={`${faqId}-heading`}>{faqHeading}</h2>
           <div class="not-prose">
             <FAQ items={faqsToShow} />
@@ -450,5 +459,6 @@ const displayDate = entry.data.updatedDate || entry.data.publishDate;
       </div>
     </section>
   )}
+  {revisitPage && <script src="https://rondo.arshe1719.workers.dev/heat.js?v=20261224-revisit" data-page={revisitPage} data-revisit="1" defer is:inline></script>}
 </BaseLayout>
 )}

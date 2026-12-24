@@ -22,6 +22,8 @@ faqs:
 cluster: "non-rebuildable"
 ---
 
+<section data-sec="intro">
+
 > **TL;DR — 再建築不可 接道義務 買取**
 > 接道義務違反（幅員4m未満・接道幅2m未満・無道路地）の再建築不可物件は一般仲介では売れなくても、**訳あり専門の買取業者なら現況のまま直接買取が可能**。買取価格は市場価格の40〜70%が目安（接道状況による）。相続登記前・残置物あり・空き家でも対応。空き家のミカタ（宅建業者・大阪府知事(1)第65646号）は大阪・近畿対応で最短7日での現金化に対応。
 
@@ -36,6 +38,10 @@ cluster: "non-rebuildable"
 
 ---
 
+</section>
+
+<section data-sec="local-faq">
+
 ## 大阪市の再建築不可物件は買取できますか？
 
 **はい、大阪市内全24区の再建築不可物件を買取対応しています。** 大阪市内の再建築不可案件は、接道義務違反（幅員4m未満・接道幅2m未満・無道路地）が原因のケースが大半です。宅建業者（大阪府知事(1)第65646号）が直接買取するため、一般仲介で断られた物件でも現況のまま最短7日で現金化できます。
@@ -44,6 +50,10 @@ cluster: "non-rebuildable"
 
 ---
 
+</section>
+
+<section data-sec="concerns">
+
 ## 「再建築不可で売れない」に悩んでいませんか？
 
 再建築不可物件は、一般の不動産会社では「取り扱い不可」と断られることが多く、インターネットに掲載しても住宅ローンが使えないため買い手がほとんどつきません。
@@ -51,6 +61,10 @@ cluster: "non-rebuildable"
 こうした物件の売却は**専門知識が不可欠**です。当社の宅地建物取引業者（大阪府知事(1)第65646号）が直接対応し、接道状況・合筆の可能性・近隣相場を踏まえて適正価格を提示します。
 
 ---
+
+</section>
+
+<section data-sec="reasons">
 
 ## 再建築不可になる主な理由と対応
 
@@ -64,6 +78,10 @@ cluster: "non-rebuildable"
 | **建築基準法上の道路でない通路** | 私道・位置指定道路なし | ✅ 対応可 |
 
 ---
+
+</section>
+
+<section data-sec="price">
 
 ## 買取価格の目安（坪単価・築年数別）
 
@@ -88,6 +106,10 @@ cluster: "non-rebuildable"
 
 ---
 
+</section>
+
+<section data-sec="schedule">
+
 ## 相談から現金化までのスケジュール
 
 ```
@@ -106,6 +128,10 @@ STEP 5: 決済・所有権移転・現金振込
 
 ---
 
+</section>
+
+<section data-sec="comparison">
+
 ## 再建築不可 買取 vs 仲介
 
 再建築不可物件を一般仲介に出すことがなぜ非効率かを整理します。
@@ -119,6 +145,10 @@ STEP 5: 決済・所有権移転・現金振込
 | 内見対応 | 何度も必要 | **不要** |
 
 ---
+
+</section>
+
+<section data-sec="cases">
 
 ## よくある相談ケース（参考例）
 
@@ -138,6 +168,10 @@ STEP 5: 決済・所有権移転・現金振込
 
 ---
 
+</section>
+
+<section data-sec="guides">
+
 ## 関連するガイド記事
 
 - <a href="/guide/saikenchifu-kaitori-jirei/">再建築不可物件の買取 参考事例5選｜袋地・2m未満接道・旗竿地の解決ストーリー</a>
@@ -145,6 +179,10 @@ STEP 5: 決済・所有権移転・現金振込
 - <a href="/guide/saikenchifu-osaka-uri-jirei/">大阪市の再建築不可物件｜仲介で売れなかった3つの失敗パターンと買取解決事例3件【2026年版】</a>
 - <a href="/guide/furui-akiya-kekkan-kaitori/">雨漏り・傾き・老朽化した家でも売れる？現況買取の仕組みと3つの解決策【2026年版】</a>
 - <a href="/guide/osaka-city-yakuari-kaitori/">大阪市の訳あり物件の買取</a>
+
+</section>
+
+<section data-sec="documents">
 
 ## 査定に必要な書類
 
@@ -167,8 +205,14 @@ LINE・電話・メールどちらでもOK。大阪・近畿対応<br>
 
 → <a href="/satei/">無料査定の相談準備メモ（入力任意）</a>　所在地や入居状況を整理できます。価格は物件を確認して個別にご案内します。
 
+</section>
+
+<section data-sec="related">
+
 ## 関連情報（詳しく知りたい方へ）
 
 - [再建築不可物件の売却方法・相場を詳しく解説](/guide/non-rebuildable-property-sale/)
 - [大阪市の訳あり物件の買取](/guide/osaka-city-yakuari-kaitori/)
 - [共有持分の買取・売却方法](/guide/kyouyuu-mochibun-kaitori/)
+
+</section>
