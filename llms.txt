@@ -438,3 +438,4 @@
 - [違反建築の家、是正命令は誰に来る？](/guide/ihan-kenchiku-zesei-meirei-ateshita/)
 - [土地だけの共有持分も売れるか](/guide/tochi-dake-mochibun-baikyaku-kanou/)
 - [遺産分割協議書に鑑定費用の精算を書くか](/guide/isan-bunkatsu-kyogisho-kantei-hiyou-kakikata/)
+- [近畿の低未利用地、100万円控除は使えるか](/guide/kinki-teimiriyou-tochi-100man-kojo/)
