@@ -439,3 +439,4 @@
 - [土地だけの共有持分も売れるか](/guide/tochi-dake-mochibun-baikyaku-kanou/)
 - [遺産分割協議書に鑑定費用の精算を書くか](/guide/isan-bunkatsu-kyogisho-kantei-hiyou-kakikata/)
 - [近畿の低未利用地、100万円控除は使えるか](/guide/kinki-teimiriyou-tochi-100man-kojo/)
+- [業者への売却、後からやめられる？](/guide/kaitori-urinushi-cooling-off/)
