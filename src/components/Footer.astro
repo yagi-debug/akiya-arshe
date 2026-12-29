@@ -28,64 +28,101 @@ const siteLinks = [
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="bg-white text-primary">
-  <div class="mx-auto max-w-6xl px-4 py-14">
-    <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
-      <!-- ブランド + 会社情報 -->
-      <div>
-        <a href="/" class="mb-4 inline-flex"><Brand /></a>
-        {variant === "business" ? (
-          <p class="mb-4 text-base leading-relaxed text-primary">
-            空き家・相続アパート・再建築不可などの訳あり不動産と、工場・倉庫・店舗付き住宅の売却相談を、大阪・近畿で受けています。
-          </p>
-        ) : (
-        <p class="mb-4 text-base leading-relaxed text-primary">
-          相続アパート・空き家・再建築不可・共有持分・事故物件など、訳あり不動産の直接買取専門。
-          大阪を中心に近畿の物件を扱っています。
+<footer class="site-foot">
+  <div class="foot-in">
+    <!-- ブランド + 会社情報 -->
+    <div class="foot-about">
+      <a href="/" class="foot-brand"><Brand white /></a>
+      {variant === "business" ? (
+        <p class="foot-lead">
+          <span class="nb">空き家・</span><span class="nb">相続アパート・</span><span class="nb">再建築不可などの</span><span class="nb">訳あり不動産と、</span><span class="nb">工場・倉庫・</span><span class="nb">店舗付き住宅の</span><span class="nb">売却相談を、</span><span class="nb">大阪・近畿で</span><span class="nb">受けています。</span>
         </p>
-        )}
-        <div class="space-y-1 text-sm leading-relaxed text-primary">
-          <p>合同会社アルシェ（宅建業免許: 大阪府知事 (1) 第65646号）</p>
-          <p>〒544-0002 大阪府大阪市生野区小路3-17-19</p>
-          <p class="pt-2">所属団体:</p>
-          <p>公益社団法人 全日本不動産協会</p>
-          <p>公益社団法人 不動産保証協会</p>
-          <p>一般社団法人 全国不動産協会</p>
-        </div>
-      </div>
-
-      <!-- 対応物件 -->
-      <div>
-        <h3 class="mb-4 text-base font-bold tracking-widest text-primary">対応物件から探す</h3>
-        <ul class="space-y-2.5 text-base">
-          {guideLinks.map((link) => (
-            <li>
-              <a href={link.href} class="inline-block py-1 text-primary underline-offset-4 hover:underline">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- サイトマップ -->
-      <div>
-        <h3 class="mb-4 text-base font-bold tracking-widest text-primary">サイトマップ</h3>
-        <ul class="space-y-2.5 text-base">
-          {siteLinks.map((link) => (
-            <li>
-              <a href={link.href} class="inline-block py-1 text-primary underline-offset-4 hover:underline">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+      ) : (
+      <p class="foot-lead">
+        <span class="nb">相続アパート・</span><span class="nb">空き家・</span><span class="nb">再建築不可・</span><span class="nb">共有持分・</span><span class="nb">事故物件など、</span><span class="nb">訳あり不動産の</span><span class="nb">直接買取専門。</span>{" "}<span class="nb">大阪を中心に</span><span class="nb">近畿の物件を</span><span class="nb">扱っています。</span>
+      </p>
+      )}
+      <div class="foot-corp">
+        <p><span class="nb">合同会社アルシェ</span><span class="nb">（宅建業免許: 大阪府知事 (1) <span class="nb">第65646号）</span></span></p>
+        <p><span class="nb">〒544-0002</span> <span class="nb">大阪府大阪市生野区小路3-17-19</span></p>
+        <p class="foot-org">所属団体:</p>
+        <p>公益社団法人 全日本不動産協会</p>
+        <p>公益社団法人 不動産保証協会</p>
+        <p>一般社団法人 全国不動産協会</p>
       </div>
     </div>
 
-    <!-- コピーライト -->
-    <div class="mt-10 border-t border-border pt-6 text-center text-sm text-primary">
-      <p>&copy; {currentYear} 空き家のミカタ（宅建業免許: 大阪府知事 (1) 第65646号） All Rights Reserved.</p>
+    <!-- 対応物件 -->
+    <div class="foot-nav">
+      <h3>対応物件から探す</h3>
+      <ul>
+        {guideLinks.map((link) => (
+          <li>
+            <a href={link.href}>
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <!-- サイトマップ -->
+    <div class="foot-nav">
+      <h3>サイトマップ</h3>
+      <ul>
+        {siteLinks.map((link) => (
+          <li>
+            <a href={link.href}>
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </div>
+
+  <!-- コピーライト -->
+  <div class="foot-copy">
+    <p><span class="nb">&copy; {currentYear} 空き家のミカタ</span><span class="nb">（宅建業免許: 大阪府知事 (1) <span class="nb">第65646号）</span></span> <span class="nb">All Rights Reserved.</span></p>
+  </div>
 </footer>
+
+<style>
+  /* 紺のベタに白い文字。見出しは山吹の札（朱の棒つき）、リンクは白い線の下に点線で区切って並べる。会社の情報は白い枠で囲む */
+  .site-foot { border-top: 0; background: var(--color-primary); color: #fff; }
+  .foot-nav, .foot-copy { font-feature-settings: "palt"; }
+  .foot-in { display: grid; gap: 34px; max-width: 1072px; margin-inline: auto; padding: 36px 16px 40px; }
+  .foot-brand { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 14px; }
+  .foot-brand :global(.brand) { color: #fff; font-weight: 900; }
+  .foot-lead { font-size: 1rem; font-weight: 500; line-height: 1.85; }
+  .foot-corp { margin-top: 16px; padding: 13px 16px 14px; border: 2px solid #fff; font-size: .9375rem; line-height: 1.8; }
+  .foot-org { margin-top: 10px; padding-top: 10px; border-top: 2px dotted rgba(255, 255, 255, .6); font-weight: 700; }
+  .foot-nav h3 { width: fit-content; padding: 2px 12px 2px 9px; border-left: 6px solid var(--color-shu); background: var(--color-yamabuki); color: var(--color-primary); font-size: 1.0625rem; font-weight: 900; letter-spacing: .06em; line-height: 1.6; text-wrap: wrap; }
+  .foot-nav ul { margin-top: 10px; border-top: 3px solid #fff; }
+  .foot-nav a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; padding: 8px 4px; border-bottom: 2px dotted rgba(255, 255, 255, .5); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1.5; }
+  .foot-nav a::after { content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px; border-style: solid; border-color: var(--color-yamabuki); border-width: 2.5px 2.5px 0 0; rotate: 45deg; }
+  .foot-nav a:hover { background: var(--color-primary-dark); }
+  .site-foot a:focus-visible { outline-color: #fff; }
+  .foot-copy { padding: 14px 16px; background: var(--color-primary-dark); color: rgba(255, 255, 255, .9); font-size: .8125rem; line-height: 1.7; text-align: center; }
+  /* スマホでは、フッターの下に固定ボタン用の空き（64px）が続く。固定ボタン（60px）との間に白い帯が残らないよう、空きを下端の帯と同じ色で埋める。
+     ぼかしの無い色面で、ページの高さは変えない（空きの無いページでは画面の外に出るだけ） */
+  @media (max-width: 767px) {
+    .site-foot { box-shadow: 0 64px 0 var(--color-primary-dark); }
+  }
+  /* 語のかたまりの途中で折り返さない */
+  .nb { display: inline-block; }
+  /* タブレット: 上に会社の説明（左に文、右に会社情報の箱）、下にリンクの列を2つ */
+  @media (min-width: 768px) {
+    .foot-in { grid-template-columns: 1fr 1fr; gap: 34px 30px; padding: 50px 16px 56px; }
+    .foot-about { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 30px; align-items: start; }
+    .foot-brand { justify-self: start; }
+    .foot-brand, .foot-lead { grid-column: 1; }
+    .foot-corp { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; }
+  }
+  /* PC: 3列 */
+  @media (min-width: 1024px) {
+    .foot-in { grid-template-columns: 1.35fr 1fr 1fr; gap: 44px; }
+    .foot-about { grid-column: auto; display: block; }
+    .foot-corp { margin-top: 16px; }
+  }
+</style>

@@ -9,6 +9,10 @@
   --color-accent-light: #f9db83;
   --color-accent-soft: #edf3f7;
   --color-line: #087843;
+  /* ロゴの3色から。山吹は背景の円（#f9d77f）と同じ色相で色面に使う濃さ、朱はネクタイの色、生成りは山吹を薄くした地 */
+  --color-yamabuki: #f5c13d;
+  --color-shu: #c24c2c;
+  --color-kinari: #fdf6e3;
   --color-bg: #fff;
   --color-bg-dark: #f4f7f9;
   --color-text: #273947;

@@ -1,0 +1,63 @@
+---
+import LineIcon from './LineIcon.astro';
+import { openDraft } from '../data/seller-chat';
+interface Props { title: string; cluster?: string; url: string }
+const { title, cluster, url } = Astro.props;
+const subject = title + ' ' + cluster;
+const options = [
+  [/共有|持分|共有者|shared-ownership/, '自分の持分だけでも売れますか？', '家全体を売る話がまとまっていなくても、当社が持分の買取を検討するために必要な確認事項をお伝えします。', '持分について聞く'],
+  [/再建築|接道|旗竿|私道|袋地|non-rebuildable/, '建て替えが難しい家も、そのまま売れますか？', '道幅が分からなくても大丈夫です。今の建物を使う前提で、どの資料から確認できるかお返しします。', '建て替えが難しい家を相談'],
+  [/解体|更地|取壊|取り壊/, '解体を頼む前に、建物を残したまま売れますか？', '解体の見積書には、建物ごと引き取る場合の金額は載りません。当社で現状のまま買い取れるか、何を確認すれば比べられるかをお返しします。', '解体前に聞く'],
+  [/残置|家財|遺品|片付|荷物|ゴミ屋敷|家具/, '家具や荷物はどこまで残せますか？', '写真があれば１枚から。当社が引き取りを検討できる物と、先に分けておきたい物をお伝えします。写真がなくても相談できます。', '残せる荷物を聞く'],
+  [/雨漏|修繕|修理|リフォーム|ボロボロ|傷み|老朽|傾き|シロアリ/, '傷んだ家でも直さずに売れますか？', '修理を頼む前に、傷んでいる場所だけ教えてください。今の状態で買取を検討するために必要な確認をお伝えします。', '修理前に聞く'],
+  [/断られ|売れない|売れなかった|訳あり|買取不可/, 'ほかで断られた家も相談できますか？', '断られた理由は覚えている範囲で大丈夫です。当社でも難しい条件と、改めて調べられることを分けてお返しします。', '買取の条件を聞く'],
+  [/アパート|収益物件|貸家|賃貸中|入居者|借家人/, '入居中の部屋があっても売れますか？', '空室と入居中の戸数が分かれば、貸したままの買取を検討するために必要な資料をお伝えします。', '入居中の売却を聞く'],
+  [/事故物件|孤独死|特殊清掃|accident/, '事情のある家も今のまま相談できますか？', '初めに詳しい経緯や個人名を書く必要はありません。当社が引き取れるかを判断するための確認事項をお返しします。', '今の状態で相談する'],
+  [/放置|維持費|管理費|固定資産税|特定空家|特定空き家|空き家対策/, '維持費のかかる家を手放すとき、何にお金がかかりますか？', '今のまま引き渡す場合に、売主が別に払う費用と、当社の買取条件に含められる費用を分けて確認します。', '手放す費用を聞く'],
+  [/相続|実家|親の家|遺産|inheritance/, '相続した家を今のまま売ると、いくら残りますか？', '売却は未定でも大丈夫です。買取額の目安を出すために必要なことと、別にかかる費用を家族に見せられる形でお返しします。', '実家の手取りを聞く'],
+] as const;
+const [, question, answer, action] = options.find(([pattern]) => pattern.test(subject)) ??
+  [null, 'このまま売る場合、先に何をすればいいですか？', '費用をかける前に、今の状態で当社が引き取れるか、先に確かめたいことを一つずつお伝えします。', '今のまま売れるか聞く'];
+---
+<aside class="seller-invite not-prose" aria-label="物件ごとの無料相談">
+  <p class="seller-kicker">近畿の物件をお持ちの方へ</p>
+  <p class="seller-question">{question}</p>
+  <p>{answer}</p>
+  <a href={url} class="line-action" target="_blank" rel="noopener noreferrer" data-rondo-cta><LineIcon />LINEで{action}（無料）</a>
+  <p class="seller-next">友だち追加後、上の質問を送ると担当者が返信します。片付け・解体・修理の前後で手取りを比べるシートも使えます。</p>
+  <button type="button" class="seller-copy">質問をコピー</button>
+  <a class="seller-existing" href={openDraft(question)} rel="noreferrer" data-draft>登録済みの方はトークで開く</a>
+</aside>
+<script is:inline>
+  // 本文は旧形式のHTMLとMarkdownが混在する。本文直下の要約を優先し、表やリストは分割しない。
+  (() => {
+    const box = document.currentScript.previousElementSibling;
+    const body = box.parentElement;
+    const intro = Array.from(body.children).slice(0, 14).filter(el =>
+      el !== box && el.matches('p,blockquote,div,section,ul,ol,table') &&
+      el.textContent.trim().length >= 35 && !el.querySelector('nav,form,h2,h3,a[href*="auth/line"]') &&
+      !/目次|この記事の内容/.test(el.textContent.slice(0, 18)));
+    const summary = intro.find(el => /結論|要点|ポイント|TL;DR|まとめると/.test(el.textContent.slice(0, 28)));
+    const after = summary || intro[Math.min(1, intro.length - 1)];
+    if (after) after.after(box);
+    else body.prepend(box);
+    const copy = box.querySelector('.seller-copy');
+    copy.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(box.querySelector('.seller-question').textContent); copy.textContent='コピーしました'; }
+      catch { copy.textContent='上の質問を長押ししてコピー'; }
+    });
+    box.querySelector('[data-draft]').addEventListener('click', () => {
+      window.gtag?.('event','seller_draft_open',{source:'guide'});
+    });
+  })();
+</script>
+<style is:inline>
+  .seller-invite { margin: 1.8rem 0; padding: clamp(18px,4vw,28px); border-top: 4px solid #123d62; background: #f1f6f9; color:#273947; font-size: 16px; line-height:1.75; }
+  .seller-invite p { margin:0; }
+  .seller-invite .seller-kicker { font-weight:700; color:#245e85; font-size:14px; }
+  .seller-invite .seller-question { font-size:clamp(19px,4vw,22px); font-weight:700; line-height:1.55; margin:6px 0 10px; color:#123d62; }
+  .seller-invite .line-action { display:flex; padding:13px 10px; margin:16px 0 10px; font-size:16px; color:white; text-decoration:none; text-align:center; line-height:1.55; }
+  .seller-invite .seller-next { font-size:15px; }
+  .seller-invite .seller-copy { margin-right:14px; cursor:pointer; }
+  .seller-invite .seller-copy, .seller-invite .seller-existing { display:inline-block; padding:12px 0 0; color:#174f76; font-weight:600; font-size:15px; text-decoration:underline; text-underline-offset:4px; min-height:44px; }
+</style>

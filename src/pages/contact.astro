@@ -172,6 +172,23 @@ const breadcrumbs = [
             }
           });
         </script>
+        <script>
+          // トップの査定フォームで選んだ種別・府県・市区町村を、該当欄へ入れる。値は sessionStorage から受け取り、読んだらすぐ消す。
+          try {
+            const START_KEY = "akiya-satei-start";
+            const raw = sessionStorage.getItem(START_KEY);
+            if (raw) {
+              sessionStorage.removeItem(START_KEY);
+              const start = JSON.parse(raw) as { type?: unknown; pref?: unknown; city?: unknown };
+              const typeInput = Array.from(document.querySelectorAll<HTMLInputElement>('#contact-form input[name="property_type"]')).find((el) => el.value === start.type);
+              if (typeInput) typeInput.checked = true;
+              const prefSelect = document.getElementById("location-pref") as HTMLSelectElement | null;
+              if (prefSelect && typeof start.pref === "string" && start.pref && Array.from(prefSelect.options).some((opt) => opt.value === start.pref)) prefSelect.value = start.pref;
+              const cityInput = document.getElementById("location") as HTMLInputElement | null;
+              if (cityInput && typeof start.city === "string" && start.city.trim()) cityInput.value = start.city.trim().slice(0, 80);
+            }
+          } catch { /* 引き継げなくても、フォームは空のまま使える */ }
+        </script>
       <p class="mt-6 text-sm text-text-light">ご相談は無料です。お預かりした情報は厳重に管理し、しつこい営業はいたしません。</p>
     </section>
     <aside class="border-t border-primary pt-6 md:border-t-0 md:border-l md:border-border md:pt-0 md:pl-8">

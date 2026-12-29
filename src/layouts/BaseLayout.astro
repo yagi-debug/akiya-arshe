@@ -372,7 +372,7 @@ const allSchemas = schema ? [organizationSchemaForPage, websiteSchema, schema] :
     <Footer variant={variant} />
 
     <!-- モバイルCTAバーに隠れないための余白 -->
-    <div class="h-16 md:hidden" aria-hidden="true"></div>
+    {(showContactCta || /* トップは固定ボタンをページの側で出している */ Astro.url.pathname === "/") && <div class="h-16 md:hidden" aria-hidden="true"></div>}
     {showContactCta && <CtaDock lineRef={lineRef} variant={variant} />}
   </body>
 </html>

@@ -4,6 +4,8 @@
 // PDFの実体は public/tokuten/*.pdf（生成元: /Users/aibot/arshe/1_Projects/realestate-seller/tokuten/）。
 import BaseLayout from "../layouts/BaseLayout.astro";
 
+import SellerBenefit from '../components/SellerBenefit.astro';
+
 const items = [
   {
     num: "①",
@@ -39,17 +41,15 @@ const items = [
 ---
 
 <BaseLayout
-  title="友だち追加特典の受け取り｜空き家のミカタ"
-  description="LINE友だち追加ありがとうございます。5つの特典資料（PDF）はこのページからダウンロードできます。"
+  title="売る前の手取り比較と資料５点｜空き家のミカタ"
+  description="片付け、解体、修理を頼む前に、今のまま売る場合と手元に残る額を比べられます。"
   noindex={true}
+  showContactCta={false}
 >
-  <section class="mx-auto max-w-3xl px-4 py-12 md:py-16">
-    <p class="mb-2 text-center text-xs font-bold tracking-[0.3em] text-accent">LINE友だち追加特典</p>
-    <h1 class="font-bold mb-3 text-center text-2xl text-primary md:text-3xl">5つの特典資料を受け取る</h1>
-    <p class="mb-8 text-center text-sm leading-relaxed text-text-light">
-      友だち追加ありがとうございます。下のボタンからPDFをダウンロードしてご利用ください。<br class="hidden md:block" />
-      印刷してご家族との話し合いにもお使いいただけます。
-    </p>
+  <section class="mx-auto max-w-3xl px-4 py-8">
+    <SellerBenefit />
+    <h2 id="papers" class="font-bold mt-8 mb-3 text-2xl text-primary">家族と使える無料資料５点</h2>
+    <p class="mb-5 text-sm text-text-light">必要なものだけ開いて、保存や印刷ができます。</p>
 
     <div class="space-y-4">
       {items.map((item) => (
