@@ -1,16 +1,27 @@
+---
+// 筆の名前と判子のロゴ。white は紺の地（フッター）用。画面に文字は出さず、alt が名前になる
+interface Props {
+  white?: boolean;
+}
+const { white = false } = Astro.props;
+---
 <span class="brand">
-  <img src="/favicon.svg" width="52" height="52" alt="" />
-  空き家のミカタ
+  {white ? (
+    <img class="is-white" src="/images/site/logo-white.svg" alt="空き家のミカタ" width="187" height="28" loading="lazy" />
+  ) : (
+    <img src="/images/site/logo-color.svg" alt="空き家のミカタ" width="293" height="44" decoding="async" fetchpriority="high" />
+  )}
 </span>
 <style>
-  .brand { display: inline-flex; align-items: center; gap: 10px; font: 800 26px/1.25 var(--font-sans); color: var(--color-primary); letter-spacing: .03em; white-space: nowrap; }
-  img { width: 52px; height: auto; background: white; }
-  @media (max-width: 1099px) {
-    .brand { font-size: 21px; gap: 7px; }
-    img { width: 43px; }
+  .brand { display: inline-flex; align-items: center; }
+  /* ヘッダー: 右のボタンに掛からない幅にする（幅768からは高さ44px） */
+  img { width: min(293px, calc(100vw - 173px)); height: auto; }
+  /* フッター: 前の文字の名前の行の高さに近い高さ */
+  img.is-white { width: auto; height: 24px; }
+  @media (min-width: 761px) {
+    img.is-white { height: 28px; }
   }
-  @media (max-width: 760px) {
-    .brand { font-size: clamp(16px, 4.62vw, 21px); gap: 6px; }
-    img { width: clamp(34px, 10vw, 43px); }
+  @media (min-width: 1100px) {
+    img.is-white { height: 32px; }
   }
 </style>

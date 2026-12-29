@@ -15,11 +15,17 @@ const LINE_URL = `https://line.arshe1719.workers.dev/auth/line?ref=${lineRef}`;
   </div>
 </div>
 <style>
-  .dock { position: fixed; inset: auto 0 0; z-index: 50; background: var(--color-bg); border-top: 1px solid var(--color-border); transition: translate .25s; }
+  /* 平らな札を2つ（LINE は緑、もう1つは紺）。生成りの地の上の端に、紺の太い線を1本引く。
+     緑の地と hover は global.css の .line-action（--color-line）のまま。トップの LINE の札と同じ白い内線を入れる */
+  .dock { position: fixed; inset: auto 0 0; z-index: 50; border-top: 3px solid var(--color-primary); background: var(--color-kinari); transition: translate .25s; }
   .dock[inert] { visibility: hidden; }
-  .dock-inner { display: flex; gap: 8px; padding: 7px 12px; }
-  .dock-line { flex: 3; justify-content: center; min-height: 44px; padding: 10px 6px; border-radius: 0; font-size: .95rem; }
-  .dock-secondary { flex: 2; display: flex; align-items: center; justify-content: center; border: 1px solid var(--color-primary); border-radius: 0; min-height: 44px; padding: 8px 4px; color: var(--color-primary); font-size: .9rem; font-weight: 700; text-align: center; }
+  .dock-inner { display: flex; gap: 8px; padding: 5px 10px 6px; }
+  .dock-line { position: relative; flex: 3; justify-content: center; min-height: 46px; padding: 6px; border-radius: 4px; font-size: .95rem; font-weight: 900; }
+  .dock-line::before { content: ""; position: absolute; inset: 3px; border: 1.5px solid #fff; pointer-events: none; }
+  .dock-secondary { flex: 2; display: flex; align-items: center; justify-content: center; min-height: 46px; padding: 6px 4px; border-radius: 4px; background: var(--color-primary); color: #fff; font-size: .9rem; font-weight: 900; text-align: center; }
+  .dock-secondary:hover { background: var(--color-primary-dark); }
+  /* 選んだときの枠は、上の紺の線と画面の下端に掛からないよう、札の近くに出す */
+  .dock a:focus-visible { outline-offset: 2px; }
   @media (min-width: 768px) { .dock { display: none; } }
 </style>
 <script>
