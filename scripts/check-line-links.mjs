@@ -54,7 +54,9 @@ function check(file) {
       re.lastIndex = 0;
       for (const m of line.matchAll(re)) {
         const url = m[0];
-        if (!ALLOWED.test(url)) violations.push(`${file}:${i + 1}: ${url}`);
+        // 公式アカウントのトーク入力欄を開く固定の宛先だけを専用ファイルで許す。
+        const draft = file === 'src/data/seller-chat.ts' && url === 'https://line.me/R/oaMessage/%40661orwga/?';
+        if (!draft && !ALLOWED.test(url)) violations.push(`${file}:${i + 1}: ${url}`);
       }
     }
     TEL_RE.lastIndex = 0;
@@ -76,4 +78,4 @@ if (violations.length > 0) {
   console.error(`計${violations.length}件。記事生成がURLを創作した可能性が高い。正URLに直してから再実行してください。`);
   process.exit(1);
 }
-console.log('✓ LINE導線URL検問OK（lin.ee残存なし・入口URLはref=hp/llmsのみ）');
+console.log('✓ LINE導線URL検問OK（友だち追加の計測URLと相談用の固定宛先）');

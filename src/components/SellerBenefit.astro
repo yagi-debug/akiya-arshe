@@ -1,0 +1,193 @@
+---
+import LineIcon from './LineIcon.astro';
+import { openDraft } from '../data/seller-chat';
+const cases = [
+  { job:'片付け', before:'荷物を残す', after:'空にする', question:'家具や荷物を残したまま売れますか？ こちらで片付ける物と、別に払う費用を教えてください。', reply:'たとえば「タンスはありますが、家族の写真だけ持ち帰りたい」というご相談なら、当社で引き取りを検討できる家財と、先に分けておく物を整理します。' },
+  { job:'解体', before:'建物を残す', after:'更地にする', question:'解体を頼む前に、建物付きで買い取れるか、こちらの負担が何にかかるか教えてください。', reply:'解体の見積書では分からない、建物を残して当社が買う場合の条件と、売主側に残る作業を整理します。' },
+  { job:'修理', before:'直さず売る', after:'直して売る', question:'修理前の状態で買い取れますか？ 引き渡しまでに必要な作業と費用を教えてください。', reply:'傷んでいる場所を伺い、現状で引き取れるかを確認します。安全のために急ぐ対応と、売るためだけの工事を分けてお返しします。' }
+];
+---
+<section id="compare" aria-labelledby="benefit-title">
+  <div class="benefit-top"><span class="tracking-[0.3em]">LINE友だち特典</span><a href="#papers">資料５点を見る ↓</a></div>
+  <h1 id="benefit-title">お金をかけてから売ると、<br/>手元に多く残る？</h1>
+  <p class="lead">たとえば、片付けに30万円かけて売値が20万円上がっても、手元に残るのは片付けない方が10万円多くなります。</p>
+  <a class="skip-money" href="#ask">見積もりがない方は、金額を入れずに相談へ ↓</a>
+  <div class="benefit-sheet">
+    <fieldset>
+      <legend>これから何を頼む予定ですか？</legend>
+      <div class="choices">
+        {cases.map((c,i) => <label><input type="radio" name="work" value={i} checked={i===0} /><span>{c.job}</span></label>)}
+      </div>
+    </fieldset>
+    <div class="sheet-head"><h2>２つの売り方を比較</h2><button type="button" id="sample">例を試す</button></div>
+    <p class="hint">未定の欄は空白のままで大丈夫です。別払いがなければ「0」と入れてください。</p>
+    <table aria-label="手元に残る額の比較">
+      <thead><tr><th scope="col">単位：万円</th><th id="as-is" scope="col">荷物を残す</th><th id="prepared" scope="col">空にする</th></tr></thead>
+      <tbody>
+        {['売値','別払い'].map((label,i)=><tr>
+          <th scope="row" id={'row'+i}>{label}</th>
+          {['as-is','prepared'].map((name,k)=><td><input type="text" inputmode="decimal" aria-labelledby={name+' row'+i+' unit'} autocomplete="off" maxlength="14" placeholder="未定" data-amount={i*2+k} /></td>)}
+        </tr>)}
+        <tr class="amount"><th scope="row">差引額</th><td id="netA">未定</td><td id="netB">未定</td></tr>
+      </tbody>
+    </table>
+    <span id="unit" class="sr-only">万円</span>
+    <p class="hint">別払いには、作業代や仲介手数料など売値からまだ引かれていない費用を合計します。差引額は入力した費用だけを引いた額です。税金やローン残高は自動計算しません。</p>
+    <div class="sheet-foot"><span id="mode">入力した金額は送信しません</span><button type="button" id="clear">入力を消す</button></div>
+  </div>
+  <div class="reply-panel" aria-live="polite">
+    <p id="comparison">見積もりがなくても、先に聞けることがあります。</p>
+    <p id="gap">実家の家具をどこまで残せるかは、引き取る会社の条件で変わります。</p>
+  </div>
+  <section class="request" id="ask">
+    <h2>うちの場合は、何を省ける？</h2>
+    {cases.map((c,i)=><div data-request={i} hidden={i!==0} data-before={c.before} data-after={c.after} data-job={c.job}>
+      <p>{c.reply}</p>
+      <p class="promise">担当者が、家族で見返せるように「そのまま引き取れる範囲」「別払いの費用」「まだ確認が必要な点」をLINEでお返しします。</p>
+      <blockquote>{c.question}</blockquote>
+      <a class="line-action" data-chat href={openDraft(c.question)} rel="noreferrer"><LineIcon />この質問をLINEで開く</a>
+      <p class="hint">質問文だけが入ります。書き直してから送れます。売却は未定でも大丈夫です。</p>
+      <button type="button" class="copy-question">質問をコピーする</button>
+      <span class="copy-status" role="status"></span>
+    </div>)}
+    <p class="hint">LINEが開かないときは、上の文を「空き家のミカタ」のトークに貼って送ってください。</p>
+  </section>
+</section>
+<script>
+  import { openDraft } from '../data/seller-chat';
+  const sheet = document.querySelector<HTMLElement>('#compare')!;
+  const fields = [...sheet.querySelectorAll<HTMLInputElement>('[data-amount]')];
+  const panels = [...sheet.querySelectorAll<HTMLElement>('[data-request]')];
+  const out = (id:string, text:string) => { document.getElementById(id)!.textContent = text; };
+  const questions=panels.map(p=>p.querySelector('blockquote')!.textContent!.trim());
+  const amt = (yen:number) => (yen/10000).toLocaleString('ja-JP',{maximumFractionDigits:4});
+  const money = (yen:number) => amt(yen) + '万円';
+  let example = false;
+  function refresh() {
+    const choice=Number(sheet.querySelector<HTMLInputElement>('input[name="work"]:checked')!.value);
+    panels.forEach((p,i)=>p.hidden=i!==choice);
+    const {before,after,job}=panels[choice].dataset;
+    out('as-is',before!); out('prepared',after!);
+    const values=fields.map(input=>{
+      const s=input.value.normalize('NFKC').trim();
+      const valid=/^(?:\d{1,7}|\d{1,3}(?:,\d{3}){1,2})(?:\.\d{1,4})?$/.test(s);
+      input.setAttribute('aria-invalid',String(!!s&&!valid));
+      return valid?Math.round(Number(s.replaceAll(',',''))*10000):null;
+    });
+    const [a,b,ca,cb]=values;
+    const left=a!==null&&ca!==null?a-ca:null;
+    const right=b!==null&&cb!==null?b-cb:null;
+    out('netA',left===null?'未定':amt(left));out('netB',right===null?'未定':amt(right));
+    sheet.querySelector<HTMLButtonElement>('#sample')!.disabled=!example&&fields.some(f=>f.value.trim());
+    out('mode',example?'金額は架空の例です':'入力した金額は送信しません');
+    let result='見積もりがなくても、先に聞けることがあります。';
+    let gap=['家具をどこまで残せるかは、引き取る会社の条件で変わります。','解体の見積もりだけでは、建物がある状態での買取額が分かりません。','修理をしても、その分だけ売値が上がるとは限りません。'][choice];
+    if (fields.some(f=>f.getAttribute('aria-invalid')==='true')) {
+      result='赤枠の金額を確認してください。';gap='万円単位で、0以上の数字を入れてください。例：12.5';
+    } else if (left!==null && right!==null) {
+      const d=left-right;
+      result=d===0?'入力した条件では、どちらも同じ額です。':'「'+(d>0?before:after)+'」方が、'+money(Math.abs(d))+'多く残ります。';
+      gap=d<0?'今のままでも、別払いを引いて'+money(right)+'残れば同額です。工事や作業の発注前に、当社の条件と比べられます。':'次に確かめたいのは、本当にそのまま引き渡せるかと、見積もり以外の支払いが残らないかです。';
+    } else if (right!==null && ca!==null && right+ca<0) {
+      result=job+'後は別払いが売値を超えます。';
+      gap='今のまま売るときの負担を確認してから比べましょう。';
+    } else if (right!==null && ca!==null) {
+      result='今のままの売値が'+money(right+ca)+'なら同額です。';
+      gap='この額で当社が引き取れるかを確かめれば、発注する前に比べられます。';
+    } else if (left!==null && cb!==null && left+cb<0) {
+      result='今のままでは、別払いが売値を超えます。';
+      gap='別払いが提示額に含まれていないか確認しましょう。';
+    } else if (left!==null && cb!==null) {
+      result=job+'後の売値が'+money(left+cb)+'なら同額です。';
+      gap='これを超えて売れそうか、今の状態で別払いを減らせるかが判断の分かれ目です。';
+    } else if (ca!==null && cb!==null) {
+      const d=cb-ca;
+      result=d===0?'別払いの費用は同額です。':(d>0?job+'後':'今のまま')+'の方が、売値が'+money(Math.abs(d))+'高ければ同額です。';
+    } else if(cb!==null && cb>0){
+      result='今のままの別払いが0円なら、'+job+'後に'+money(cb)+'高く売れてようやく同額です。';
+    } else if (a!==null || b!==null) {
+      result='売値だけでは、手元に残る額は決まりません。';
+      gap='金額が分からない費用は0円とせず、引き渡し時に別に払うものがあるか確認しましょう。';
+    }
+    // 相談の方向だけを反映し、金額や入力値はリンク・計測に載せない。
+    let question=questions[choice];
+    if (!example && !fields.some(f=>f.getAttribute('aria-invalid')==='true')) {
+      if (right!==null && (left===null || right>left)) {
+        question=job+'後の売値と費用を見ています。今のままの買取でも同じくらい手元に残せるか、買取額と別払いの費用を分けて比べたいです。';
+      } else if (left!==null && right!==null) {
+        question='計算では「'+before+'」場合も'+(left===right?'同額':'より多く残る')+'ので、その条件で引き取れるか、追加で払うものがないか確認したいです。';
+      } else if (cb!==null && cb>0) {
+        question=job+'の費用を払う前に、そのまま引き取れる範囲と、省ける作業を教えてください。';
+      }
+    }
+    const current=panels[choice];
+    current.querySelector('blockquote')!.textContent=question;
+    current.querySelector<HTMLAnchorElement>('[data-chat]')!.href=openDraft(question);
+    current.querySelector('.copy-status')!.textContent='';
+    out('comparison',(example?'例　':'')+result);out('gap',gap);
+  }
+  function setAmounts(data:string[]) {
+    fields.forEach((f,i)=>f.value=data[i]??'');
+    example=data.length>0;
+    refresh();
+  }
+  sheet.querySelector('#sample')!.addEventListener('click',()=>setAmounts(['100','120','0','30']));
+  sheet.querySelector('#clear')!.addEventListener('click',()=>setAmounts([]));
+  fields.forEach(input=>input.addEventListener('input',()=>{
+    if (example) fields.forEach(f=>{if(f!==input)f.value=''});
+    example=false; refresh();
+  }));
+  const entries=panels.map(()=>['','','','']);
+  let previous=0;
+  sheet.querySelectorAll<HTMLInputElement>('input[name="work"]').forEach(el=>el.addEventListener('change',()=>{
+    if(!example) entries[previous]=fields.map(f=>f.value);
+    previous=Number(el.value);
+    fields.forEach((f,i)=>f.value=entries[previous][i]);
+    example=false;refresh();
+  }));
+  panels.forEach(panel=>{
+    panel.querySelector('[data-chat]')!.addEventListener('click',()=>{
+      (window as any).gtag?.('event','seller_draft_open',{source:'tokuten',topic:panel.dataset.job});
+    });
+    panel.querySelector('button')!.addEventListener('click',async()=>{
+      const status=panel.querySelector('.copy-status')!;
+      try {await navigator.clipboard.writeText(panel.querySelector('blockquote')!.textContent!.trim());status.textContent='コピーしました。';}
+      catch {status.textContent='質問文を長押ししてコピーしてください。';}
+    });
+  });
+  refresh();
+</script>
+<style>
+  #compare {font-size:16px; color:#273947; line-height:1.78}
+  .benefit-top,.sheet-head,.sheet-foot {display:flex; align-items:center; justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .benefit-top {color:#245e85;font-weight:700;font-size:14px}
+  .benefit-top a,button {color:#174f76;text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+  h1 {font-size:clamp(24px,5vw,35px);font-weight:800;margin:12px 0 16px}
+  h2,legend {font-size:19px;color:#123d62;font-weight:700}
+  .skip-money {font-size:15px;font-weight:700;color:#174f76;display:inline-block;min-height:44px;padding:12px 0;margin-bottom:8px;text-decoration:underline;text-underline-offset:4px}
+  .benefit-sheet {border-top:4px solid #123d62;padding:18px 0 0}
+  .choices {display:grid; grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+  .choices label {cursor:pointer;position:relative}
+  .choices input {position:absolute; opacity:0}
+  .choices span {display:block;text-align:center;padding:10px 3px;border:1px solid #95adbe;font-weight:700;color:#123d62}
+  .choices input:checked + span {background:#123d62;color:white}
+  .choices input:focus-visible + span {outline:3px solid #245e85;outline-offset:3px}
+  button:disabled{opacity:.5;cursor:default;text-decoration:none}
+  .hint,.sheet-foot {font-size:14px;color:#435665;line-height:1.7}
+  table {width:100%;table-layout:fixed;border-collapse:collapse;margin:14px 0;color:#123d62}
+  th,td {padding:10px 4px;text-align:center;border-bottom:1px solid #c8d5de;font-size:15px}
+  th:first-child {width:25%;text-align:left}
+  thead {background:#edf3f7}
+  td input {background:white;width:100%;border:1px solid #91a9ba;padding:10px 7px;text-align:right;min-height:46px;font-size:17px;color:#123d62;border-radius:0}
+  td input[aria-invalid=true] {border:2px solid #b13824}
+  .amount {background:#fff7df;font-weight:700;font-variant-numeric:tabular-nums}
+  .amount td {font-size:18px}
+  .reply-panel {padding:18px;background:#edf3f7;border-left:4px solid #245e85;margin:8px 0 24px}
+  #comparison {font-size:19px;font-weight:700;color:#123d62;margin-bottom:6px}
+  .request h2 {font-size:23px;margin-bottom:10px}
+  .promise {margin-top:10px;font-weight:700}
+  blockquote {padding:14px 18px;border:1px solid #a6c6b5;background:#f3faf6;margin:16px 0 10px}
+  .line-action {width:100%; padding:14px 8px;margin-bottom:10px}
+  .copy-status {font-size:14px}
+  .request {padding-bottom:26px;border-bottom:1px solid #c8d5de}
+</style>

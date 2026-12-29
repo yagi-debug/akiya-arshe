@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import RegionalConsultation from "../../components/RegionalConsultation.astro";
 import ClosedAreaNotice from '../../components/ClosedAreaNotice.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
+import SellerLinePrompt from '../../components/SellerLinePrompt.astro';
 import FAQ from '../../components/FAQ.astro';
 
 export async function getStaticPaths() {
@@ -324,6 +325,9 @@ const displayDate = entry.data.updatedDate || entry.data.publishDate;
       prose-td:border prose-td:border-border prose-td:px-4 prose-td:py-2
     ">
       <Content />
+      {!ctaVariant && !revisitPage && lineRef === 'hp' && (
+        <SellerLinePrompt title={entry.data.title} cluster={entry.data.cluster} url={LINE_URL} />
+      )}
       {faqsToShow.length > 0 && (
         <section data-sec={revisitPage ? "extra-faq" : undefined} id={faqId} aria-labelledby={`${faqId}-heading`}>
           <h2 id={`${faqId}-heading`}>{faqHeading}</h2>
