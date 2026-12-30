@@ -4,7 +4,6 @@ description: "「事故物件で複数社に断られた」「どこも買って
 publishDate: "2026-04-10"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "事故物件でも売却できますか？"

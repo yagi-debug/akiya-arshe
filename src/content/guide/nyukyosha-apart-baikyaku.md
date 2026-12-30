@@ -5,7 +5,6 @@ publishDate: "2026-04-11"
 noindex: true
 cluster: "inheritance"
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/tenant-apartment-hero.jpg"
 faqs:
@@ -296,9 +295,6 @@ A: できます。入居者が住んでいる状態のまま「オーナーチ�
 
 - <a href="/guide/souzoku-jirei-03-apart-souzoku-kaitori/">【参考例・事例03】相続アパートを4人兄弟で8か月揉め続けた。買取で全員合意・決済まで28日のケース</a>（この記事で解説した「オーナーチェンジ買取」を使った参考例）
 
----
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ代表
 ---
 
 **このカテゴリの中心の記事:** [→ 相続した家の売り方と手続き](/guide/parent-death-house/)

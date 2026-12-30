@@ -228,26 +228,10 @@ A. 対応可能です。共有持分のみの買取も承っています。他�
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "八木宏樹",
-  "jobTitle": "代表社員",
-  "description": "空き家のミカタ代表。訳あり不動産の直接買取に特化した宅建業者として、神奈川県を含む全国の訳あり不動産のご相談に対応しています。",
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "credentialCategory": "宅地建物取引士",
-    "recognizedBy": {
-      "@type": "GovernmentOrganization",
-      "name": "大阪府知事",
-      "identifier": "(1)第65646号"
-    }
-  },
-  "worksFor": {
-    "@type": "RealEstateAgent",
-    "name": "空き家のミカタ",
-    "url": "https://akiya.arshe-corp.com"
-  }
+  "@type": "Organization",
+  "@id": "https://akiya.arshe-corp.com/#organization",
+  "name": "空き家のミカタ"
 }
 </script>
 
-八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）
 空き家のミカタ代表。訳あり不動産の直接買取に特化した宅建業者として、神奈川県を含む全国の訳あり不動産のご相談に対応しています。

@@ -4,7 +4,6 @@ description: "共有名義の不動産を売却する3つの方法と手続き�
 publishDate: "2026-04-05"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "共有名義の不動産は全員の同意がないと売れませんか？"
@@ -236,7 +235,3 @@ A: 兄弟などの共有者と意見が合わない場合でも、自分の持�
 
 - LINE: <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp">空き家のミカタ</a>（24時間受付）
 - お問い合わせ: <a href="/contact/">無料相談フォーム</a>
-
----
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）

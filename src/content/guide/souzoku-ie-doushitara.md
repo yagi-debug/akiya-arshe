@@ -4,7 +4,6 @@ description: "相続した家を放置すると固定資産税が最大6倍に�
 publishDate: "2026-04-20"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "相続した家をそのまま放置するとどうなりますか？"

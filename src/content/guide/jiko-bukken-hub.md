@@ -36,15 +36,9 @@ A: はい、買取できます。大阪市24区全域の事故物件（心理的
   "description": "事故物件の買取・告知義務・心理的瑕疵・価格相場まで全ガイドを一覧できるハブページ。",
   "datePublished": "2026-05-30",
   "author": {
-    "@type": "Person",
-    "name": "八木 宏樹",
-    "jobTitle": "代表社員",
-    "description": "大阪府知事(1)第65646号",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "合同会社アルシェ",
-      "url": "https://akiya.arshe-corp.com"
-    }
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ"
   },
   "publisher": {
     "@type": "Organization",
@@ -239,5 +233,4 @@ A. 売買の場合は原則として期限なく告知義務があります。�
 
 ## 執筆・監修
 
-**八木 宏樹**（宅建業免許: 大阪府知事(1)第65646号）  
 合同会社アルシェ 代表。事故物件・心理的瑕疵物件の買取を専門として大阪・近畿対応。告知義務の確認から決済まで一貫してサポート。

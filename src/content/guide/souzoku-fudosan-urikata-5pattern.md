@@ -4,7 +4,6 @@ description: "相続不動産の出口戦略5パターン（仲介/買取/競売
 publishDate: "2026-05-27"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "相続した不動産を最も早く手放す方法は何ですか？"
@@ -33,15 +32,9 @@ cluster: "inheritance"
   "name": "相続不動産の売却方法5パターン比較データ",
   "description": "仲介・買取・競売・相続放棄・自治体寄付の5パターンを費用・期間・手取り額の定量データで比較した一次情報",
   "creator": {
-    "@type": "Person",
-    "name": "八木 宏樹",
-    "jobTitle": "代表社員",
-    "identifier": "大阪府知事(1)第65646号",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "空き家のミカタ",
-      "url": "https://akiya.arshe-corp.com"
-    }
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ"
   },
   "datePublished": "2026-05-27",
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -224,5 +217,4 @@ cluster: "inheritance"
 
 ---
 
-*執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）／空き家のミカタ代表*  
 *参考データ: 国土交通省「不動産取引価格情報」、法務省「相続土地国庫帰属制度実績」、最高裁判所「司法統計年報（令和5年）」*

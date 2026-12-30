@@ -3,7 +3,6 @@ title: "大阪市の空き家解体補助金【令和8年度】対象外でも�
 description: "大阪市の空き家解体補助金は所得・老朽度で対象外になるケースが多数。24区の窓口一覧、補助対象外でも古家付きのまま最短3日で査定、手数料0円で買取できる方法をLINEで無料相談できます。"
 publishDate: "2026-05-13"
 updatedDate: "2026-09-08"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/osaka-ku-hojo-hero.jpg"
 faqs:

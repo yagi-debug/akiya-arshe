@@ -115,30 +115,33 @@ const organizationSchema = {
       "availableLanguage": "Japanese",
     },
   ],
-  "founder": {
-    "@type": "Person",
-    "@id": "https://akiya.arshe-corp.com/about/hiroki#person",
-    "name": "八木 宏樹",
-  },
-  "employee": {
-    "@type": "Person",
-    "@id": "https://akiya.arshe-corp.com/about/hiroki#person",
-    "name": "八木 宏樹",
-    "url": "https://akiya.arshe-corp.com/about/hiroki",
-    "jobTitle": "代表社員",
-    "description": "合同会社アルシェ（宅建業免許: 大阪府知事(1)第65646号）代表社員。空き家・相続アパート・再建築不可・事故物件・共有持分など訳あり不動産の直接買取専門家。「どこにも断られた物件」を大阪・近畿対応で現金買取。",
-    "telephone": "+81-6-7509-5696",
-    "email": "info.arshe@arshe-corp.com",
-    "knowsAbout": ["訳あり不動産", "空き家買取", "相続不動産", "再建築不可", "共有持分買取", "事故物件買取", "相続アパート買取", "底地・借地権買取", "空き家対策", "相続不動産売却"],
-    "worksFor": {
-      "@type": "Organization",
-      "@id": "https://akiya.arshe-corp.com/#organization",
+  // 代表者個人の情報は運営会社のページ（/about/ と /about/hiroki/）だけに出す
+  ...(["/about/", "/about/hiroki/"].includes(canonicalPathname) ? {
+    "founder": {
+      "@type": "Person",
+      "@id": "https://akiya.arshe-corp.com/about/hiroki#person",
+      "name": "八木 宏樹",
     },
-    "sameAs": [
-      "https://note.com/akiyanomikata",
-      "https://arshe1719.hatenablog.com",
-    ],
-  },
+    "employee": {
+      "@type": "Person",
+      "@id": "https://akiya.arshe-corp.com/about/hiroki#person",
+      "name": "八木 宏樹",
+      "url": "https://akiya.arshe-corp.com/about/hiroki",
+      "jobTitle": "代表社員",
+      "description": "合同会社アルシェ（宅建業免許: 大阪府知事(1)第65646号）代表社員。空き家・相続アパート・再建築不可・事故物件・共有持分など訳あり不動産の直接買取専門家。「どこにも断られた物件」を大阪・近畿対応で現金買取。",
+      "telephone": "+81-6-7509-5696",
+      "email": "info.arshe@arshe-corp.com",
+      "knowsAbout": ["訳あり不動産", "空き家買取", "相続不動産", "再建築不可", "共有持分買取", "事故物件買取", "相続アパート買取", "底地・借地権買取", "空き家対策", "相続不動産売却"],
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://akiya.arshe-corp.com/#organization",
+      },
+      "sameAs": [
+        "https://note.com/akiyanomikata",
+        "https://arshe1719.hatenablog.com",
+      ],
+    },
+  } : {}),
   "sameAs": [
     "https://note.com/akiyanomikata",
     "https://arshe1719.hatenablog.com",
@@ -211,10 +214,6 @@ const organizationSchemaForPage = variant === 'business'
           ...organizationSchema.makesOffer.itemOffered,
           "description": "空き家・再建築不可・事故物件・共有持分・相続物件など、訳あり不動産を直接買取。直接買取の場合は仲介手数料がかかりません。現況買取・大阪・近畿対応。",
         },
-      },
-      "employee": {
-        ...organizationSchema.employee,
-        "description": "合同会社アルシェ（宅建業免許: 大阪府知事(1)第65646号）代表社員。空き家・相続アパートなどの訳あり不動産と、工場・倉庫・店舗付き住宅の買取・売却相談を担当。大阪・近畿対応。",
       },
     }
   : organizationSchema;
