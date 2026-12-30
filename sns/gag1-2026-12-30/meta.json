@@ -1,0 +1,12 @@
+{
+  "slug": "manual-gag1-amamori-baketsu",
+  "title": "雨漏りとバケツ（ギャグ版）",
+  "type": "manual_test_reel",
+  "theme": "空き家リスク",
+  "files": [
+    "reel_gag1.mp4"
+  ],
+  "format": "short",
+  "cover": "cover.jpg",
+  "ai_generated": true
+}
