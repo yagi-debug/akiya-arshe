@@ -181,7 +181,7 @@ cluster: "wakeari"
 
 <img src="/images/wakare-bukken-consultation.jpg" alt="不動産会社のスタッフと相談する様子　買取相談のイメージ" width="1200" height="800" style="width:100%;height:auto;border-radius:8px;margin-bottom:1.5rem;" />
 
-当社（空き家のミカタ／合同会社アルシェ）では、以下のような訳あり物件の直接買取に対応しています。
+当社（空き家のミカタ）では、以下のような訳あり物件の直接買取に対応しています。
 
 | 物件の種類 | 対応状況 |
 |-----------|---------|
@@ -236,5 +236,5 @@ cluster: "wakeari"
   <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" style="display:inline-block;background:#06C755;color:white;padding:0.8rem 2rem;border-radius:8px;font-weight:bold;text-decoration:none;margin-bottom:0.8rem;">LINEで無料相談する</a>
   <p style="margin:0.5rem 0;">または</p>
   <a href="/contact/" style="display:inline-block;background:#1a56db;color:white;padding:0.8rem 2rem;border-radius:8px;font-weight:bold;text-decoration:none;">お問い合わせフォームへ</a>
-  <p style="margin-top:1rem;font-size:0.9rem;color:#555;">宅建業免許: 大阪府知事(1)第65646号｜合同会社アルシェ<br>秘密厳守・査定無料・大阪・近畿対応</p>
+  <p style="margin-top:1rem;font-size:0.9rem;color:#555;">宅建業免許: 大阪府知事(1)第65646号<br>秘密厳守・査定無料・大阪・近畿対応</p>
 </div>

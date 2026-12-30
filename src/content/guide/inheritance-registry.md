@@ -196,7 +196,7 @@ A: 相続を知った日から**3年以内**に申請が必要です（不動産
 <strong>LINE相談（空き家のミカタ）</strong>から、お気軽にメッセージをお送りください。「相続登記について聞きたい」の一言でOKです。
 
 <p style="margin-top:2rem;padding:1rem 1.2rem;background:#f8f9fa;border-radius:4px;font-size:0.875rem;color:#4b5563;">
-合同会社アルシェ 代表社員。大阪を拠点に訳あり不動産の直接買取を専門とし、相続・空き家・再建築不可物件などの相談を多数受けている。
+運営会社の代表社員。大阪を拠点に訳あり不動産の直接買取を専門とし、相続・空き家・再建築不可物件などの相談を多数受けている。
 </p>
 
 <script type="application/ld+json">
