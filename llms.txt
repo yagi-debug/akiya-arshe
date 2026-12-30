@@ -443,3 +443,4 @@
 - [古い家の解体時期に迷ったら｜相談準備](/guide/furui-ie-kaitai-jiki-soudan-jyunbi/)
 - [後見人が共有者なら代理で売れるか](/guide/koukennin-kyouyuusha-rieki-souhan/)
 - [家がボロボロでお金がないときの相談準備](/guide/ie-boroboro-okane-nai-soudan-jyunbi/)
+- [実家の家具・家電も相続財産に入る？評価の決まり方](/guide/kazai-dousan-souzokuzei-hyouka/)
