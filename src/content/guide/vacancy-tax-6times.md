@@ -4,7 +4,6 @@ description: "空き家を放置すると固定資産税が最大6倍になり�
 publishDate: "2026-01-22"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/vacancy-tax-6times-hero.jpg"
 faqs:
@@ -337,7 +336,3 @@ A: 空き家が「特定空き家」または「管理不全空き家」に指�
 - <a href="/guide/akiya-koteishisanzei-6bai-hikaku/">空き家固定資産税6倍化の回避策と売却タイミング徹底比較</a>
 - <a href="/guide/tokutei-akiya-hantei-checklist/">特定空き家に指定される前に確認｜固定資産税6倍化の判定チェックリストと5ステップ回避策</a>
 - <a href="/guide/akiya-koteishisanzei-tainou-sashibsae/">固定資産税を滞納するとどうなる？差押えまでの流れと4つの対処法【2026年版】</a>
-
----
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ代表。大阪市を中心に大阪府内の空き家・訳あり不動産の買取を手掛ける。特定空き家・管理不全空き家の指定対策から売却まで一貫対応。

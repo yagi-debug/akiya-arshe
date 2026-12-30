@@ -3,7 +3,6 @@ title: "空き家固定資産税6倍化の回避策と売却タイミング徹�
 description: "空き家が特定空き家に指定されると固定資産税が最大6倍に。賃貸・寄付・売却の回避策を比較表で徹底解説。3,000万円特別控除の適用条件と売却タイミングも宅建業者が解説します。"
 publishDate: "2026-04-21"
 updatedDate: "2026-11-01"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/old-japanese-house.jpg"
 faqs:
@@ -235,8 +234,6 @@ cluster: "akiya-tax"
 <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" rel="noopener noreferrer">LINE「空き家のミカタ」で無料相談する</a>
 
 <a href="/contact/">無料査定フォームはこちら</a>
-
-執筆・監修：八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）
 
 ## 関連する記事
 

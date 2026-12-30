@@ -184,10 +184,9 @@ updatedDate: "2026-09-07"
     "priceCurrency": "JPY"
   },
   "author": {
-    "@type": "Person",
-    "name": "八木宏樹",
-    "jobTitle": "代表社員",
-    "identifier": "大阪府知事(1)第65646号"
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ"
   }
 }
 </script>

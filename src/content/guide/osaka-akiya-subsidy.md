@@ -4,7 +4,6 @@ description: "大阪市24区の空き家補助金（解体・改修）の2026年
 publishDate: "2026-04-15"
 noindex: true
 updatedDate: "2026-06-22"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "大阪市の空き家解体補助金はいくらもらえますか？"

@@ -3,7 +3,6 @@ title: "訳あり物件とは？5種類の定義・告知義務・売却可否�
 description: "訳あり物件（再建築不可・事故物件・共有持分・相続アパート・空き家）の定義・種類・告知義務・売却可否チェックリストを中立的に解説。仲介で断られた方向けに宅建業者が現実的な選択肢を説明します。"
 publishDate: "2026-04-30"
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/wakare-bukken-to-wa-hero.jpg"
 faqs:
@@ -239,5 +238,3 @@ cluster: "wakeari"
   <a href="/contact/" style="display:inline-block;background:#1a56db;color:white;padding:0.8rem 2rem;border-radius:8px;font-weight:bold;text-decoration:none;">お問い合わせフォームへ</a>
   <p style="margin-top:1rem;font-size:0.9rem;color:#555;">宅建業免許: 大阪府知事(1)第65646号｜合同会社アルシェ<br>秘密厳守・査定無料・大阪・近畿対応</p>
 </div>
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ

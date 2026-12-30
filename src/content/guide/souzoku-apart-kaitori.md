@@ -4,7 +4,6 @@ description: "相続したアパートを手放したいなら直接買取が最
 publishDate: "2026-04-10"
 noindex: true
 updatedDate: "2026-10-19"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "相続したアパートを手放したい場合、何から始めればいいですか？"
@@ -294,8 +293,6 @@ LINEまたはお問い合わせフォームから、物件の情報をお送り�
     相続した不動産を売却する完全ガイド<br><span style="font-size:0.8rem;font-weight:normal;color:#666;">【2026年版】宅建業者が全手順を解説</span>
   </a>
 </div>
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）
 
 ## 関連するガイド記事
 
