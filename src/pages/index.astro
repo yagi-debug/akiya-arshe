@@ -37,16 +37,17 @@ const faqItems = [
   },
 ];
 
-// LINE の特典の案内。文は共通の相談の枠（CTA.astro）と同じ。折り返してよい切れ目で分けて持つ（" " は元の文にある空白）。
-const giftTitle = ["友だち追加でもらえる", "5つの無料資料"];
+// LINE の特典の案内。折り返してよい切れ目で分けて持つ（" " は元の文にある空白）。
+const giftTitle = ["LINE登録特典の内容", "（チェック＋無料資料5点）"];
 const giftItems = [
+  ["実家の片付け必要度チェック", "（荷物の量を選ぶだけ）"],
   ["空き家の", "維持費・", "放置コスト", "計算シート（書き込み式）"],
   ["相続した家の売却", " ", "期限つき", "段取りチェックシート"],
   ["相続登記・", "売却の", "必要書類", "チェックリスト（取得先つき）"],
   ["悪質な", "買取業者を", "見抜く", "10の", "チェックリスト"],
   ["大阪市24区", " ", "空き家補助金・", "窓口", " ", "早見表 2026"],
 ];
-const giftNote = ["友だち追加後、", "トークに「特典」と送ると、", "その場で", "5枚まとめて届きます。"];
+const giftNote = ["友だち追加後、", "最初に届くメッセージの", "「実家の片付け、本当に必要？」", "から開けます。"];
 
 const concerns = [
   ["相続した実家", "家に荷物が残っている", "katazukenaide-soudan"],
@@ -130,7 +131,7 @@ const heroTypes = [
 const points = [
   { label: "ご相談・査定", value: "無料", unit: "" },
   { label: "仲介手数料", value: "0", unit: "円" },
-  { label: "片付け", value: "不要", unit: "" },
+  { label: "荷物あり", value: "相談可", unit: "" },
 ];
 
 // 対応物件の札。絵は使わず、文字だけにする。
@@ -216,9 +217,10 @@ const homeWebPageSchema = {
           ))}
         </ul>
         <div class="lb-body">
-          <p class="lb-lead"><span class="nb">LINEなら、</span><span class="nb"><em>いつでも</em>送れます</span></p>
-          <a href={LINE_URL} class="line-action lb-btn" target="_blank" rel="noopener noreferrer" data-rondo-cta><LineIcon class="h-7 w-7" /><span class="nb">LINEで無料相談する</span></a>
-          <p class="lb-note"><span class="nb">代表の八木が、</span><span class="nb">原則24時間以内に返信します。</span></p>
+          <p class="lb-lead"><span class="nb">実家の片付け、</span><em class="nb">本当に必要ですか？</em></p>
+          <p class="lb-reason">家具や荷物を残したまま売れる場合があります。<span class="nb">片付け業者に</span><span class="nb">お金を払う前に</span><span class="nb">確認してみませんか？</span></p>
+          <p class="lb-gift"><span class="lb-label"><span aria-hidden="true">🎁</span> LINE登録特典</span><span class="nb">実家の片付け必要度チェック</span><span class="nb">＋無料資料5点</span></p>
+          <a href={LINE_URL} class="line-action lb-btn" target="_blank" rel="noopener noreferrer" data-rondo-cta><LineIcon class="h-7 w-7" /><span class="nb">LINEで無料チェックする</span></a>
         </div>
       </div>
 
@@ -616,13 +618,15 @@ const homeWebPageSchema = {
   .fv-points strong.num { position: relative; top: -1px; font-size: 32px; letter-spacing: .01em; }
   .fv-points strong small { margin-left: 2px; font-size: 22px; }
   .lb-body { padding: 13px 14px 14px; border-top: 1px solid #dde3ea; }
-  .lb-lead { font-size: 17px; font-weight: 600; letter-spacing: .03em; text-align: center; font-feature-settings: "palt"; }
-  .lb-lead em { padding-bottom: 1px; border-bottom: 2px solid var(--yama); font-style: normal; }
+  .lb-lead { font-size: clamp(16px, 5vw, 20px); font-weight: 700; letter-spacing: .01em; text-align: center; font-feature-settings: "palt"; }
+  .lb-lead em { background: linear-gradient(transparent 72%, var(--yama) 72%, var(--yama) 93%, transparent 93%); font-style: normal; }
+  .lb-reason { max-width: 25em; margin: 6px auto 0; text-align: center; color: var(--tx); font-size: 15px; font-feature-settings: "palt"; }
+  .lb-gift { margin-top: 9px; padding: 7px 2px; background: var(--kinari); border-radius: 6px; text-align: center; font-size: clamp(14px, 4vw, 16px); font-weight: 700; font-feature-settings: "palt"; }
+  .lb-label { display: block; font-size: 14px; }
   /* 緑の地と hover は global.css の .line-action（--color-line）のまま。上端の薄い光と下向きの影だけ足す */
   .lb-btn { display: flex; width: 100%; min-height: 62px; margin-top: 10px; padding: 8px 12px; border-radius: 10px; font-size: min(5.1vw, 20px); font-weight: 600; letter-spacing: .04em; line-height: 1.3; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 2px 3px rgba(4, 60, 34, .22), 0 10px 18px -10px rgba(4, 60, 34, .6); font-feature-settings: "palt"; }
   .lb-btn:active { translate: 0 1px; }
   .lb-btn :global(svg) { flex: none; width: 29px; height: 29px; }
-  .lb-note { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 10px; color: var(--tx); font-size: 15px; font-feature-settings: "palt"; }
 
   /* フォームへの入口 */
   .hf { position: relative; grid-column: 2; grid-row: 6; margin-top: 20px; padding: 18px 14px 16px; border: 1px solid #e6e0cf; border-radius: 14px; background: #fff; color: var(--kon); box-shadow: 0 14px 30px -22px rgba(11, 35, 60, .4); }
@@ -691,7 +695,6 @@ const homeWebPageSchema = {
     .fv-points strong.num { font-size: 36px; }
     .fv-points strong small { font-size: 25px; }
     .lb-body { padding: 16px 24px 18px; }
-    .lb-lead { font-size: 17px; }
     .hf { grid-column: 4; grid-row: 2; align-self: start; margin-top: 0; padding: 26px 24px 24px; }
   }
 
@@ -847,7 +850,7 @@ const homeWebPageSchema = {
   .last-ways { display: grid; gap: 16px; margin-top: 24px; }
   .last-label { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 16px; font-weight: 900; line-height: 1.5; }
   .last-label::before { content: ""; flex: none; width: 6px; height: 1em; background: var(--kon); }
-  /* LINE の特典の案内。文と中身は共通の相談の枠（CTA.astro）と同じで、折りたたみのまま LINE のボタンの下に置く。白地に紺の枠 */
+  /* LINE の特典の案内。折りたたみのまま LINE のボタンの下に置く。白地に紺の枠 */
   .gift { margin-top: 10px; border: 2px solid var(--kon); background: #fff; color: var(--kon); }
   .gift summary { gap: 8px; min-height: 52px; padding: 8px 8px 8px 12px; font-size: 16px; font-weight: 900; line-height: 1.5; font-feature-settings: "palt"; }
   .gift[open] summary { border-bottom: 2px solid var(--kon); }
