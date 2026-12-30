@@ -33,7 +33,7 @@ faqs:
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ（空き家のミカタ）",
+    "name": "空き家のミカタ",
     "url": "https://arshe-corp.com",
     "logo": {
       "@type": "ImageObject",

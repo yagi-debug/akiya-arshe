@@ -49,7 +49,7 @@ A: 市区町村から「特定空き家」に指定され、助言・指導を�
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ（空き家のミカタ）",
+    "name": "空き家のミカタ",
     "url": "https://arshe-corp.com",
     "logo": {
       "@type": "ImageObject",

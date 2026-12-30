@@ -43,7 +43,7 @@ A: 売却は可能ですが、<strong>仲介市場では住宅ローン審査が
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   },
   "mainEntityOfPage": {

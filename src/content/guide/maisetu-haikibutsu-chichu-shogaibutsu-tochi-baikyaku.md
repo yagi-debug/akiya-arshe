@@ -44,7 +44,7 @@ updatedDate: "2026-09-07"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "合同会社アルシェ",
+        "name": "空き家のミカタ",
         "url": "https://akiya.arshe-corp.com"
       },
       "datePublished": "2026-07-12",
@@ -273,7 +273,7 @@ updatedDate: "2026-09-07"
 
 ## 当社が対応できる主なケース
 
-当社（合同会社アルシェ）では以下のような土地の現況買取に対応しています。
+当社では以下のような土地の現況買取に対応しています。
 
 - 地下タンクが残る元ガソリンスタンド・農家倉庫跡地
 - 旧基礎・旧杭・コンクリートガラが残る更地・古家付き土地
@@ -301,6 +301,5 @@ updatedDate: "2026-09-07"
   <a href="/contact/" style="display:inline-block;background:#2d5fa6;color:#fff;font-size:1rem;font-weight:bold;padding:0.8rem 2rem;border-radius:8px;text-decoration:none;">お問い合わせフォームへ</a>
 </div>
 
-> **合同会社アルシェ**  
 > 宅地建物取引業者（大阪府知事(1)第65646号）  
 > 訳あり不動産の直接買取・大阪・近畿対応

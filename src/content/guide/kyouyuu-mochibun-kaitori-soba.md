@@ -47,7 +47,7 @@ A: 共有持分のみでは不動産を単独で売却・賃貸・建替えで�
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   },
   "mainEntityOfPage": {

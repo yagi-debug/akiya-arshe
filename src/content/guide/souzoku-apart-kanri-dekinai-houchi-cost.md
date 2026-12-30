@@ -82,7 +82,7 @@ faqs:
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   },
   "mainEntityOfPage": {
@@ -315,4 +315,4 @@ faqs:
 **この記事の執筆者**
 
 宅地建物取引業者（大阪府知事(1)第65646号）  
-合同会社アルシェ代表・訳あり物件買取専門
+運営会社の代表・訳あり物件買取専門

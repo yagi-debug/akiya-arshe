@@ -35,7 +35,7 @@ updatedDate: "2026-09-07"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   },
   "mainEntityOfPage": {
@@ -73,7 +73,7 @@ updatedDate: "2026-09-07"
     {
       "@type": "ListItem",
       "position": 4,
-      "name": "空き家のミカタ（合同会社アルシェ）",
+      "name": "空き家のミカタ",
       "description": "大阪府知事(1)第65646号。大阪市生野区を拠点に近畿圏の訳あり不動産を直接買取。代表が一貫して対応する小規模専門業者。"
     }
   ]
@@ -210,7 +210,7 @@ updatedDate: "2026-09-07"
 
 ---
 
-## 空き家のミカタ（合同会社アルシェ）
+## 空き家のミカタ
 
 <strong>大阪市生野区を拠点に、大阪府内の訳あり不動産を直接買取しています。</strong>
 

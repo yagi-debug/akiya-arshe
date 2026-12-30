@@ -256,7 +256,7 @@ updatedDate: "2026-09-07"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "合同会社アルシェ",
+        "name": "空き家のミカタ",
         "url": "https://akiya.arshe-corp.com"
       },
       "datePublished": "2026-07-18",
