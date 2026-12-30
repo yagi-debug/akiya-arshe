@@ -18,7 +18,7 @@ const faqItems = [
   {
     question: "買取と仲介はどう違いますか？",
     parts: ["買取と仲介は", "どう違いますか？"],
-    answer: "仲介では不動産会社が買い手を探します。直接買取では合同会社アルシェが買い手になるため、仲介手数料はかかりません。",
+    answer: "仲介では不動産会社が買い手を探します。直接買取では当社が買い手になるため、仲介手数料はかかりません。",
   },
   {
     question: "実家の名義がまだ親のままです。相談できますか？",
@@ -202,7 +202,7 @@ const homeWebPageSchema = {
       </div>
 
       <div class="fv-copy">
-        <p class="lic"><span>宅地建物取引業 大阪府知事(1)第65646号</span><span class="lic-bar" aria-hidden="true">｜</span><span>合同会社アルシェ運営</span></p>
+        <p class="lic"><span>宅地建物取引業 大阪府知事(1)第65646号</span></p>
         <p class="fv-kicker"><span class="nb">相続した</span><span class="nb">実家や</span><span class="nb">アパート、</span><span class="nb">建て替えが</span><span class="nb">難しい家。</span></p>
         <h1 class="fv-h1">
           <span class="fv-l"><span class="nb">大阪・近畿の</span><span class="nb">空き家を</span></span>
@@ -318,7 +318,7 @@ const homeWebPageSchema = {
             <div class="why-hd"><p class="why-no" aria-hidden="true">3</p><h3><span class="nb">片付けをしなくても</span><span class="nb">ご相談いただけます</span></h3></div>
             <h4>家財はどこまで残せる？</h4>
             <p>たんすや食器棚は、運び出さずにご相談ください。ご家族のアルバムなど、手元に残したいものと、家に置いていくものを一緒に確認します。</p>
-            <p>買い手は合同会社アルシェです。直接買取なら仲介手数料はかかりません。買取の可否や金額は、物件の場所と状態を確認してからお伝えします。</p>
+            <p>買い手は当社です。直接買取なら仲介手数料はかかりません。買取の可否や金額は、物件の場所と状態を確認してからお伝えします。</p>
           </div>
           <div class="why-fig photo">
             <img src="/images/site/reason-2.webp" alt="障子越しに日が差す和室に、段ボールが残っている様子" width="900" height="502" loading="lazy" />
@@ -442,7 +442,6 @@ const homeWebPageSchema = {
           <h2 class="sh-t"><span class="ul">運営会社</span></h2>
         </div>
         <dl class="corp-dl">
-          <div><dt>会社名</dt><dd><span class="nb">合同会社アルシェ</span><span class="nb">（空き家のミカタ）</span></dd></div>
           <div><dt>所在地</dt><dd><span class="nb">〒544-0002</span> <span class="nb">大阪府大阪市</span><span class="nb">生野区小路3-17-19</span></dd></div>
           <div><dt>宅建業免許</dt><dd><span class="nb">大阪府知事 (1)</span> <span class="nb">第65646号</span></dd></div>
         </dl>
@@ -601,7 +600,6 @@ const homeWebPageSchema = {
 
   .fv-copy { display: contents; color: var(--kon); }
   .lic { grid-column: 2; grid-row: 5; justify-self: center; display: inline-flex; align-items: center; column-gap: 6px; margin-top: 14px; padding: 3px 7px; border: 1px solid rgba(18, 61, 98, .45); border-radius: 3px; font-size: 12.5px; letter-spacing: .01em; line-height: 1.7; white-space: nowrap; font-feature-settings: "palt"; }
-  .lic-bar { width: 1px; height: 12px; overflow: hidden; background: rgba(18, 61, 98, .45); color: transparent; }
   .fv-kicker { grid-column: 2; grid-row: 1; margin-top: 8px; font-size: 14.5px; letter-spacing: .03em; line-height: 1.6; font-feature-settings: "palt"; }
   .hero .fv-h1 { grid-column: 2; grid-row: 2; margin: 4px 0 8px; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", serif; font-size: clamp(26px, 8.4vw, 33px); font-weight: 700; letter-spacing: .02em; line-height: 1.42; }
   .fv-l { display: block; white-space: nowrap; }
@@ -656,7 +654,6 @@ const homeWebPageSchema = {
   /* 免許の札が1行に入らない幅では、2行に積む */
   @media (max-width: 449px) {
     .lic { flex-direction: column; align-items: flex-start; padding: 4px 9px; }
-    .lic-bar { display: none; }
   }
   @media (max-width: 374px) {
     .lb-body { padding-inline: 10px; }

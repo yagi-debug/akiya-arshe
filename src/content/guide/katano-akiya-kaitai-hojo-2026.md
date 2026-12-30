@@ -36,7 +36,7 @@ faqs:
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   },
   "mainEntityOfPage": {

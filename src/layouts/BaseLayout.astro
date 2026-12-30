@@ -49,7 +49,8 @@ const organizationSchema = {
   "@type": ["RealEstateAgent", "Organization"],
   "@id": "https://akiya.arshe-corp.com/#organization",
   "name": "空き家のミカタ",
-  "legalName": "合同会社アルシェ",
+  // 会社名は運営会社のページ（/about/ と /about/hiroki/）だけに出す
+  ...(["/about/", "/about/hiroki/"].includes(canonicalPathname) ? { "legalName": "合同会社アルシェ" } : {}),
   "foundingDate": "2017-11",
   "identifier": {
     "@type": "PropertyValue",

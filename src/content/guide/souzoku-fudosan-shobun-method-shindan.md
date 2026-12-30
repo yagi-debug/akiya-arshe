@@ -46,7 +46,7 @@ updatedDate: "2026-09-07"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com"
   }
 }
@@ -282,7 +282,7 @@ updatedDate: "2026-09-07"
 
 「どうすればいいかわからない」「他社に断られた」「遠方で管理できない」——そのようなお悩みをお持ちの方は、まずお気軽にご連絡ください。
 
-<strong>空き家のミカタ</strong>（合同会社アルシェ）は、訳あり不動産・相続不動産の買取に特化した宅建業者です。大阪・近畿対応・仲介手数料なし・現況のままお引き受けします。
+<strong>空き家のミカタ</strong>は、訳あり不動産・相続不動産の買取に特化した宅建業者です。大阪・近畿対応・仲介手数料なし・現況のままお引き受けします。
 
 - **LINE相談（24時間受付）**: [https://line.arshe1719.workers.dev/auth/line?ref=hp](https://line.arshe1719.workers.dev/auth/line?ref=hp)
 - **お問い合わせフォーム**: [/contact/](/contact/)

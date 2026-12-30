@@ -22,7 +22,7 @@ updatedDate: "2026-09-07"
 
 <img src="/images/akiya-risk-map-2026-hero.jpg" alt="老朽化した空き家の外観　空き家リスクマップ2026" width="1200" height="800" style="width:100%;height:auto;border-radius:8px;margin-bottom:1.5rem;" />
 
-<div class="speakable-highlight" style="background:#f0f9ff;border-left:4px solid #0284c7;padding:0.75rem 1.25rem;margin-bottom:1.25rem;border-radius:4px;font-size:0.95em;"><strong>TL;DR</strong>: 空き家900万戸（2023年確報・過去最高）。山梨等5県がリスクSランク。特定空家→固定資産税6倍・行政代執行リスク。早期処分が有利。空き家のミカタ（宅建業者・合同会社アルシェ）が大阪・近畿対応で解説します。</div>
+<div class="speakable-highlight" style="background:#f0f9ff;border-left:4px solid #0284c7;padding:0.75rem 1.25rem;margin-bottom:1.25rem;border-radius:4px;font-size:0.95em;"><strong>TL;DR</strong>: 空き家900万戸（2023年確報・過去最高）。山梨等5県がリスクSランク。特定空家→固定資産税6倍・行政代執行リスク。早期処分が有利。空き家のミカタ（宅建業者）が大阪・近畿対応で解説します。</div>
 
 <div style="background:#fff3cd;border-left:4px solid #e6a817;padding:1rem 1.5rem;margin-bottom:1.5rem;border-radius:4px;">
 <strong>このページのポイント：</strong>
@@ -307,7 +307,7 @@ updatedDate: "2026-09-07"
   "description": "全国47都道府県の空き家率（総務省2023年住宅・土地統計調査確報）・特定空家等指定件数・行政代執行件数（国土交通省施行状況調査2025年度版）を一覧化したデータセット。宅建業者・空き家のミカタが公開データをもとに集計・推計。",
   "creator": {
     "@type": "Organization",
-    "name": "空き家のミカタ（合同会社アルシェ）",
+    "name": "空き家のミカタ",
     "url": "https://akiya.arshe-corp.com",
     "sameAs": "https://line.arshe1719.workers.dev/auth/line?ref=hp"
   },

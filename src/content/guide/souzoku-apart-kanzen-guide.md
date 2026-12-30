@@ -481,5 +481,5 @@ A: 築30年以上・空室率50%以上・旧耐震基準・遠方管理のいず
   <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" style="display:inline-block;background:#06c755;color:white;padding:0.8rem 2rem;border-radius:4px;font-weight:bold;font-size:1.1rem;text-decoration:none;margin-bottom:0.5rem;">LINEで無料相談する</a>
   <p style="margin:0.5rem 0;font-size:0.9rem;">または</p>
   <a href="/contact/" style="display:inline-block;background:#1a56db;color:white;padding:0.8rem 2rem;border-radius:4px;font-weight:bold;font-size:1.1rem;text-decoration:none;">お問い合わせフォームへ</a>
-  <p style="margin-top:1rem;font-size:0.85rem;color:#666;">宅建業免許：大阪府知事(1)第65646号　合同会社アルシェ</p>
+  <p style="margin-top:1rem;font-size:0.85rem;color:#666;">宅建業免許：大阪府知事(1)第65646号</p>
 </div>

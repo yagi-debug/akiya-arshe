@@ -39,7 +39,7 @@ faqs:
   },
   "publisher": {
     "@type": "Organization",
-    "name": "合同会社アルシェ",
+    "name": "空き家のミカタ",
     "url": "https://arshe-corp.com/"
   },
   "about": ["長屋", "文化住宅", "大阪市", "相続", "不動産買取"]
