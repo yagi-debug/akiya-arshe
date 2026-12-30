@@ -4,7 +4,6 @@ description: "不動産の査定額が会社によって数百万円の差がつ
 publishDate: "2026-02-26"
 noindex: true
 cluster: "wakeari"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "不動産の査定額がなぜ会社によって違うのですか？"

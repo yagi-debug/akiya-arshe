@@ -4,7 +4,6 @@ description: "相続したアパートの三択（売却・賃貸継続・管理
 publishDate: "2026-04-23"
 noindex: true
 updatedDate: "2026-05-29"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/souzoku-apart-comparison-hero.jpg"
 faqs:
@@ -33,7 +32,7 @@ cluster: "inheritance"
 ---
 
 **Q: 相続したアパートを管理できない・手放したい場合、どうすればいいですか？**
-**A: 築古・遠方・空室が多い場合は買取売却が最も現実的です。専門業者への直接買取なら最短2週間で現金化でき、管理コストを即座にゼロにできます。仲介で売れなかった物件でも対応可能です。**（宅建業免許: 大阪府知事(1)第65646号 八木宏樹、2026年5月時点）
+**A: 築古・遠方・空室が多い場合は買取売却が最も現実的です。専門業者への直接買取なら最短2週間で現金化でき、管理コストを即座にゼロにできます。仲介で売れなかった物件でも対応可能です。**（宅建業免許: 大阪府知事(1)第65646号、2026年5月時点）
 
 <img src="/images/souzoku-apart-comparison-hero.jpg" alt="相続アパートの外観　売却・賃貸・管理委託の三択比較イメージ" width="1200" height="800" style="width:100%;height:auto;border-radius:8px;margin-bottom:1.5rem;" />
 

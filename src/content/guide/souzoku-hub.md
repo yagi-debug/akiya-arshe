@@ -30,15 +30,9 @@ updatedDate: "2026-09-07"
   "description": "相続した不動産の処分方法・売却手順・相続登記・固定資産税対策・参考事例まで全ガイドを一覧できるハブページ。",
   "datePublished": "2026-05-28",
   "author": {
-    "@type": "Person",
-    "name": "八木 宏樹",
-    "jobTitle": "代表社員",
-    "description": "大阪府知事(1)第65646号",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "合同会社アルシェ",
-      "url": "https://akiya.arshe-corp.com"
-    }
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ"
   },
   "publisher": {
     "@type": "Organization",
@@ -269,5 +263,3 @@ updatedDate: "2026-09-07"
 - <a href="/area/osaka-nishinari/">西成区（空き家率25.9%・再建築不可集中）</a>
 - <a href="/area/osaka-higashinari/">東成区（長屋密集地帯）</a>
 - <a href="/area/osaka-taisho/">大正区（旧工業地帯・長屋多数）</a>
-
-*執筆・監修: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）*

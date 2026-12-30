@@ -5,7 +5,6 @@ publishDate: "2026-04-03"
 noindex: true
 cluster: "inheritance"
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 faqs:
   - question: "相続登記の義務化はいつから始まりましたか？"
     answer: "2024年4月1日から施行されています。相続で不動産を取得したことを知った日から3年以内に相続登記の申請が必要です。2024年4月1日より前に発生した相続（過去分）も対象で、その場合の期限は2027年3月31日です。"
@@ -196,21 +195,15 @@ A: 相続を知った日から**3年以内**に申請が必要です（不動産
 <strong>LINE相談（空き家のミカタ）</strong>から、お気軽にメッセージをお送りください。「相続登記について聞きたい」の一言でOKです。
 
 <p style="margin-top:2rem;padding:1rem 1.2rem;background:#f8f9fa;border-radius:4px;font-size:0.875rem;color:#4b5563;">
-執筆・監修: <strong>八木 宏樹</strong>（宅建業免許: 大阪府知事(1)第65646号）<br>
 合同会社アルシェ 代表社員。大阪を拠点に訳あり不動産の直接買取を専門とし、相続・空き家・再建築不可物件などの相談を多数受けている。
 </p>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "八木 宏樹",
-  "jobTitle": "代表社員",
-  "worksFor": {
-    "@type": "RealEstateAgent",
-    "name": "空き家のミカタ（合同会社アルシェ）",
-    "url": "https://akiya.arshe-corp.com"
-  }
+  "@type": "Organization",
+  "@id": "https://akiya.arshe-corp.com/#organization",
+  "name": "空き家のミカタ"
 }
 </script>
 ---

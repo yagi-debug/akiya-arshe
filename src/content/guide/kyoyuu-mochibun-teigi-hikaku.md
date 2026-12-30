@@ -3,7 +3,6 @@ title: "共有持分とは｜定義・持分割合の意味・処分方法4つ�
 description: "共有持分とは何か、持分割合の意味、売却・買取・共有物分割請求など処分方法4つをメリット・デメリット・期間で比較。兄弟間トラブル・遺産分割未了でも対応できる方法を宅建業者が解説。"
 publishDate: "2026-05-21"
 updatedDate: "2026-07-20"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/kyouyuu-mochibun-kaitori-soba-hero.jpg"
 cluster: "shared-ownership"
@@ -147,5 +146,3 @@ A: 共有持分とは、1つの不動産を複数人が所有する場合の「�
 <a href="/contact/" style="display:inline-block;background:#1a56db;color:#fff;padding:14px 28px;border-radius:8px;font-weight:bold;text-decoration:none;margin:8px 4px;">無料査定フォームで相談する</a>
 
 共有持分・訳あり物件を専門に扱っており、<strong>現況のまま・他の共有者への連絡不要で買取査定</strong>に対応しています。大阪府知事(1)第65646号の宅建業免許のもと、安心してご相談ください。
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）

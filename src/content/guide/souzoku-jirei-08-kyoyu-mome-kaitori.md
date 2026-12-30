@@ -4,7 +4,6 @@ description: "父から相続した大阪市の実家をめぐり、弟の同意
 publishDate: "2026-05-23"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/souzoku-jirei-08-hero.jpg"
 faqs:
@@ -280,10 +279,6 @@ Bさんの事例のポイントを整理します。
 <a href="/contact/" style="display:inline-block;background:#2563eb;color:#fff;padding:0.75rem 1.5rem;border-radius:6px;text-decoration:none;font-weight:bold;">フォームから相談する</a>
 
 </div>
-
----
-
-執筆: 八木宏樹（合同会社アルシェ代表・宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ代表。大阪市生野区を本社に大阪府内の訳あり不動産買取を手掛ける。共有持分・相続不動産・再建築不可の買取に対応。
 
 ---
 

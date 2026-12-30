@@ -8,7 +8,6 @@ population: 2750000
 publishDate: "2026-05-07"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/osaka-city-hero.jpg"
 ---
@@ -266,7 +265,3 @@ A. はい、他の共有者の同意なしで自分の持分だけを売却す�
 - <a href="/area/yokohama-city/">横浜市の不動産買取相場</a>
 - <a href="/area/kobe-city/">神戸市の不動産買取相場</a>
 - <a href="/area/kyoto-city/">京都市の不動産買取相場</a>
-
----
-
-執筆・監修: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ代表。大阪府全域の訳あり不動産買取を手掛ける。専門分野: 長屋建て再建築不可・共有持分・相続アパート・事故物件の直接買取。

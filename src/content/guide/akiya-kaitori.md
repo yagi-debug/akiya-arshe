@@ -4,7 +4,6 @@ description: "空き家を放置すると固定資産税が最大6倍になり�
 publishDate: "2026-04-10"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "築50年以上の空き家でも買い取ってもらえますか？"

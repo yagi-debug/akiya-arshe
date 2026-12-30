@@ -4,7 +4,6 @@ description: "再建築不可物件の買取専門LP。住宅ローン不可・�
 publishDate: "2026-05-01"
 noindex: true
 updatedDate: "2026-09-07"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 faqs:
   - question: "再建築不可物件を買取できますか？"
@@ -197,7 +196,6 @@ STEP 5: 決済・所有権移転・現金振込
 <div class="cta-box">
 <strong>再建築不可物件の無料査定はこちら</strong><br>
 LINE・電話・メールどちらでもOK。大阪・近畿対応<br>
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）
 </div>
 
 ---

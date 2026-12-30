@@ -4,7 +4,6 @@ description: "大阪市24区ごとの再建築不可物件の買取坪単価の�
 publishDate: "2026-06-09"
 noindex: true
 updatedDate: "2026-06-09"
-author: "八木宏樹（合同会社アルシェ代表）"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 cluster: "wakeari"
 schema:
@@ -97,7 +96,3 @@ faqs:
 - [再建築不可物件の売却方法と相場](/guide/non-rebuildable-property-sale/)
 - [共有持分を売却する方法と注意点](/guide/kyouyuu-mochibun-kaitori/)
 - [大阪市の相続アパート買取相場2026](/guide/osaka-souzoku-apart-kaitori-soba-2026/)
-
----
-
-執筆: 八木宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号）｜空き家のミカタ代表。大阪市内の訳あり不動産買取を専門に手掛ける。専門分野: 再建築不可・共有持分・相続アパート・事故物件の直接買取。データ更新: 2026年6月9日。

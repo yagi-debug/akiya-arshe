@@ -38,15 +38,9 @@ A: はい、買取できます。接道義務（建築基準法第43条：幅4m�
   "description": "再建築不可物件の売却・買取・賃貸・隣地交渉まで全ガイドを一覧できるハブページ。",
   "datePublished": "2026-05-30",
   "author": {
-    "@type": "Person",
-    "name": "八木 宏樹",
-    "jobTitle": "代表社員",
-    "description": "大阪府知事(1)第65646号",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "合同会社アルシェ",
-      "url": "https://akiya.arshe-corp.com"
-    }
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ"
   },
   "publisher": {
     "@type": "Organization",
@@ -246,5 +240,4 @@ A. 適用されます。再建築不可であっても「住宅の敷地」で�
 
 ## 執筆・監修
 
-**八木 宏樹**（宅建業免許: 大阪府知事(1)第65646号）  
 合同会社アルシェ 代表。再建築不可・接道不足物件の買取を専門として大阪・近畿対応。「どこに相談しても断られた」案件のご相談にも対応しています。

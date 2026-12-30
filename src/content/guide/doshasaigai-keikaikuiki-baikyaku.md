@@ -3,7 +3,6 @@ title: "土砂災害警戒区域の不動産が売れない？3社断られて�
 description: "土砂災害警戒区域・特別警戒区域の不動産は仲介では断られても現況買取なら対応可能。告知義務・建築制限・買取価格の目安を宅建業者が解説。最短3日査定・手数料0円・LINE相談無料。"
 publishDate: "2026-06-05"
 updatedDate: "2026-06-15"
-author: "八木宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/doshasaigai-keikaikuiki-baikyaku-hero.jpg"
 cluster: "wakeari"

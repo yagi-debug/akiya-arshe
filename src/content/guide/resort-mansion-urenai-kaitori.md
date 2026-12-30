@@ -3,7 +3,6 @@ title: "リゾートマンションが売れない・手放したい人へ｜3�
 description: "リゾートマンションが売れない根本原因は管理費・修繕積立金の継続負担にあります。管理費滞納リスク試算・売却vs保有10年シミュレーション・参考事例3件で解説。リゾートマンションを手放したい方・買取相場を知りたい方向け。"
 publishDate: "2026-07-04"
 updatedDate: "2026-07-17"
-author: "八木 宏樹"
 authorTitle: "宅地建物取引業者（大阪府知事(1)第65646号）"
 heroImage: "/images/resort-mansion-urenai-kaitori-hero.jpg"
 cluster: "inheritance"
@@ -389,7 +388,3 @@ A. エリア・管理状態・滞納の有無により大きく異なります�
 
 <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" style="display:inline-block;background:#06C755;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;text-decoration:none;margin:8px 8px 8px 0;">LINEで無料相談（即日対応）</a>
 <a href="/contact/" style="display:inline-block;background:#1a56db;color:#fff;padding:14px 32px;border-radius:8px;font-weight:bold;text-decoration:none;margin:8px 0;">お問い合わせフォーム</a>
-
----
-
-<small>執筆・監修: 八木 宏樹（合同会社アルシェ代表／宅建業免許: 大阪府知事(1)第65646号） ／ 最終更新: 2026年7月13日</small>

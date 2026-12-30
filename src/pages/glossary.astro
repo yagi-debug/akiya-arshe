@@ -640,15 +640,9 @@ const articleSchema = {
     "cssSelector": ["#glossary-tldr", "#glossary-direct-answer"],
   },
   "author": {
-    "@type": "Person",
-    "@id": "https://akiya.arshe-corp.com/about#person",
-    "name": "八木 宏樹",
-    "jobTitle": "宅地建物取引士",
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "name": "宅地建物取引業免許",
-      "identifier": "大阪府知事(1)第65646号",
-    },
+    "@type": "Organization",
+    "@id": "https://akiya.arshe-corp.com/#organization",
+    "name": "空き家のミカタ",
   },
   "publisher": {
     "@type": "Organization",
@@ -660,20 +654,9 @@ const articleSchema = {
 // Person Schema
 const personSchema = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://akiya.arshe-corp.com/about#person",
-  "name": "八木 宏樹",
-  "jobTitle": "宅地建物取引士",
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "宅地建物取引業免許",
-    "identifier": "大阪府知事(1)第65646号",
-  },
-  "worksFor": {
-    "@type": "Organization",
-    "@id": "https://akiya.arshe-corp.com/#organization",
-    "name": "合同会社アルシェ",
-  },
+  "@type": "Organization",
+  "@id": "https://akiya.arshe-corp.com/#organization",
+  "name": "空き家のミカタ",
 };
 
 const pageTitle =
@@ -797,14 +780,14 @@ const pageDescription =
     <div
       class="mt-12 border-t border-border pt-8"
       itemscope
-      itemtype="https://schema.org/Person"
+      itemtype="https://schema.org/Organization"
     >
       <p class="text-xs text-text-light mb-1">執筆・監修</p>
       <p class="font-bold text-primary" itemprop="name">
-        八木 宏樹（やぎ ひろき）
+        空き家のミカタ編集部
       </p>
-      <p class="text-sm text-text-light" itemprop="jobTitle">
-        合同会社アルシェ代表
+      <p class="text-sm text-text-light">
+        合同会社アルシェ
       </p>
       <p class="text-xs text-text-light mt-1">
         宅建業免許：大阪府知事(1)第65646号｜本店：大阪府大阪市生野区小路3-17-19

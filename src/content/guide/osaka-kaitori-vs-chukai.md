@@ -4,7 +4,6 @@ description: "不動産の処分方法「買取・仲介・放置」を4軸（�
 publishDate: "2026-04-09"
 updatedDate: "2026-09-07"
 cluster: "wakeari"
-author: "八木 宏樹"
 authorTitle: "宅地建物取引業者・大阪府知事(1)第65646号"
 faqs:
   - question: "不動産を買取・仲介・放置のどれにすべきか判断する基準は何ですか？"
@@ -253,7 +252,3 @@ howToSteps:
 <a href="https://line.arshe1719.workers.dev/auth/line?ref=hp" target="_blank" rel="noopener noreferrer"><strong>LINEで無料相談する</strong></a>
 
 <a href="/contact/"><strong>お問い合わせフォームはこちら</strong></a>
-
----
-
-執筆・監修：八木 宏樹（宅地建物取引業者・大阪府知事(1)第65646号）
