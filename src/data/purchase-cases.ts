@@ -163,4 +163,31 @@ export const cases = [
       { src: "/images/cases/abeno-3.webp", alt: "壁の上部の白い内装材がめくれている様子" },
     ],
   },
+  {
+    area: "大阪市淀川区", year: "2019年10月26日撮影",
+    title: "天井が大きく垂れ下がった家",
+    description: "天井の一部がはがれ、照明の脇から大きく垂れ下がっていました。階段の上も板が外れ、隙間から光が入っていました。",
+    photos: [
+      { src: "/images/cases/yodogawa-1.webp", alt: "照明の横から大きく垂れ下がった天井" },
+      { src: "/images/cases/yodogawa-2.webp", alt: "上の板が外れ、隙間から光が差す階段" },
+    ],
+  },
+  {
+    area: "大阪市東住吉区", year: "2018年12月22日撮影",
+    title: "天井板がめくれた雨漏りの家",
+    description: "天井板がめくれ、窓の上に黒い染みが広がっていました。畳に敷いた青いシートの上には、雨を受けるバケツが並んでいました。",
+    photos: [
+      { src: "/images/cases/higashisumiyoshi-1.webp", alt: "板がめくれ、黒い染みが広がった天井" },
+      { src: "/images/cases/higashisumiyoshi-2.webp", alt: "畳の上に敷いたシートと雨を受けるバケツ" },
+    ],
+  },
+  {
+    area: "大阪市東成区", year: "2021年4月26日撮影",
+    title: "家財でいっぱいの家",
+    description: "奥の部屋には衣類や寝具が積み重なり、手前の部屋にも食器棚や段ボールが並んでいました。台所にも鍋や食器が残っていました。",
+    photos: [
+      { src: "/images/cases/higashinari-1.webp", alt: "寝具や衣類、段ボールが積み重なった部屋" },
+      { src: "/images/cases/higashinari-2.webp", alt: "鍋や食器が残る台所" },
+    ],
+  },
 ];
