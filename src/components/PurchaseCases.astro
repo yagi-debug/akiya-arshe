@@ -106,7 +106,7 @@ const Heading = standalone ? "h2" : "h3";
   .case-main { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--kinari); cursor: zoom-in; }
   .case-main img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
   .case-zoom { position: absolute; bottom: 8px; right: 8px; display: flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 3px; color: white; background: rgb(9 30 47 / .83); font-size: 14px; font-weight: 700; line-height: 1.5; }
-  .case-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 8px 8px 0; }
+  .case-thumbs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 8px 8px 0; }
   .case-thumb { min-height: 48px; padding: 2px; border: 2px solid transparent; background: #fff; cursor: pointer; }
   .case-thumb[aria-pressed="true"] { border-color: var(--kon); background: var(--yama); }
   .case-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }

@@ -142,4 +142,25 @@ export const cases = [
       { src: "/images/cases/office-4.webp", alt: "窓が二つある事務所" },
     ],
   },
+  {
+    area: "大阪市大正区", year: "木造2階建て",
+    title: "雨漏りと傾きがあった長屋",
+    description: "ブラウン管テレビやいすが残り、床は一面黒ずんでいました。売主の告知書には、雨漏りや腐食、建物の傾きがあると記載されています。",
+    photos: [
+      { src: "/images/cases/taisho-1.webp", alt: "床が黒ずんだ部屋に残るテレビといす" },
+      { src: "/images/cases/taisho-2.webp", alt: "天井板が浮き、染みが広がっているエアコンの上" },
+      { src: "/images/cases/taisho-3.webp", alt: "壊れた板と床に散らばった木片" },
+      { src: "/images/cases/taisho-4.webp", alt: "壁が黒ずんだ台所と古い流し台" },
+    ],
+  },
+  {
+    area: "大阪市阿倍野区", year: "貸家",
+    title: "天井際から壁に染みが広がった家",
+    description: "天井のすぐ下から、壁を伝うように茶色い筋が何本も残っています。写真は購入後の2019年に届いたものです。",
+    photos: [
+      { src: "/images/cases/abeno-1.webp", alt: "天井の下から壁を伝う茶色い染み" },
+      { src: "/images/cases/abeno-2.webp", alt: "壁に沿って広がる染みを斜めから見た様子" },
+      { src: "/images/cases/abeno-3.webp", alt: "壁の上部の白い内装材がめくれている様子" },
+    ],
+  },
 ];
