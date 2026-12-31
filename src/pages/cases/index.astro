@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PurchaseCases from "../../components/PurchaseCases.astro";
-import { cases } from "../../data/purchase-cases";
+import { cases, otherProperties } from "../../data/purchase-cases";
 
 const breadcrumbs = [
   { name: "ホーム", url: "/" },
@@ -11,14 +11,16 @@ const otherCases = cases.slice(3);
 ---
 <BaseLayout
   title="大阪の空き家買取｜実際に値段がついた事例｜空き家のミカタ"
-  description="外壁がはがれた家やガラス戸が割れた家など、大阪府内で実際に値段がついた物件を当時の写真でご紹介します。"
+  description="天井がはがれたアパートや、家財が残った家など、大阪府内で買い取った物件の写真を紹介します。"
   breadcrumbs={breadcrumbs}
 >
   <section class="case-page">
     <div class="case-page-inner">
       <h1>実際に値段がついた事例</h1>
-      <p class="lead">大阪府内で実際に売買した{otherCases.length}件です。外壁がはがれた家や、ガラス戸が割れた家もあります。</p>
+      <p class="lead">大阪府内で買い取った{otherCases.length}件と、ほかの所有物件{otherProperties.length}件をご紹介します。購入後の被害や修繕中の写真も含みます。</p>
       <PurchaseCases items={otherCases} standalone />
+      <h2>ほかの所有物件の写真</h2>
+      <PurchaseCases items={otherProperties} standalone />
       <a class="back" href="/#cases">トップの買取事例に戻る</a>
     </div>
   </section>
@@ -27,6 +29,7 @@ const otherCases = cases.slice(3);
   .case-page { padding: 48px 0 70px; }
   .case-page-inner { width: min(100% - 32px, 1040px); margin-inline: auto; }
   h1 { color: var(--color-primary); font-size: clamp(26px, 6.9vw, 36px); font-weight: 900; line-height: 1.42; }
+  .case-page-inner > h2 { margin-top: 52px; color: var(--color-primary); font-size: clamp(23px, 5vw, 30px); line-height: 1.45; }
   .lead { margin-top: 14px; color: var(--color-primary); line-height: 1.7; }
   .back { display: inline-block; margin-top: 36px; color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 </style>

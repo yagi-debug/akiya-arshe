@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CtaDock from "../components/CtaDock.astro";
 import PurchaseCases from "../components/PurchaseCases.astro";
-import { cases } from "../data/purchase-cases";
+import { cases, otherProperties } from "../data/purchase-cases";
 import LineIcon from "../components/LineIcon.astro";
 import { SERVICE_PREFECTURES } from "../data/service-area.mjs";
 import PaperReveal from "../components/PaperReveal.astro";
@@ -249,6 +249,23 @@ const homeWebPageSchema = {
       <PaperReveal />
     </section>
 
+    <section id="cases" data-sec="cases" class="cases">
+      <div class="in">
+        <div class="sh">
+          <p class="sh-k">買取事例</p>
+          <h2 class="sh-t">実際に<span class="ul">値段がついた</span>事例</h2>
+        </div>
+        <p class="cases-note">当社が買い取った物件です。購入後や修繕中の様子も写真でご紹介します。</p>
+        <PurchaseCases items={cases.slice(0, 3)} />
+        <a class="btn-kon solid cases-all" href="/cases/"><span>ほかの物件の写真を見る（{cases.length - 3 + otherProperties.length}件）</span><i class="chev" aria-hidden="true"></i></a>
+        <div class="cases-more">
+          <h3>物件について詳しく調べる</h3>
+          <a class="btn-kon long" href="/guide/souzoku-apart-kanzen-guide/"><span><span class="nb">相続したアパートの売却と</span><span class="nb">手元に残る金額</span></span><i class="chev" aria-hidden="true"></i></a>
+          <a class="btn-kon long" href="/guide/jigyoyo-fudosan-kaitori/"><span><span class="nb">工場・倉庫・店舗付き住宅の</span><span class="nb">売却相談</span></span><i class="chev" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
     <section data-sec="onayami" class="worry" aria-labelledby="worry-title">
       <div class="in worry-in">
         <div class="sh">
@@ -337,23 +354,6 @@ const homeWebPageSchema = {
               </ul>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="cases" data-sec="cases" class="cases">
-      <div class="in">
-        <div class="sh">
-          <p class="sh-k">買取事例</p>
-          <h2 class="sh-t">実際に<span class="ul">値段がついた</span>事例</h2>
-        </div>
-        <p class="cases-note">大阪府内で買い取った家を、当時の写真でご紹介します。</p>
-        <PurchaseCases items={cases.slice(0, 3)} />
-        <a class="btn-kon solid cases-all" href="/cases/"><span>ほかの買取事例を見る（{cases.length - 3}件）</span><i class="chev" aria-hidden="true"></i></a>
-        <div class="cases-more">
-          <h3>物件について詳しく調べる</h3>
-          <a class="btn-kon long" href="/guide/souzoku-apart-kanzen-guide/"><span><span class="nb">相続したアパートの売却と</span><span class="nb">手元に残る金額</span></span><i class="chev" aria-hidden="true"></i></a>
-          <a class="btn-kon long" href="/guide/jigyoyo-fudosan-kaitori/"><span><span class="nb">工場・倉庫・店舗付き住宅の</span><span class="nb">売却相談</span></span><i class="chev" aria-hidden="true"></i></a>
         </div>
       </div>
     </section>

@@ -46,58 +46,61 @@ const Heading = standalone ? "h2" : "h3";
   </dialog>
 </div>
 <script>
-  const dialog = document.querySelector<HTMLDialogElement>(".case-dialog");
-  const dialogImage = dialog?.querySelector<HTMLImageElement>(".case-dialog-image");
-  let activeCase: HTMLElement | null = null;
-  let activeIndex = 0;
-  let opener: HTMLElement | null = null;
-  const showPhoto = (index: number) => {
-    if (!activeCase) return;
-    const thumbs = Array.from(activeCase.querySelectorAll<HTMLButtonElement>(".case-thumb"));
-    if (!thumbs.length) return;
-    activeIndex = (index + thumbs.length) % thumbs.length;
-    const selected = thumbs[activeIndex];
-    thumbs.forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === activeIndex)));
-    const main = activeCase.querySelector<HTMLButtonElement>(".case-main")!;
-    const src = selected.querySelector("img")!.src;
-    const alt = selected.dataset.alt!;
-    const area = activeCase.querySelector(".case-area")!.firstChild!.textContent;
-    main.setAttribute("aria-label", `${area}の写真を拡大　${alt}`);
-    for (const image of [main.querySelector("img"), dialogImage]) {
-      if (image) { image.src = src; image.alt = alt; }
-    }
-    if (dialog) {
-      dialog.querySelector(".case-dialog-area")!.textContent = `${area}　${activeCase.querySelector(".case-title")!.textContent}`;
-      dialog.querySelector(".case-dialog-caption")!.textContent = alt;
-      dialog.querySelector(".case-count")!.textContent = `${activeIndex + 1} / ${thumbs.length}`;
-    }
-  };
-  document.querySelectorAll<HTMLElement>(".case").forEach((card) => {
-    card.querySelectorAll<HTMLButtonElement>(".case-thumb").forEach((thumb, index) => {
-      thumb.addEventListener("click", () => { activeCase = card; showPhoto(index); });
+  function bindGallery(gallery: HTMLElement) {
+    const dialog = gallery.querySelector<HTMLDialogElement>(".case-dialog");
+    const dialogImage = dialog?.querySelector<HTMLImageElement>(".case-dialog-image");
+    let activeCase: HTMLElement | null = null;
+    let activeIndex = 0;
+    let opener: HTMLElement | null = null;
+    const showPhoto = (index: number) => {
+      if (!activeCase) return;
+      const thumbs = Array.from(activeCase.querySelectorAll<HTMLButtonElement>(".case-thumb"));
+      if (!thumbs.length) return;
+      activeIndex = (index + thumbs.length) % thumbs.length;
+      const selected = thumbs[activeIndex];
+      thumbs.forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === activeIndex)));
+      const main = activeCase.querySelector<HTMLButtonElement>(".case-main")!;
+      const src = selected.querySelector("img")!.src;
+      const alt = selected.dataset.alt!;
+      const area = activeCase.querySelector(".case-area")!.firstChild!.textContent;
+      main.setAttribute("aria-label", `${area}の写真を拡大　${alt}`);
+      for (const image of [main.querySelector("img"), dialogImage]) {
+        if (image) { image.src = src; image.alt = alt; }
+      }
+      if (dialog) {
+        dialog.querySelector(".case-dialog-area")!.textContent = `${area}　${activeCase.querySelector(".case-title")!.textContent}`;
+        dialog.querySelector(".case-dialog-caption")!.textContent = alt;
+        dialog.querySelector(".case-count")!.textContent = `${activeIndex + 1} / ${thumbs.length}`;
+      }
+    };
+    gallery.querySelectorAll<HTMLElement>(".case").forEach((card) => {
+      card.querySelectorAll<HTMLButtonElement>(".case-thumb").forEach((thumb, index) => {
+        thumb.addEventListener("click", () => { activeCase = card; showPhoto(index); });
+      });
+      card.querySelector<HTMLButtonElement>(".case-main")?.addEventListener("click", (event) => {
+        activeCase = card;
+        opener = event.currentTarget as HTMLElement;
+        const thumbs = Array.from(card.querySelectorAll<HTMLButtonElement>(".case-thumb"));
+        showPhoto(Math.max(0, thumbs.findIndex((thumb) => thumb.getAttribute("aria-pressed") === "true")));
+        dialog?.showModal();
+      });
     });
-    card.querySelector<HTMLButtonElement>(".case-main")?.addEventListener("click", (event) => {
-      activeCase = card;
-      opener = event.currentTarget as HTMLElement;
-      const thumbs = Array.from(card.querySelectorAll<HTMLButtonElement>(".case-thumb"));
-      showPhoto(Math.max(0, thumbs.findIndex((thumb) => thumb.getAttribute("aria-pressed") === "true")));
-      dialog?.showModal();
+    dialog?.querySelector(".case-close")?.addEventListener("click", () => dialog.close());
+    dialog?.querySelector(".case-prev")?.addEventListener("click", () => showPhoto(activeIndex - 1));
+    dialog?.querySelector(".case-next")?.addEventListener("click", () => showPhoto(activeIndex + 1));
+    dialog?.addEventListener("close", () => opener?.focus());
+    dialog?.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") { event.preventDefault(); showPhoto(activeIndex - 1); }
+      if (event.key === "ArrowRight") { event.preventDefault(); showPhoto(activeIndex + 1); }
     });
-  });
-  dialog?.querySelector(".case-close")?.addEventListener("click", () => dialog.close());
-  dialog?.querySelector(".case-prev")?.addEventListener("click", () => showPhoto(activeIndex - 1));
-  dialog?.querySelector(".case-next")?.addEventListener("click", () => showPhoto(activeIndex + 1));
-  dialog?.addEventListener("close", () => opener?.focus());
-  dialog?.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") { event.preventDefault(); showPhoto(activeIndex - 1); }
-    if (event.key === "ArrowRight") { event.preventDefault(); showPhoto(activeIndex + 1); }
-  });
-  let touchStartX = 0;
-  dialogImage?.addEventListener("touchstart", (event) => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
-  dialogImage?.addEventListener("touchend", (event) => {
-    const distance = event.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(distance) > 50) showPhoto(activeIndex + (distance < 0 ? 1 : -1));
-  }, { passive: true });
+    let touchStartX = 0;
+    dialogImage?.addEventListener("touchstart", (event) => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
+    dialogImage?.addEventListener("touchend", (event) => {
+      const distance = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(distance) > 50) showPhoto(activeIndex + (distance < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+  document.querySelectorAll<HTMLElement>(".purchase-cases").forEach(bindGallery);
 </script>
 <style>
   .purchase-cases { --kon: var(--color-primary); --yama: var(--color-yamabuki); --kinari: var(--color-kinari); --tx: #1d2b36; }
@@ -106,7 +109,7 @@ const Heading = standalone ? "h2" : "h3";
   .case-main { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--kinari); cursor: zoom-in; }
   .case-main img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
   .case-zoom { position: absolute; bottom: 8px; right: 8px; display: flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 3px; color: white; background: rgb(9 30 47 / .83); font-size: 14px; font-weight: 700; line-height: 1.5; }
-  .case-thumbs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 8px 8px 0; }
+  .case-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 4px; padding: 8px 8px 0; }
   .case-thumb { min-height: 48px; padding: 2px; border: 2px solid transparent; background: #fff; cursor: pointer; }
   .case-thumb[aria-pressed="true"] { border-color: var(--kon); background: var(--yama); }
   .case-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -135,6 +138,7 @@ const Heading = standalone ? "h2" : "h3";
   }
   @media (min-width: 900px) {
     .cases-list { grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 26px; }
+    .purchase-cases:not(.standalone) .case-thumbs { grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); }
     .standalone .cases-list { grid-template-columns: repeat(2, 1fr); }
   }
 </style>
