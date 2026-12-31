@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PurchaseCases from "../../components/PurchaseCases.astro";
+import { cases } from "../../data/purchase-cases";
+
+const breadcrumbs = [
+  { name: "ホーム", url: "/" },
+  { name: "実際に値段がついた事例", url: "/cases/" },
+];
+const otherCases = cases.slice(3);
+---
+<BaseLayout
+  title="大阪の空き家買取｜実際に値段がついた事例｜空き家のミカタ"
+  description="雨漏りした家、ガラス戸が割れた家、畳を外した家など、大阪府内で実際に値段がついた家の室内を写真でご紹介します。"
+  breadcrumbs={breadcrumbs}
+>
+  <section class="case-page">
+    <div class="case-page-inner">
+      <h1>実際に値段がついた事例</h1>
+      <p class="lead">ガラス戸が割れた家や、雨漏りした家も買い取りました。</p>
+      <PurchaseCases items={otherCases} standalone />
+      <a class="back" href="/#cases">トップの買取事例に戻る</a>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .case-page { padding: 48px 0 70px; }
+  .case-page-inner { width: min(100% - 32px, 1040px); margin-inline: auto; }
+  h1 { color: var(--color-primary); font-size: clamp(26px, 6.9vw, 36px); font-weight: 900; line-height: 1.42; }
+  .lead { margin-top: 14px; color: var(--color-primary); line-height: 1.7; }
+  .back { display: inline-block; margin-top: 36px; color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+</style>

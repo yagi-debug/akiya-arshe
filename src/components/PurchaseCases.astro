@@ -1,0 +1,140 @@
+---
+interface Props {
+  items: typeof import("../data/purchase-cases").cases;
+  standalone?: boolean;
+}
+const { items, standalone = false } = Astro.props;
+const Heading = standalone ? "h2" : "h3";
+---
+<div class:list={["purchase-cases", { standalone }]}>
+  <div class="cases-list">
+    {items.map((item) => (
+      <article class="case">
+        <button class="case-main" type="button" aria-haspopup="dialog" aria-label={`${item.area}の写真を拡大　${item.photos[0].alt}`}>
+          <img src={item.photos[0].src} alt={item.photos[0].alt} width="800" height="600" loading="lazy" />
+          <span class="case-zoom" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>拡大
+          </span>
+        </button>
+        <div class="case-thumbs" role="group" aria-label={`${item.area}の写真を選ぶ`}>
+          {item.photos.map((photo, i) => (
+            <button type="button" class="case-thumb" aria-label={`${photo.alt}を表示`} aria-pressed={i === 0 ? "true" : "false"} data-alt={photo.alt}>
+              <img src={photo.src} alt="" width="160" height="120" loading="lazy" />
+            </button>
+          ))}
+        </div>
+        <div class="case-copy">
+          <p class="case-area">{item.area}<span>{item.year}</span></p>
+          <Heading class="case-title">{item.title}</Heading>
+          <p>{item.description}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+  <dialog class="case-dialog" aria-label="事例の写真">
+    <div class="case-dialog-head">
+      <p class="case-dialog-area"></p>
+      <button type="button" class="case-close" aria-label="写真を閉じる">閉じる ×</button>
+    </div>
+    <img class="case-dialog-image" alt="" />
+    <p class="case-dialog-caption" aria-live="polite"></p>
+    <div class="case-dialog-controls">
+      <button type="button" class="case-prev">前の写真</button>
+      <span class="case-count"></span>
+      <button type="button" class="case-next">次の写真</button>
+    </div>
+  </dialog>
+</div>
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>(".case-dialog");
+  const dialogImage = dialog?.querySelector<HTMLImageElement>(".case-dialog-image");
+  let activeCase: HTMLElement | null = null;
+  let activeIndex = 0;
+  let opener: HTMLElement | null = null;
+  const showPhoto = (index: number) => {
+    if (!activeCase) return;
+    const thumbs = Array.from(activeCase.querySelectorAll<HTMLButtonElement>(".case-thumb"));
+    if (!thumbs.length) return;
+    activeIndex = (index + thumbs.length) % thumbs.length;
+    const selected = thumbs[activeIndex];
+    thumbs.forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === activeIndex)));
+    const main = activeCase.querySelector<HTMLButtonElement>(".case-main")!;
+    const src = selected.querySelector("img")!.src;
+    const alt = selected.dataset.alt!;
+    const area = activeCase.querySelector(".case-area")!.firstChild!.textContent;
+    main.setAttribute("aria-label", `${area}の写真を拡大　${alt}`);
+    for (const image of [main.querySelector("img"), dialogImage]) {
+      if (image) { image.src = src; image.alt = alt; }
+    }
+    if (dialog) {
+      dialog.querySelector(".case-dialog-area")!.textContent = `${area}　${activeCase.querySelector(".case-title")!.textContent}`;
+      dialog.querySelector(".case-dialog-caption")!.textContent = alt;
+      dialog.querySelector(".case-count")!.textContent = `${activeIndex + 1} / ${thumbs.length}`;
+    }
+  };
+  document.querySelectorAll<HTMLElement>(".case").forEach((card) => {
+    card.querySelectorAll<HTMLButtonElement>(".case-thumb").forEach((thumb, index) => {
+      thumb.addEventListener("click", () => { activeCase = card; showPhoto(index); });
+    });
+    card.querySelector<HTMLButtonElement>(".case-main")?.addEventListener("click", (event) => {
+      activeCase = card;
+      opener = event.currentTarget as HTMLElement;
+      const thumbs = Array.from(card.querySelectorAll<HTMLButtonElement>(".case-thumb"));
+      showPhoto(Math.max(0, thumbs.findIndex((thumb) => thumb.getAttribute("aria-pressed") === "true")));
+      dialog?.showModal();
+    });
+  });
+  dialog?.querySelector(".case-close")?.addEventListener("click", () => dialog.close());
+  dialog?.querySelector(".case-prev")?.addEventListener("click", () => showPhoto(activeIndex - 1));
+  dialog?.querySelector(".case-next")?.addEventListener("click", () => showPhoto(activeIndex + 1));
+  dialog?.addEventListener("close", () => opener?.focus());
+  dialog?.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") { event.preventDefault(); showPhoto(activeIndex - 1); }
+    if (event.key === "ArrowRight") { event.preventDefault(); showPhoto(activeIndex + 1); }
+  });
+  let touchStartX = 0;
+  dialogImage?.addEventListener("touchstart", (event) => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
+  dialogImage?.addEventListener("touchend", (event) => {
+    const distance = event.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(distance) > 50) showPhoto(activeIndex + (distance < 0 ? 1 : -1));
+  }, { passive: true });
+</script>
+<style>
+  .purchase-cases { --kon: var(--color-primary); --yama: var(--color-yamabuki); --kinari: var(--color-kinari); --tx: #1d2b36; }
+  .cases-list { display: grid; gap: 28px; margin-top: 20px; }
+  .case { min-width: 0; border: 1px solid var(--color-border); background: #fff; }
+  .case-main { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--kinari); cursor: zoom-in; }
+  .case-main img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .case-zoom { position: absolute; bottom: 8px; right: 8px; display: flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 3px; color: white; background: rgb(9 30 47 / .83); font-size: 14px; font-weight: 700; line-height: 1.5; }
+  .case-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 8px 8px 0; }
+  .case-thumb { min-height: 48px; padding: 2px; border: 2px solid transparent; background: #fff; cursor: pointer; }
+  .case-thumb[aria-pressed="true"] { border-color: var(--kon); background: var(--yama); }
+  .case-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .case button:focus-visible, .case-dialog button:focus-visible { outline: 3px solid var(--yama); outline-offset: 3px; }
+  .case-copy { padding: 14px 16px 20px; color: var(--kon); line-height: 1.7; }
+  .case-area { display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1.2; font-weight: 700; }
+  .case-area::before { content: ""; width: 5px; height: 1.1em; margin-right: -5px; background: var(--yama); }
+  .case-area span { padding-left: 10px; border-left: 1px solid var(--color-border); color: var(--color-text-light); font-weight: 500; }
+  .case-copy p:last-child { color: var(--tx); }
+  .case-title { color: var(--kon); font-weight: 900; margin: 9px 0 7px; font-size: 20px; line-height: 1.5; }
+  .case-dialog { margin: auto; width: min(96vw, 960px); max-width: none; max-height: 96dvh; padding: 12px; border: 0; background: #fff; color: var(--kon); }
+  .case-dialog::backdrop { background: rgba(8, 20, 35, .88); }
+  .case-dialog-head, .case-dialog-controls { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .case-dialog-head { margin-bottom: 8px; font-size: 15px; font-weight: 700; line-height: 1.45; }
+  .case-dialog-image { display: block; width: 100%; height: min(125vw, max(100px, 96dvh - 194px), 780px); object-fit: contain; background: #101b23; touch-action: pan-y pinch-zoom; }
+  .case-dialog-caption { margin: 9px 0; font-size: 15px; line-height: 1.5; }
+  .case-count { font-size: 15px; font-variant-numeric: tabular-nums; }
+  :global(html:has(.case-dialog[open])) { overflow: hidden; }
+  .case-close, .case-dialog-controls button { min-height: 48px; padding: 6px 10px; border: 1px solid var(--kon); background: #fff; color: var(--kon); font: inherit; font-weight: 700; cursor: pointer; }
+  .case-close { flex: none; }
+  .case-close:hover, .case-dialog-controls button:hover { background: var(--kinari); }
+  @media (min-width: 540px) and (max-width: 899px) {
+    .case { display: grid; grid-template-columns: 47% 1fr; grid-template-rows: auto 1fr; }
+    .case-thumbs { grid-column: 1; align-self: start; padding-bottom: 8px; }
+    .case-copy { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  }
+  @media (min-width: 900px) {
+    .cases-list { grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 26px; }
+    .standalone .cases-list { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
