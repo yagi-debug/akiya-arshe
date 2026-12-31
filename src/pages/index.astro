@@ -1,8 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CtaDock from "../components/CtaDock.astro";
+import PurchaseCases from "../components/PurchaseCases.astro";
+import { cases, otherProperties } from "../data/purchase-cases";
 import LineIcon from "../components/LineIcon.astro";
 import { SERVICE_PREFECTURES } from "../data/service-area.mjs";
+import PaperReveal from "../components/PaperReveal.astro";
 
 const LINE_URL = "https://line.arshe1719.workers.dev/auth/line?ref=hp";
 
@@ -54,12 +57,6 @@ const concerns = [
   ["賃貸中のアパート", "入居者がいるまま売りたい", "souzoku-apart-owner-change-shokei"],
   ["再建築不可の物件", "建て替えができないと言われた", "non-rebuildable-property-sale"],
   ["共有名義の不動産", "家族で売却の意見が分かれている", "souzoku-jirei-11-kyouyuu-kyodai-mome-line"],
-];
-
-const cases = [
-  { topic: "相続したアパート", title: ["入居者のいるアパートを", "4人で相続した"], image: "case-apart", href: "/guide/souzoku-jirei-03-apart-souzoku-kaitori/" },
-  { topic: "空き家になった実家", title: ["実家を空き家にして3年。", "市から通知が届いた"], image: "case-akiya", href: "/guide/souzoku-jirei-01-akiya-3nen/" },
-  { topic: "再建築不可の家", title: ["建て替えができず、", "売却を断られた家"], image: "cat-saikenchifu", href: "/guide/souzoku-jirei-04-saikenchifu-kaitori/" },
 ];
 
 const steps = [
@@ -248,6 +245,25 @@ const homeWebPageSchema = {
           <button type="submit" class="hf-start" data-rondo-cta><span class="nb">入力フォームへ進む</span><i class="chev" aria-hidden="true"></i></button>
         </form>
       </div>
+
+      <PaperReveal />
+    </section>
+
+    <section id="cases" data-sec="cases" class="cases">
+      <div class="in">
+        <div class="sh">
+          <p class="sh-k">買取事例</p>
+          <h2 class="sh-t">実際に<span class="ul">値段がついた</span>事例</h2>
+        </div>
+        <p class="cases-note">当社が買い取った物件です。購入後や修繕中の様子も写真でご紹介します。</p>
+        <PurchaseCases items={cases.slice(0, 3)} />
+        <a class="btn-kon solid cases-all" href="/cases/"><span>ほかの物件の写真を見る（{cases.length - 3 + otherProperties.length}件）</span><i class="chev" aria-hidden="true"></i></a>
+        <div class="cases-more">
+          <h3>物件について詳しく調べる</h3>
+          <a class="btn-kon long" href="/guide/souzoku-apart-kanzen-guide/"><span><span class="nb">相続したアパートの売却と</span><span class="nb">手元に残る金額</span></span><i class="chev" aria-hidden="true"></i></a>
+          <a class="btn-kon long" href="/guide/jigyoyo-fudosan-kaitori/"><span><span class="nb">工場・倉庫・店舗付き住宅の</span><span class="nb">売却相談</span></span><i class="chev" aria-hidden="true"></i></a>
+        </div>
+      </div>
     </section>
 
     <section data-sec="onayami" class="worry" aria-labelledby="worry-title">
@@ -338,31 +354,6 @@ const homeWebPageSchema = {
               </ul>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section data-sec="cases" class="cases">
-      <div class="in">
-        <div class="sh">
-          <p class="sh-k">売却の参考事例</p>
-          <h2 class="sh-t"><span class="nb">相続した家を</span><span class="nb"><span class="ul">手放す</span>まで</span></h2>
-        </div>
-        <p class="cases-note"><span class="nb">よくあるご相談をもとにした</span><span class="nb">架空の事例です。</span><span class="nb">写真はイメージです。</span></p>
-        <div class="cases-list">
-          {cases.map((item) => (
-            <a class="case" href={item.href}>
-              <img src={`/images/site/${item.image}.webp`} alt="" width="900" height="672" loading="lazy" />
-              <p class="case-cap">{item.topic}</p>
-              <h3>{item.title.map((seg) => <span class="nb">{seg}</span>)}</h3>
-              <span class="case-more">この事例を読む<i class="chev" aria-hidden="true"></i></span>
-            </a>
-          ))}
-        </div>
-        <div class="cases-more">
-          <h3>物件について詳しく調べる</h3>
-          <a class="btn-kon long" href="/guide/souzoku-apart-kanzen-guide/"><span><span class="nb">相続したアパートの売却と</span><span class="nb">手元に残る金額</span></span><i class="chev" aria-hidden="true"></i></a>
-          <a class="btn-kon long" href="/guide/jigyoyo-fudosan-kaitori/"><span><span class="nb">工場・倉庫・店舗付き住宅の</span><span class="nb">売却相談</span></span><i class="chev" aria-hidden="true"></i></a>
         </div>
       </div>
     </section>
@@ -538,6 +529,8 @@ const homeWebPageSchema = {
     }
     location.href = form.action;
   });
+
+
 </script>
 
 <style>
@@ -746,16 +739,10 @@ const homeWebPageSchema = {
   .pref li:not(:nth-child(3n + 1)) { border-left: 2px solid var(--kon); }
   .pref li:nth-child(n + 4) { border-top: 2px solid var(--kon); }
 
-  /* 5. 参考事例（白）。事例は紺の枠の札。写真の左下に山吹の札を重ね、下の端は紺の帯にする */
+  /* 5. 買取事例 */
   .cases { padding: 46px 0 50px; background: #fff; }
-  .cases-note { margin-top: 14px; padding: 7px 12px 8px; border-left: 6px solid var(--kon); background: var(--kinari); color: var(--kon); font-size: 15px; font-weight: 700; line-height: 1.7; }
-  .cases-list { display: grid; gap: 20px; margin-top: 20px; }
-  .case { display: flex; flex-direction: column; border: 3px solid var(--kon); background: #fff; }
-  .case img { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: cover; border-bottom: 3px solid var(--kon); }
-  .case-cap { position: relative; align-self: flex-start; margin: -18px 0 0 -3px; padding: 2px 12px 2px 9px; border-left: 6px solid var(--shu); background: var(--yama); color: var(--kon); font-size: 15px; font-weight: 900; line-height: 1.7; font-feature-settings: "palt"; }
-  .case h3 { flex: 1; padding: 10px 14px 14px; font-size: min(5.2vw, 21px); line-height: 1.5; }
-  .case-more { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 14px 0 16px; background: var(--kon); color: #fff; font-size: 16px; font-weight: 900; }
-  .case:hover .case-more { background: var(--kon-d); }
+  .cases-note { margin-top: 14px; color: var(--kon); font-size: 16px; line-height: 1.7; }
+  .cases-all { margin: 30px auto 0; max-width: 420px; }
   .cases-more { display: grid; gap: 12px; margin-top: 30px; }
   .cases-more h3 { display: flex; align-items: center; gap: 8px; font-size: 18px; line-height: 1.5; }
   .cases-more h3::before { content: ""; flex: none; width: 6px; height: 1em; background: var(--yama); }
@@ -879,11 +866,6 @@ const homeWebPageSchema = {
   }
   @media (min-width: 600px) and (max-width: 899px) {
     .why-fig { max-width: 520px; }
-    .case { display: grid; grid-template-columns: 42% minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
-    .case img { grid-column: 1; grid-row: 1 / span 3; height: 100%; aspect-ratio: auto; min-height: 190px; border-bottom: 0; border-right: 3px solid var(--kon); }
-    .case-cap { grid-column: 2; justify-self: start; margin: 16px 0 0 -3px; }
-    .case h3 { grid-column: 2; padding: 10px 16px 14px; font-size: 21px; }
-    .case-more { grid-column: 2; }
   }
 
   @media (min-width: 900px) {
@@ -924,9 +906,6 @@ const homeWebPageSchema = {
     .pref li { padding: 15px 2px; font-size: 20px; }
 
     .cases { padding: 76px 0 80px; }
-    .cases-note { width: fit-content; padding: 8px 16px 9px; font-size: 16px; }
-    .cases-list { grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 26px; }
-    .case h3 { padding: 12px 16px 16px; font-size: 20px; }
     .cases-more { grid-template-columns: 1fr 1fr; gap: 14px 24px; margin-top: 44px; }
     .cases-more h3 { grid-column: 1 / -1; font-size: 20px; }
 
