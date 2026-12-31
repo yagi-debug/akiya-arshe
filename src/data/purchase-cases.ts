@@ -33,6 +33,17 @@ export const cases = [
     ],
   },
   {
+    area: "大阪市住吉区", year: "再建築不可",
+    title: "外壁がはがれ、雨漏りした家",
+    description: "写真は2018年の台風直後です。外壁がはがれて木の下地がむき出しになり、瓦が飛んで2階で雨漏りしました。屋根を修理し、2022年に売却しました。",
+    photos: [
+      { src: "/images/cases/sumiyoshi-1.webp", alt: "窓の下で外壁がはがれ、むき出しになった木の下地" },
+      { src: "/images/cases/sumiyoshi-2.webp", alt: "瓦が飛んで土が見えている屋根の端" },
+      { src: "/images/cases/sumiyoshi-3.webp", alt: "青いシートの脇に散らばった割れた瓦" },
+      { src: "/images/cases/sumiyoshi-4.webp", alt: "下から木材が見える壊れたひさし" },
+    ],
+  },
+  {
     area: "富田林市", year: "1973年築",
     title: "ガラス戸が割れた家",
     description: "床には外れた引き戸とガラスの破片が残り、台所では換気扇のまわりの壁がはがれていました。",
@@ -74,6 +85,61 @@ export const cases = [
       { src: "/images/cases/suminoe-2.webp", alt: "床に黒い跡が残る洋室" },
       { src: "/images/cases/suminoe-3.webp", alt: "洗面台の前に見える床材の継ぎ目" },
       { src: "/images/cases/suminoe-4.webp", alt: "緑のタイルを張った台所" },
+    ],
+  },
+  {
+    area: "大阪市東住吉区", year: "1930年築",
+    title: "台所の床がはがれた借地の家",
+    description: "台所の床はところどころ表面がはがれ、奥には畳の部屋が続いていました。売買したのは、木造2階建ての家と借地権です。",
+    photos: [
+      { src: "/images/cases/leasehold-1.webp", alt: "床の表面がはがれた台所と古い流し台" },
+      { src: "/images/cases/leasehold-2.webp", alt: "畳の色が変わった続き間" },
+      { src: "/images/cases/leasehold-3.webp", alt: "床に小さなタイルを敷いた浴室" },
+      { src: "/images/cases/leasehold-4.webp", alt: "台所から引き戸の奥を見た様子" },
+    ],
+  },
+  {
+    area: "枚方市", year: "木造2階建て",
+    title: "隣の家とつながった長屋",
+    description: "隣の家と建物がつながっており、この一戸を取り壊すには、ほかの所有者の承諾が必要でした。",
+    photos: [
+      { src: "/images/cases/rowhouse-1.webp", alt: "格子戸の手前に広がる傷んだ畳" },
+      { src: "/images/cases/rowhouse-2.webp", alt: "窓と押し入れのある和室" },
+      { src: "/images/cases/rowhouse-3.webp", alt: "途中で折れ曲がる木の階段" },
+      { src: "/images/cases/rowhouse-4.webp", alt: "木目の壁と隣の部屋へ続く出入り口" },
+    ],
+  },
+  {
+    area: "富田林市", year: "1978年築",
+    title: "和室の壁に染みが広がった家",
+    description: "窓の両側に茶色い染みが残っていました。押し入れの横でも、畳に近いところで壁が黒ずんでいました。",
+    photos: [
+      { src: "/images/cases/stains-1.webp", alt: "窓の両側の壁に染みが残る和室" },
+      { src: "/images/cases/stains-2.webp", alt: "押し入れの横の壁に残る黒ずみ" },
+      { src: "/images/cases/stains-3.webp", alt: "木目の壁と床に白い跡のある洋室" },
+      { src: "/images/cases/stains-4.webp", alt: "浴室の隣にある小さな洗面台" },
+    ],
+  },
+  {
+    area: "枚方市", year: "1969年築",
+    title: "入居者が暮らしたまま売買した長屋",
+    description: "入居中で室内を点検できないまま、賃貸借契約を引き継ぐ条件で売買しました。写真はそれ以前に撮影したものです。",
+    photos: [
+      { src: "/images/cases/tenanted-1.webp", alt: "流し台と吊り戸棚のある小さな台所" },
+      { src: "/images/cases/tenanted-2.webp", alt: "青いタイル張りの浴室" },
+      { src: "/images/cases/tenanted-3.webp", alt: "木の天井と畳の和室" },
+      { src: "/images/cases/tenanted-4.webp", alt: "押し入れがある洋室" },
+    ],
+  },
+  {
+    area: "大阪市阿倍野区", year: "1969年築",
+    title: "借地に建つ貸しビル",
+    description: "売買したのはビルと借地権です。すでに貸していた部屋は、入居者との契約も引き継ぎました。",
+    photos: [
+      { src: "/images/cases/office-1.webp", alt: "黒い壁に挟まれたコンクリートの階段" },
+      { src: "/images/cases/office-2.webp", alt: "湯沸かし器と小さな流し台" },
+      { src: "/images/cases/office-3.webp", alt: "配管が見える和式トイレ" },
+      { src: "/images/cases/office-4.webp", alt: "窓が二つある事務所" },
     ],
   },
 ];
