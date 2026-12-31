@@ -5,6 +5,7 @@ import PurchaseCases from "../components/PurchaseCases.astro";
 import { cases } from "../data/purchase-cases";
 import LineIcon from "../components/LineIcon.astro";
 import { SERVICE_PREFECTURES } from "../data/service-area.mjs";
+import PaperReveal from "../components/PaperReveal.astro";
 
 const LINE_URL = "https://line.arshe1719.workers.dev/auth/line?ref=hp";
 
@@ -244,6 +245,8 @@ const homeWebPageSchema = {
           <button type="submit" class="hf-start" data-rondo-cta><span class="nb">入力フォームへ進む</span><i class="chev" aria-hidden="true"></i></button>
         </form>
       </div>
+
+      <PaperReveal />
     </section>
 
     <section data-sec="onayami" class="worry" aria-labelledby="worry-title">
