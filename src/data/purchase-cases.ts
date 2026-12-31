@@ -35,12 +35,14 @@ export const cases = [
   {
     area: "大阪市住吉区", year: "再建築不可",
     title: "外壁がはがれ、雨漏りした家",
-    description: "写真は2018年の台風直後です。外壁がはがれて木の下地がむき出しになり、瓦が飛んで2階で雨漏りしました。屋根を修理し、2022年に売却しました。",
+    description: "2018年7月には浴槽の中に木片が散らばっていました。その後の台風で外壁がはがれ、瓦が飛んで2階で雨漏りしました。屋根を修理し、2022年に売却しました。",
     photos: [
       { src: "/images/cases/sumiyoshi-1.webp", alt: "窓の下で外壁がはがれ、むき出しになった木の下地" },
       { src: "/images/cases/sumiyoshi-2.webp", alt: "瓦が飛んで土が見えている屋根の端" },
       { src: "/images/cases/sumiyoshi-3.webp", alt: "青いシートの脇に散らばった割れた瓦" },
       { src: "/images/cases/sumiyoshi-4.webp", alt: "下から木材が見える壊れたひさし" },
+      { src: "/images/cases/sumiyoshi-5.webp", alt: "台風前の2018年7月、木片が散らばった浴槽" },
+      { src: "/images/cases/sumiyoshi-6.webp", alt: "台風前の2018年7月、木片が散らばった浴槽と浴室の床" },
     ],
   },
   {
@@ -96,6 +98,8 @@ export const cases = [
       { src: "/images/cases/leasehold-2.webp", alt: "畳の色が変わった続き間" },
       { src: "/images/cases/leasehold-3.webp", alt: "床に小さなタイルを敷いた浴室" },
       { src: "/images/cases/leasehold-4.webp", alt: "台所から引き戸の奥を見た様子" },
+      { src: "/images/cases/leasehold-5.webp", alt: "片付け前、家財が散らばった洋室" },
+      { src: "/images/cases/leasehold-6.webp", alt: "片付け前、箱や家財が残った台所" },
     ],
   },
   {
