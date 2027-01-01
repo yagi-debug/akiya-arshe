@@ -1,0 +1,18 @@
+{
+  "slug": "gag2-ashioto",
+  "title": "天井から足音がする！（ギャグ版）",
+  "type": "reel_story",
+  "theme": "空き家リスク",
+  "files": [
+    "reel.mp4"
+  ],
+  "format": "short",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "line": "kaibou",
+  "approved": true,
+  "approved_note": "2026-12-31 八木さん「hai」（10本を表の日時で空き家のミカタのインスタに公開してよいか、への返事）",
+  "not_before": "2027-01-01",
+  "slot": "evening",
+  "date": "2027-01-01"
+}
